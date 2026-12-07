@@ -4,6 +4,20 @@
     "description": "Drinkherinnering voor iPhone, iPad, Mac en Apple Watch: drink meer water en sta vaker op van je bureau. Waarom water goed is, met wetenschappelijke bronnen.",
     "ogTitle": "PausAqua — drink een glas, sta op, ga weer door"
   },
+  "pages": {
+    "privacy": {
+      "title": "PausAqua en privacy: je gegevens blijven van jou",
+      "description": "PausAqua vraagt geen account, verzamelt geen persoonsgegevens en gebruikt geen tracking: je logboek blijft op je apparaat en in je privé-iCloud."
+    },
+    "faq": {
+      "title": "Veelgestelde vragen over PausAqua, de drinkherinnering",
+      "description": "Hoeveel water drinken, hoe de herinneringen werken, privacy, ondersteunde apparaten en hulp vragen: antwoorden op de meestgestelde vragen over PausAqua."
+    },
+    "sources": {
+      "title": "Wetenschappelijke bronnen over water, hydratatie en gezondheid",
+      "description": "De publicaties achter de gezondheidsinformatie van PausAqua: richtlijnen van EFSA en WHO en studies uit wetenschappelijke tijdschriften met peerreview."
+    }
+  },
   "ui": {
     "skip": "Naar de inhoud",
     "language": "Taal",
@@ -249,7 +263,7 @@
   },
   "sources": {
     "title": "Bronnen",
-    "lead": "De gezondheidsinformatie op deze pagina is gebaseerd op deze publicaties: richtlijnen van overheidsinstanties en studies uit wetenschappelijke tijdschriften met peerreview."
+    "lead": "De gezondheidsinformatie op deze website is gebaseerd op deze publicaties: richtlijnen van overheidsinstanties en studies uit wetenschappelijke tijdschriften met peerreview."
   },
   "footer": {
     "tagline": "Een herinnering om water te drinken en pauzes te nemen, op iPhone, iPad, Mac en Apple Watch.",

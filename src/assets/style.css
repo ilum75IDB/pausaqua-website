@@ -225,3 +225,10 @@ p { margin: 0 0 1em; }
 .chooser main { padding: 18vh 20px; text-align: center; }
 .chooser .brand { justify-content: center; font-size: 1.6rem; }
 .chooser .foot-langs { max-width: 1000px; margin: 28px auto; text-align: left; }
+
+/* Pagine dedicate (privacy, domande, fonti) */
+.page-head { background: linear-gradient(180deg, var(--bg), var(--bg2)); padding: 48px 0 28px; border-bottom: 1px solid var(--border); }
+.page-head h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin: 0; }
+.page-head .eyebrow a { color: inherit; text-decoration: none; }
+.sec.page { padding-top: 40px; }
+.nav a[aria-current] { background: var(--accent-soft); color: var(--text); }

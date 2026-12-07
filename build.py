@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Genera il sito one-page di PausAqua in tutte le lingue.
+"""Genera il sito di PausAqua in tutte le lingue.
 
 Uso:  python3 build.py [--style foto|illustrazione]
 Legge  site.config.json, src/i18n/<lingua>.json, src/sources.json
-Scrive public/ (una pagina per lingua, sitemap.xml, robots.txt, pagina di scelta lingua, 404).
+Scrive public/: per ogni lingua la pagina principale e le pagine privacy/, faq/ e sources/,
+più sitemap.xml, robots.txt, pagina di scelta della lingua e 404.
 Solo libreria standard di Python: nessuna dipendenza.
 """
 import datetime
@@ -22,6 +23,7 @@ OUT = ROOT / "public"
 CONFIG = json.loads((ROOT / "site.config.json").read_text(encoding="utf-8"))
 SOURCES = json.loads((SRC / "sources.json").read_text(encoding="utf-8"))
 SOURCE_NUM = {s["id"]: i + 1 for i, s in enumerate(SOURCES)}
+SOURCE_BY_ID = {s["id"]: s for s in SOURCES}
 SITE = CONFIG["siteUrl"].rstrip("/")
 TODAY = datetime.date.today().isoformat()
 # Firma del CSS nell'indirizzo: a ogni modifica i browser scaricano subito la versione nuova
@@ -43,6 +45,10 @@ if "--style" in sys.argv:
 if STYLE not in STYLES:
     raise SystemExit(f"Stile sconosciuto: {STYLE} (usa {' o '.join(STYLES)})")
 SEO_LIMITS = {"title": 65, "description": 160}
+# Pagine di ogni lingua e loro percorso sotto /<lingua>/.
+PAGES = {"home": "", "privacy": "privacy/", "faq": "faq/", "sources": "sources/"}
+# Dove puntano le citazioni [[id]] dalla pagina in costruzione (impostato da render_page).
+CITE_HREF = "sources/"
 IMG_EXT = (".webp", ".jpg", ".jpeg", ".png")
 
 CITE_RE = re.compile(r"\[\[([a-z0-9]+)\]\]")
@@ -50,13 +56,14 @@ TAG_RE = re.compile(r"<[^>]+>")
 
 
 def cite(text, ui):
-    """Sostituisce [[id]] con il numero della fonte, collegato all'elenco in fondo."""
+    """Sostituisce [[id]] con il numero della fonte, collegato alla pagina delle fonti."""
     def repl(m):
         sid = m.group(1)
         if sid not in SOURCE_NUM:
             raise SystemExit(f"Fonte sconosciuta: {sid}")
         n = SOURCE_NUM[sid]
-        return (f'<sup class="cite"><a href="#src-{sid}" '
+        title = plain(SOURCE_BY_ID[sid]["citation"])
+        return (f'<sup class="cite"><a href="{CITE_HREF}#src-{sid}" title="{esc(title)}" '
                 f'aria-label="{html.escape(ui["sourceLabel"])} {n}">{n}</a></sup>')
     text = CITE_RE.sub(repl, text)
     email = CONFIG.get("supportEmail") or ""
@@ -153,41 +160,52 @@ def cards(items, ui, cls="card"):
         for i in items)
 
 
-def render_page(lang, t, langs):
+def render_page(lang, t, langs, page="home"):
+    """Una pagina del sito: home, privacy, faq o sources, con testata e piede comuni."""
+    global CITE_HREF
     ui = t["ui"]
-    prefix = "../"
-    url = f"{SITE}/{lang['path']}/"
+    home = page == "home"
+    sub = PAGES[page]
+    prefix = "../" if home else "../../"     # verso la radice del sito (assets, altre lingue)
+    home_rel = "" if home else "../"         # verso la home della stessa lingua
+    CITE_HREF = {"home": "sources/", "sources": ""}.get(page, "../sources/")
+    url = f"{SITE}/{lang['path']}/{sub}"
     store = CONFIG.get("appStoreUrl") or ""
     email = CONFIG.get("supportEmail") or ""
 
+    if home:
+        title, description, og_title = t["meta"]["title"], t["meta"]["description"], t["meta"]["ogTitle"]
+    else:
+        title = t["pages"][page]["title"]
+        description = t["pages"][page]["description"]
+        og_title = title
+
     alternates = "\n".join(
-        f'<link rel="alternate" hreflang="{l["hreflang"]}" href="{SITE}/{l["path"]}/">' for l in langs)
+        f'<link rel="alternate" hreflang="{l["hreflang"]}" href="{SITE}/{l["path"]}/{sub}">' for l in langs)
     default = next(l for l in langs if l["code"] == CONFIG["defaultLanguage"])
-    alternates += f'\n<link rel="alternate" hreflang="x-default" href="{SITE}/{default["path"]}/">'
+    alternates += f'\n<link rel="alternate" hreflang="x-default" href="{SITE}/{default["path"]}/{sub}">'
 
     og_img = f"{SITE}/assets/img/og-image.png" if (SRC / "assets/img/og-image.png").exists() \
         else f"{SITE}/assets/icons/icon-512.png"
     og_locales = "\n".join(f'<meta property="og:locale:alternate" content="{l["ogLocale"]}">'
                            for l in langs if l["code"] != lang["code"])
 
-    faq_ld = [{"@type": "Question", "name": plain(i["q"]),
-               "acceptedAnswer": {"@type": "Answer", "text": plain(i["a"])}} for i in t["faq"]["items"]]
-    ld = {
-        "@context": "https://schema.org",
-        "@graph": [
-            {"@type": "WebPage", "@id": url, "url": url, "name": t["meta"]["title"],
-             "description": t["meta"]["description"], "inLanguage": lang["htmlLang"],
-             "isPartOf": {"@type": "WebSite", "name": CONFIG["appName"], "url": f"{SITE}/"}},
-            {"@type": "SoftwareApplication", "name": CONFIG["appName"],
-             "applicationCategory": "HealthApplication",
-             "operatingSystem": "iOS 17, iPadOS 17, macOS 15, watchOS 10",
-             "description": t["meta"]["description"],
-             "author": {"@type": "Person", "name": CONFIG["publisher"]},
-             "inLanguage": [l["htmlLang"] for l in langs],
-             **({"downloadUrl": store, "installUrl": store} if store else {})},
-            {"@type": "FAQPage", "mainEntity": faq_ld},
-        ],
-    }
+    graph = [{"@type": "WebPage", "@id": url, "url": url, "name": title,
+              "description": description, "inLanguage": lang["htmlLang"],
+              "isPartOf": {"@type": "WebSite", "name": CONFIG["appName"], "url": f"{SITE}/"}}]
+    if home:
+        graph.append({"@type": "SoftwareApplication", "name": CONFIG["appName"],
+                      "applicationCategory": "HealthApplication",
+                      "operatingSystem": "iOS 17, iPadOS 17, macOS 15, watchOS 10",
+                      "description": t["meta"]["description"],
+                      "author": {"@type": "Person", "name": CONFIG["publisher"]},
+                      "inLanguage": [l["htmlLang"] for l in langs],
+                      **({"downloadUrl": store, "installUrl": store} if store else {})})
+    if page == "faq":
+        graph.append({"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": plain(i["q"]),
+             "acceptedAnswer": {"@type": "Answer", "text": plain(i["a"])}} for i in t["faq"]["items"]]})
+    ld = {"@context": "https://schema.org", "@graph": graph}
 
     def lang_label(l):
         """Nome della lingua; nelle pillole del piede, su schermi stretti, la forma breve."""
@@ -196,61 +214,67 @@ def render_page(lang, t, langs):
                     f'<span class="short">{esc(l["short"])}</span>')
         return esc(l["label"])
 
-    foot_langs = "\n".join(
-        f'<li><a href="{prefix}{l["path"]}/" hreflang="{l["hreflang"]}" lang="{l["htmlLang"]}"'
-        f'{" aria-current=\"page\"" if l["code"] == lang["code"] else ""}>{flag(l["flag"])}{lang_label(l)}</a></li>'
-        for l in langs)
-    lang_links = "\n".join(
-        f'<li><a href="{prefix}{l["path"]}/" hreflang="{l["hreflang"]}" lang="{l["htmlLang"]}"'
-        f'{" aria-current=\"page\"" if l["code"] == lang["code"] else ""}>{flag(l["flag"])}{esc(l["label"])}</a></li>'
-        for l in langs)
+    def lang_href(l):
+        return f'{prefix}{l["path"]}/{sub}'
 
-    nav_ids = ["app", "why", "pressure", "weight", "privacy", "faq"]
-    nav = "\n".join(f'<li><a href="#{k}">{esc(t["nav"][k])}</a></li>' for k in nav_ids)
+    current = lambda l: ' aria-current="page"' if l["code"] == lang["code"] else ""
+    foot_langs = "\n".join(
+        f'<li><a href="{lang_href(l)}" hreflang="{l["hreflang"]}" lang="{l["htmlLang"]}"{current(l)}>'
+        f'{flag(l["flag"])}{lang_label(l)}</a></li>' for l in langs)
+    lang_links = "\n".join(
+        f'<li><a href="{lang_href(l)}" hreflang="{l["hreflang"]}" lang="{l["htmlLang"]}"{current(l)}>'
+        f'{flag(l["flag"])}{esc(l["label"])}</a></li>' for l in langs)
+
+    nav_items = [(f"{home_rel}#app", t["nav"]["app"], False),
+                 (f"{home_rel}#why", t["nav"]["why"], False),
+                 (f"{home_rel}#pressure", t["nav"]["pressure"], False),
+                 (f"{home_rel}#weight", t["nav"]["weight"], False),
+                 (f"{home_rel}faq/", t["nav"]["faq"], page == "faq"),
+                 (f"{home_rel}privacy/", t["nav"]["privacy"], page == "privacy")]
+    nav = "\n".join(f'<li><a href="{h}"{" aria-current=\"page\"" if cur else ""}>{esc(label)}</a></li>'
+                    for h, label, cur in nav_items)
 
     if store:
         cta = f'<a class="btn primary" href="{esc(store)}">{esc(t["hero"]["ctaStore"])}</a>'
     else:
         cta = f'<span class="btn primary soon" aria-disabled="true">{esc(t["hero"]["ctaSoon"])}</span>'
 
-    stats = "\n".join(
-        f'<div class="stat"><strong>{esc(s["value"])}</strong><span>{esc(s["label"])}</span></div>'
-        for s in t["why"]["stats"])
-
-    steps = "\n".join(
-        f'<li class="step"><span class="num">{n}</span><div><h3>{esc(s["title"])}</h3>'
-        f'<p>{cite(s["text"], ui)}</p></div></li>'
-        for n, s in enumerate(t["app"]["steps"], 1))
-    features = "\n".join(
-        f'<article class="feature">{icon(f["icon"])}<h3>{esc(f["title"])}</h3><p>{cite(f["text"], ui)}</p></article>'
-        for f in t["app"]["features"])
-
-    contact = ""
-    if email:
-        contact = (f'<p>{esc(t["privacy"]["contact"])} '
-                   f'<a href="mailto:{esc(email)}">{esc(email)}</a>.</p>')
-
-    faq = "\n".join(
-        f'<details class="qa"><summary>{esc(i["q"])}</summary><p>{cite(i["a"], ui)}</p></details>'
-        for i in t["faq"]["items"])
-
-    sources = "\n".join(
-        f'<li id="src-{s["id"]}">{s["citation"]} '
-        f'<a href="{esc(s["url"])}" rel="noopener" lang="en">{esc(s["url"].replace("https://", ""))}</a></li>'
-        for s in SOURCES)
+    if home:
+        body = home_body(t, ui, prefix, cta)
+    elif page == "privacy":
+        contact = ""
+        if email:
+            contact = (f'<p>{esc(t["privacy"]["contact"])} '
+                       f'<a href="mailto:{esc(email)}">{esc(email)}</a>.</p>')
+        body = page_body(t["privacy"]["title"], home_rel, f"""
+    {paragraphs(t['privacy']['paragraphs'], ui)}
+    {contact}
+    <p class="note">{esc(t['privacy']['updated'])}</p>""")
+    elif page == "faq":
+        faq = "\n".join(
+            f'<details class="qa"><summary>{esc(i["q"])}</summary><p>{cite(i["a"], ui)}</p></details>'
+            for i in t["faq"]["items"])
+        body = page_body(t["faq"]["title"], home_rel, faq)
+    else:
+        sources = "\n".join(
+            f'<li id="src-{s["id"]}">{s["citation"]} '
+            f'<a href="{esc(s["url"])}" rel="noopener" lang="en">{esc(s["url"].replace("https://", ""))}</a></li>'
+            for s in SOURCES)
+        body = page_body(t["sources"]["title"], home_rel, f"""
+    <p class="lead">{esc(t['sources']['lead'])}</p>
+    <ol class="sources">{sources}</ol>""")
 
     year = datetime.date.today().year
-
-    moments = cards(t["moments"]["items"], ui, cls="card moment")
-    closing_cta = cta.replace('class="btn primary', 'class="btn primary big')
+    support = (f'<li><a href="mailto:{esc(email)}">{esc(t["footer"]["support"])}: {esc(email)}</a></li>'
+               if email else "")
 
     return f"""<!doctype html>
 <html lang="{lang['htmlLang']}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(t['meta']['title'])}</title>
-<meta name="description" content="{esc(t['meta']['description'])}">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(description)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#e0f7fb" media="(prefers-color-scheme: light)">
@@ -259,8 +283,8 @@ def render_page(lang, t, langs):
 {alternates}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{CONFIG['appName']}">
-<meta property="og:title" content="{esc(t['meta']['ogTitle'])}">
-<meta property="og:description" content="{esc(t['meta']['description'])}">
+<meta property="og:title" content="{esc(og_title)}">
+<meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{og_img}">
 <meta property="og:locale" content="{lang['ogLocale']}">
@@ -275,7 +299,7 @@ def render_page(lang, t, langs):
 <a class="skip" href="#main">{esc(ui['skip'])}</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#top"><img src="{prefix}assets/icons/icon-192.png" alt="" width="32" height="32">{CONFIG['appName']}</a>
+    <a class="brand" href="{'#top' if home else home_rel}"><img src="{prefix}assets/icons/icon-192.png" alt="" width="32" height="32">{CONFIG['appName']}</a>
     <nav aria-label="{esc(ui['menu'])}"><ul class="nav">{nav}</ul></nav>
     <details class="lang">
       <summary aria-label="{esc(ui['language'])}: {esc(lang['label'])}">{flag(lang['flag'])}<span>{esc(lang['label'])}</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -285,7 +309,61 @@ def render_page(lang, t, langs):
 </header>
 
 <main id="main">
-<section class="hero" id="top">
+{body}
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="brand"><img src="{prefix}assets/icons/icon-192.png" alt="" width="28" height="28">{CONFIG['appName']}</p>
+    <p>{esc(t['footer']['tagline'])}</p>
+    <ul class="foot-links">
+      <li><a href="{home_rel}faq/">{esc(t['faq']['title'])}</a></li>
+      <li><a href="{home_rel}privacy/">{esc(t['nav']['privacy'])}</a></li>
+      <li><a href="{home_rel}#disclaimer">{esc(t['disclaimer']['title'])}</a></li>
+      <li><a href="{home_rel}sources/">{esc(t['sources']['title'])}</a></li>
+      {support}
+      <li><a href="#main">{esc(ui['backToTop'])}</a></li>
+    </ul>
+    <ul class="foot-langs">{foot_langs}</ul>
+    <p class="small">© {year} {esc(CONFIG['publisher'])} · {esc(t['footer']['trademarks'])}</p>
+  </div>
+</footer>
+</body>
+</html>
+"""
+
+
+def page_body(h1, home_rel, content):
+    """Corpo delle pagine dedicate (privacy, domande, fonti)."""
+    return f"""<section class="page-head">
+  <div class="wrap narrow">
+    <p class="eyebrow"><a href="{home_rel}">{CONFIG['appName']}</a></p>
+    <h1>{esc(h1)}</h1>
+  </div>
+</section>
+<section class="sec page">
+  <div class="wrap narrow">
+    {content}
+  </div>
+</section>"""
+
+
+def home_body(t, ui, prefix, cta):
+    """Corpo della pagina principale."""
+    stats = "\n".join(
+        f'<div class="stat"><strong>{esc(s["value"])}</strong><span>{esc(s["label"])}</span></div>'
+        for s in t["why"]["stats"])
+    steps = "\n".join(
+        f'<li class="step"><span class="num">{n}</span><div><h3>{esc(s["title"])}</h3>'
+        f'<p>{cite(s["text"], ui)}</p></div></li>'
+        for n, s in enumerate(t["app"]["steps"], 1))
+    features = "\n".join(
+        f'<article class="feature">{icon(f["icon"])}<h3>{esc(f["title"])}</h3><p>{cite(f["text"], ui)}</p></article>'
+        for f in t["app"]["features"])
+    moments = cards(t["moments"]["items"], ui, cls="card moment")
+    closing_cta = cta.replace('class="btn primary', 'class="btn primary big')
+
+    return f"""<section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-text">
       <p class="eyebrow">{esc(t['hero']['eyebrow'])}</p>
@@ -376,28 +454,12 @@ def render_page(lang, t, langs):
   <div class="wrap"><aside class="callout">{cite(t['weight']['callout'], ui)}</aside></div>
 </section>
 
-<section id="privacy" class="sec alt">
-  <div class="wrap narrow">
-    <h2>{esc(t['privacy']['title'])}</h2>
-    {paragraphs(t['privacy']['paragraphs'], ui)}
-    {contact}
-    <p class="note">{esc(t['privacy']['updated'])}</p>
-  </div>
-</section>
-
-<section id="disclaimer" class="sec">
+<section id="disclaimer" class="sec alt">
   <div class="wrap narrow">
     <div class="warning">
       <h2>{esc(t['disclaimer']['title'])}</h2>
       {paragraphs(t['disclaimer']['paragraphs'], ui)}
     </div>
-  </div>
-</section>
-
-<section id="faq" class="sec alt">
-  <div class="wrap narrow">
-    <h2>{esc(t['faq']['title'])}</h2>
-    {faq}
   </div>
 </section>
 
@@ -408,35 +470,7 @@ def render_page(lang, t, langs):
       <footer>— {esc(t['closing']['signature'])}</footer></blockquote>
     <div class="ctas center">{closing_cta}</div>
   </div>
-</section>
-
-<section id="sources" class="sec">
-  <div class="wrap narrow">
-    <h2>{esc(t['sources']['title'])}</h2>
-    <p>{esc(t['sources']['lead'])}</p>
-    <ol class="sources">{sources}</ol>
-  </div>
-</section>
-</main>
-
-<footer class="foot">
-  <div class="wrap">
-    <p class="brand"><img src="{prefix}assets/icons/icon-192.png" alt="" width="28" height="28">{CONFIG['appName']}</p>
-    <p>{esc(t['footer']['tagline'])}</p>
-    <ul class="foot-links">
-      <li><a href="#privacy">{esc(t['nav']['privacy'])}</a></li>
-      <li><a href="#disclaimer">{esc(t['disclaimer']['title'])}</a></li>
-      <li><a href="#sources">{esc(t['sources']['title'])}</a></li>
-      {f'<li><a href="mailto:{esc(email)}">{esc(t["footer"]["support"])}: {esc(email)}</a></li>' if email else ''}
-      <li><a href="#top">{esc(ui['backToTop'])}</a></li>
-    </ul>
-    <ul class="foot-langs">{foot_langs}</ul>
-    <p class="small">© {year} {esc(CONFIG['publisher'])} · {esc(t['footer']['trademarks'])}</p>
-  </div>
-</footer>
-</body>
-</html>
-"""
+</section>"""
 
 
 def render_root(langs):
@@ -496,18 +530,21 @@ def render_404(langs):
 
 
 def render_sitemap(langs):
-    alts = "\n".join(f'    <xhtml:link rel="alternate" hreflang="{l["hreflang"]}" href="{SITE}/{l["path"]}/"/>'
-                     for l in langs)
     default = next(l for l in langs if l["code"] == CONFIG["defaultLanguage"])
-    alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/{default["path"]}/"/>'
-    urls = "\n".join(f"""  <url>
-    <loc>{SITE}/{l['path']}/</loc>
+    urls = []
+    for page, sub in PAGES.items():
+        alts = "\n".join(f'    <xhtml:link rel="alternate" hreflang="{l["hreflang"]}" href="{SITE}/{l["path"]}/{sub}"/>'
+                         for l in langs)
+        alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/{default["path"]}/{sub}"/>'
+        for l in langs:
+            urls.append(f"""  <url>
+    <loc>{SITE}/{l['path']}/{sub}</loc>
     <lastmod>{TODAY}</lastmod>
 {alts}
-  </url>""" for l in langs)
+  </url>""")
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-{urls}
+{chr(10).join(urls)}
 </urlset>
 """
 
@@ -564,10 +601,11 @@ def main():
         except SystemExit as e:
             print(f"  {e}: lingua saltata")
             continue
-        for key, limit in SEO_LIMITS.items():
-            n = len(t["meta"][key])
-            if n > limit:
-                print(f"  {lang['code']}: meta.{key} lungo {n} caratteri (massimo {limit})")
+        for block in [t["meta"]] + [t["pages"][p] for p in PAGES if p != "home"]:
+            for key, limit in SEO_LIMITS.items():
+                n = len(block[key])
+                if n > limit:
+                    print(f"  {lang['code']}: '{block[key][:30]}…' lungo {n} caratteri (massimo {limit})")
         langs.append(lang)
         texts[lang["code"]] = t
     if not any(l["code"] == CONFIG["defaultLanguage"] for l in langs):
@@ -580,10 +618,11 @@ def main():
                     ignore=shutil.ignore_patterns(".DS_Store", "README*", *other_styles))
 
     for lang in langs:
-        d = OUT / lang["path"]
-        d.mkdir(parents=True)
-        (d / "index.html").write_text(render_page(lang, texts[lang["code"]], langs), encoding="utf-8")
-        print(f"  {lang['path']}/index.html")
+        for page, sub in PAGES.items():
+            d = OUT / lang["path"] / sub
+            d.mkdir(parents=True, exist_ok=True)
+            (d / "index.html").write_text(render_page(lang, texts[lang["code"]], langs, page), encoding="utf-8")
+        print(f"  {lang['path']}/ + {', '.join(p for p in PAGES.values() if p)}")
     (OUT / "index.html").write_text(render_root(langs), encoding="utf-8")
     (OUT / "404.html").write_text(render_404(langs), encoding="utf-8")
     (OUT / "sitemap.xml").write_text(render_sitemap(langs), encoding="utf-8")

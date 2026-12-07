@@ -4,6 +4,20 @@
     "description": "Promemoria per bere acqua e alzarti dalla scrivania, su iPhone, iPad, Mac e Apple Watch. Perché l'acqua fa bene, spiegato con le fonti scientifiche.",
     "ogTitle": "PausAqua — bevi un bicchiere, alzati, riparti"
   },
+  "pages": {
+    "privacy": {
+      "title": "Privacy di PausAqua: i tuoi dati restano tuoi",
+      "description": "PausAqua non chiede un account, non raccoglie dati personali e non usa tracciamento: il diario resta sul tuo dispositivo e nel tuo iCloud privato."
+    },
+    "faq": {
+      "title": "Domande frequenti su PausAqua, promemoria per l'acqua",
+      "description": "Quanta acqua bere, come funzionano gli avvisi, privacy, dispositivi supportati e come chiedere aiuto: le risposte alle domande più frequenti su PausAqua."
+    },
+    "sources": {
+      "title": "Fonti scientifiche su acqua, idratazione e salute",
+      "description": "Le pubblicazioni su cui si basano le informazioni di PausAqua sulla salute: linee guida di EFSA e OMS e studi su riviste scientifiche con revisione tra pari."
+    }
+  },
   "ui": {
     "skip": "Vai al contenuto",
     "language": "Lingua",
@@ -249,7 +263,7 @@
   },
   "sources": {
     "title": "Fonti",
-    "lead": "Le informazioni sulla salute di questa pagina si basano su queste pubblicazioni: linee guida di enti pubblici e studi usciti su riviste scientifiche con revisione tra pari."
+    "lead": "Le informazioni sulla salute di questo sito si basano su queste pubblicazioni: linee guida di enti pubblici e studi usciti su riviste scientifiche con revisione tra pari."
   },
   "footer": {
     "tagline": "Un promemoria per bere acqua e fare pause, su iPhone, iPad, Mac e Apple Watch.",

@@ -4,6 +4,20 @@
     "description": "Lembrete para beber água e levantar da cadeira no iPhone, iPad, Mac e Apple Watch. Por que a hidratação faz bem, explicado com base em fontes científicas.",
     "ogTitle": "PausAqua — beba um copo, levante-se, siga em frente"
   },
+  "pages": {
+    "privacy": {
+      "title": "PausAqua e privacidade: seus dados são seus",
+      "description": "Sem conta, sem coleta de dados pessoais e sem rastreamento: seu registro fica no seu dispositivo e no seu iCloud privado."
+    },
+    "faq": {
+      "title": "Perguntas frequentes: PausAqua, lembrete para beber água",
+      "description": "Quanta água beber, como funcionam os avisos, privacidade, dispositivos compatíveis e como pedir ajuda: respostas às perguntas mais frequentes."
+    },
+    "sources": {
+      "title": "Fontes científicas sobre água, hidratação e saúde",
+      "description": "As publicações em que se baseiam as informações sobre saúde: diretrizes da EFSA e da OMS e estudos de revistas científicas com revisão por pares."
+    }
+  },
   "ui": {
     "skip": "Pular para o conteúdo",
     "language": "Idioma",
@@ -249,7 +263,7 @@
   },
   "sources": {
     "title": "Fontes",
-    "lead": "As informações sobre saúde desta página se baseiam nestas publicações: diretrizes de órgãos públicos e estudos publicados em revistas científicas com revisão por pares."
+    "lead": "As informações sobre saúde deste site se baseiam nestas publicações: diretrizes de órgãos públicos e estudos publicados em revistas científicas com revisão por pares."
   },
   "footer": {
     "tagline": "Um lembrete para beber água e fazer pausas, no iPhone, iPad, Mac e Apple Watch.",

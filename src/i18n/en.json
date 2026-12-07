@@ -4,6 +4,20 @@
     "description": "A drink water reminder that also gets you up from your desk, on iPhone, iPad, Mac and Apple Watch. Why hydration matters, explained with scientific sources.",
     "ogTitle": "PausAqua — Drink a glass, stand up, keep going"
   },
+  "pages": {
+    "privacy": {
+      "title": "PausAqua Privacy: Your Data Stays Yours",
+      "description": "PausAqua needs no account, collects no personal data and uses no tracking: your log stays on your device and in your private iCloud."
+    },
+    "faq": {
+      "title": "PausAqua FAQ: Answers About the Water Reminder App",
+      "description": "How much water to drink, how reminders work, privacy, supported devices and how to get help: answers to the most common questions about PausAqua."
+    },
+    "sources": {
+      "title": "Scientific Sources on Water, Hydration and Health",
+      "description": "The publications behind PausAqua's health information: EFSA and WHO guidelines and studies from peer-reviewed scientific journals."
+    }
+  },
   "ui": {
     "skip": "Skip to content",
     "language": "Language",
@@ -249,7 +263,7 @@
   },
   "sources": {
     "title": "Sources",
-    "lead": "The health information on this page is based on these publications: guidelines from public health bodies and studies published in peer-reviewed scientific journals."
+    "lead": "The health information on this site is based on these publications: guidelines from public health bodies and studies published in peer-reviewed scientific journals."
   },
   "footer": {
     "tagline": "A reminder to drink water and take breaks, on iPhone, iPad, Mac, and Apple Watch.",
