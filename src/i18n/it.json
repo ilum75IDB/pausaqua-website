@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "title": "PausAqua: promemoria per bere acqua e fare pause al computer",
+    "description": "Promemoria per bere acqua e alzarti dalla scrivania, su iPhone, iPad, Mac e Apple Watch. Perché l'acqua fa bene, spiegato con le fonti scientifiche.",
+    "ogTitle": "PausAqua — bevi un bicchiere, alzati, riparti"
+  },
+  "ui": {
+    "skip": "Vai al contenuto",
+    "language": "Lingua",
+    "menu": "Sezioni della pagina",
+    "sourceLabel": "Fonte",
+    "backToTop": "Torna su",
+    "imagePending": "Immagine in arrivo"
+  },
+  "nav": {
+    "app": "Come funziona",
+    "why": "Perché bere",
+    "pressure": "Pressione",
+    "weight": "Peso",
+    "privacy": "Privacy",
+    "faq": "Domande"
+  },
+  "hero": {
+    "eyebrow": "Promemoria per l'acqua · iPhone, iPad, Mac e Apple Watch",
+    "title": "Bevi un bicchiere. Alzati. Riparti.",
+    "subtitle": "Lavori o studi al computer e le ore passano. Ogni 25 minuti PausAqua ti invita ad alzarti e a bere un bicchiere d'acqua, poi ti fa una sola domanda: «Hai bevuto?». La goccia tiene il conto della tua giornata.",
+    "ctaSoon": "Presto sull'App Store",
+    "ctaStore": "Scarica sull'App Store",
+    "ctaSecondary": "Come funziona",
+    "badge": "Non è un dispositivo medico: è un aiuto per il tuo benessere.",
+    "dropLabel": "oggi"
+  },
+  "moments": {
+    "title": "Ti riconosci in uno di questi momenti?",
+    "items": [
+      { "title": "Sera, e la borraccia è ancora piena", "text": "Il lavoro ti assorbe e la borraccia resta sulla scrivania, dove l'avevi messa la mattina." },
+      { "title": "Tre ore sulla sedia senza accorgertene", "text": "Finisce una riunione, ne comincia un'altra, e intanto non ti sei mai alzato." },
+      { "title": "La notifica «bevi» chiusa con un gesto", "text": "Un promemoria che dice solo «bevi» si chiude in un secondo e non lascia traccia." }
+    ]
+  },
+  "app": {
+    "title": "Un avviso, una domanda, una goccia",
+    "lead": "Come funziona: l'app lavora in sottofondo e ti chiede una cosa sola.",
+    "steps": [
+      { "title": "Ricevi l'avviso", "text": "Ogni 25 minuti, o con l'intervallo che scegli, negli orari e nei giorni che imposti: «Alzati, sgranchisci le gambe e bevi un bicchiere d'acqua»." },
+      { "title": "Rispondi alla domanda", "text": "Un minuto dopo arriva «Hai bevuto?»: Sì con la misura del tuo bicchiere, Non ancora oppure Salta. Rispondi dalla notifica, da iPhone, iPad, Mac o Apple Watch. Il prossimo avviso parte dalla tua risposta." },
+      { "title": "Guarda la goccia riempirsi", "text": "La goccia mostra i millilitri bevuti oggi; lo Storico ti fa vedere giorni, settimane e mesi." }
+    ],
+    "features": [
+      { "icon": "devices", "title": "iPhone, iPad, Mac e Apple Watch", "text": "Sul Mac l'app vive nella barra dei menu. Il diario è lo stesso su ogni dispositivo, sincronizzato attraverso il tuo iCloud." },
+      { "icon": "glass", "title": "Le tue misure", "text": "Bicchiere, tazza, borraccia o bottiglia: scegli i millilitri, e le due misure che usi di più compaiono direttamente nella notifica." },
+      { "icon": "widget", "title": "Widget e complicazioni", "text": "Il totale di oggi nella schermata Home, nella schermata di blocco, sulla scrivania del Mac e sul quadrante dell'Apple Watch." },
+      { "icon": "goal", "title": "Obiettivo e orari", "text": "Un obiettivo giornaliero in millilitri o in once, la fascia oraria, i giorni attivi e una pausa quando non vuoi essere disturbato." },
+      { "icon": "calendar", "title": "Storico ed esportazione", "text": "Calendario, riepiloghi ed esportazione CSV di un giorno, di un mese o di un periodo; puoi anche importare i tuoi dati." },
+      { "icon": "globe", "title": "Chiaro, scuro, 10 lingue", "text": "Tema chiaro, scuro o automatico; in italiano, inglese (USA e Regno Unito), spagnolo, tedesco, francese, portoghese (Portogallo e Brasile), rumeno e olandese." }
+    ],
+    "requirements": "Richiede iOS 17, iPadOS 17, macOS 15 o watchOS 10, o versioni successive."
+  },
+  "why": {
+    "title": "Il corpo non ha una scorta d'acqua",
+    "lead": "L'acqua è la sostanza più presente nel corpo umano: va dal 75% del peso nei neonati al 55% circa negli anziani[[popkin2010]]. Regola la temperatura, trasporta i nutrienti, permette ai reni di eliminare le scorie e mantiene il volume del sangue.",
+    "paragraphs": [
+      "Ogni giorno ne perdi una parte con il respiro, il sudore e le urine, e va reintegrata di continuo. Per gli adulti, con temperatura e attività fisica moderate, l'Autorità europea per la sicurezza alimentare (EFSA) indica un'assunzione adeguata di circa <strong>2,0 litri al giorno per le donne</strong> e <strong>2,5 litri per gli uomini</strong>, contando sia le bevande sia l'acqua contenuta nei cibi, che ne copre circa il 20–30%[[efsa2010]].",
+      "Al computer, in riunione o a scuola è facile dimenticarsene. E con l'età la sete risponde meno quando il corpo perde liquidi, per esempio con il caldo o con lo sforzo[[kenney2001]]: per questo affidarsi solo alla sete non sempre basta."
+    ],
+    "stats": [
+      { "value": "55–75%", "label": "del peso corporeo è acqua, dai neonati agli anziani" },
+      { "value": "2,0 L", "label": "al giorno per le donne (acqua totale, EFSA)" },
+      { "value": "2,5 L", "label": "al giorno per gli uomini (acqua totale, EFSA)" }
+    ],
+    "note": "Sono valori di riferimento per adulti sani in condizioni normali: caldo, sport, gravidanza e allattamento cambiano il fabbisogno[[efsa2010]].",
+    "imageAlt": "Una persona alla scrivania beve un bicchiere d'acqua alla luce del mattino"
+  },
+  "benefits": {
+    "title": "Cosa fa l'acqua, secondo gli studi",
+    "lead": "Bere con regolarità non è una cura. È un'abitudine semplice, e la ricerca ne ha misurato alcuni effetti.",
+    "items": [
+      { "title": "Attenzione, memoria e umore", "text": "Una disidratazione anche lieve, intorno al 2% del peso corporeo, può peggiorare attenzione, memoria a breve termine e umore[[adan2012]]." },
+      { "title": "Reni e calcoli renali", "text": "Bere abbastanza aiuta i reni a eliminare le scorie. In uno studio su persone al primo calcolo renale, chi beveva tanto da produrre almeno 2 litri di urina al giorno ha avuto in cinque anni meno della metà delle recidive (12% contro 27%)[[borghi1996]]." },
+      { "title": "Temperatura sotto controllo", "text": "Sudando il corpo si raffredda: l'acqua persa va reintegrata, soprattutto con il caldo e durante l'attività fisica[[popkin2010]]." }
+    ]
+  },
+  "move": {
+    "title": "Il bicchiere vuoto è una buona scusa per alzarsi",
+    "lead": "L'avviso di PausAqua chiede due cose insieme: alzarti e bere.",
+    "paragraphs": [
+      "L'OMS raccomanda di limitare il tempo passato seduti e di sostituirlo con attività di qualsiasi intensità, anche leggera[[who2020]].",
+      "In uno studio, brevi pause di due minuti di camminata ogni 20 minuti hanno ridotto glicemia e insulina dopo il pasto rispetto a restare seduti senza interruzioni[[dunstan2012]]. Andare a riempire il bicchiere è già una pausa."
+    ],
+    "imageAlt": "Una persona si alza dalla scrivania e si stiracchia vicino alla finestra"
+  },
+  "pressure": {
+    "title": "Acqua e pressione: cosa dicono gli studi",
+    "lead": "L'acqua non è una terapia per la pressione alta: gli studi che hanno fatto bere più acqua non hanno mostrato effetti chiari sulla pressione[[hakam2024]]. Con la pressione l'idratazione ha comunque a che fare, in tre modi.",
+    "items": [
+      { "title": "Quando si beve poco", "text": "Quando il corpo è disidratato, la regolazione della pressione funziona peggio e stare in piedi può dare capogiri e stanchezza[[watso2019]]. In persone con ipotensione ortostatica dovuta a malattie del sistema nervoso autonomo, bere circa mezzo litro d'acqua alza la pressione entro mezz'ora[[shannon2002]]." },
+      { "title": "Acqua al posto delle bibite", "text": "Le bevande zuccherate sono associate a un rischio più alto di sviluppare ipertensione[[jayalath2015]]: sostituirle con l'acqua è un cambio semplice e senza calorie." },
+      { "title": "Nel lungo periodo", "text": "Uno studio che ha seguito quasi 12.000 adulti per 25 anni ha osservato che chi in mezza età aveva il sodio nel sangue nella parte alta dei valori normali (un segno di idratazione più scarsa) sviluppava più spesso scompenso cardiaco[[dmitrieva2022]]. È un'associazione, non la prova di un effetto diretto." }
+    ],
+    "callout": "Per abbassare la pressione l'Organizzazione mondiale della sanità raccomanda soprattutto di ridurre il sale sotto i 5 g al giorno[[who2012]] e di muoversi di più[[who2020]]. Se hai la pressione alta, una malattia cardiaca o renale, o ti è stata prescritta una quantità di liquidi da non superare, segui le indicazioni del tuo medico.",
+    "imageAlt": "Una persona cammina rilassata all'aperto con una borraccia in mano"
+  },
+  "weight": {
+    "title": "Acqua e peso: un aiuto, non una dieta",
+    "lead": "Un bicchiere d'acqua, da solo, non fa dimagrire. Dentro un'alimentazione equilibrata può darti una mano, in modo semplice.",
+    "items": [
+      { "title": "Prima dei pasti", "text": "In uno studio controllato, adulti tra 55 e 75 anni a dieta ipocalorica che bevevano 500 ml d'acqua prima di ogni pasto hanno perso circa 2 kg in più in 12 settimane rispetto a chi seguiva solo la dieta[[dennis2010]]. Un altro studio su persone con obesità ha trovato in media 1,3 kg in più bevendo mezzo litro 30 minuti prima dei pasti principali: per gli autori è un risultato ancora preliminare[[parretti2015]]." },
+      { "title": "Al posto delle bibite", "text": "Sostituire bevande zuccherate, succhi e alcolici con l'acqua toglie calorie alla giornata senza aggiungerne altre; gli studi su quanto questo incida sul peso sono ancora pochi[[daniels2010]]." }
+    ],
+    "callout": "Per perdere peso contano soprattutto alimentazione e movimento: chiedi consiglio al tuo medico o a un nutrizionista, in particolare se hai problemi di salute.",
+    "imageAlt": "Un bicchiere d'acqua accanto a un piatto di verdure fresche su un tavolo di legno"
+  },
+  "privacy": {
+    "title": "Privacy: i tuoi dati restano tuoi",
+    "paragraphs": [
+      "Il diario delle bevute e le impostazioni restano sul tuo dispositivo. PausAqua non chiede un account, non raccoglie dati personali, non mostra pubblicità e non usa sistemi di tracciamento.",
+      "Se attivi la sincronizzazione, i dati viaggiano nel tuo iCloud privato, a cui lo sviluppatore non ha accesso. L'Apple Watch li riceve direttamente dal tuo iPhone.",
+      "Le esportazioni CSV le crei tu e restano dove decidi di salvarle.",
+      "Questo sito non usa cookie, non carica risorse da altri siti e non contiene strumenti di analisi. Il servizio che lo ospita può registrare dati tecnici delle visite, come l'indirizzo IP, per motivi di sicurezza."
+    ],
+    "contact": "Per domande sulla privacy scrivi a",
+    "updated": "Ultimo aggiornamento: 7 dicembre 2026"
+  },
+  "disclaimer": {
+    "title": "PausAqua non è un dispositivo medico",
+    "paragraphs": [
+      "PausAqua è un'app di benessere: un promemoria per bere acqua e fare pause durante la giornata. <strong>Non è un dispositivo medico</strong> ai sensi del Regolamento (UE) 2017/745[[mdr2017]] e non serve a diagnosticare, prevenire, monitorare, trattare o attenuare alcuna malattia.",
+      "Le informazioni di questa pagina hanno solo scopo divulgativo, indicano le fonti scientifiche da cui provengono e non sostituiscono il parere del medico. I valori proposti dall'app, come l'obiettivo giornaliero, sono riferimenti generali e non prescrizioni.",
+      "Bere di più non va bene per tutti. Se hai una malattia renale o cardiaca (per esempio uno scompenso), se prendi diuretici o altri farmaci che agiscono sui liquidi, se sei in gravidanza o se ti è stata indicata una restrizione dei liquidi, chiedi al tuo medico quanta acqua bere. Bere quantità molto grandi in poco tempo può essere pericoloso[[adrogue2000]]."
+    ]
+  },
+  "faq": {
+    "title": "Domande frequenti",
+    "items": [
+      { "q": "Quanta acqua devo bere al giorno?", "a": "Per gli adulti sani l'EFSA indica circa 2,0 litri al giorno per le donne e 2,5 litri per gli uomini, contando anche l'acqua dei cibi[[efsa2010]]. Il fabbisogno cambia con il caldo, lo sport, l'età e lo stato di salute: se hai dubbi, chiedi al tuo medico." },
+      { "q": "PausAqua sostituisce il parere del medico?", "a": "È un promemoria per il benessere, non un dispositivo medico: non fa diagnosi e non dà indicazioni di cura. Per la tua salute il riferimento resta il tuo medico." },
+      { "q": "Funziona anche senza Apple Watch?", "a": "Sì. Funziona su iPhone, iPad e Mac anche da soli; l'Apple Watch è una comodità in più per rispondere dal polso." },
+      { "q": "I miei dati vengono condivisi con qualcuno?", "a": "Restano sui tuoi dispositivi e, se lo scegli, nel tuo iCloud privato. Nessun account, nessuna pubblicità, nessun tracciamento." },
+      { "q": "Posso scegliere quando ricevere gli avvisi?", "a": "Sì: puoi impostare l'intervallo tra un avviso e l'altro, la fascia oraria, i giorni della settimana e mettere in pausa i promemoria quando vuoi." },
+      { "q": "Cosa succede se non rispondo?", "a": "L'app ripete la domanda dopo un minuto; dopo alcuni «Non ancora», o se non rispondi, passa all'avviso successivo e lo annota nel diario." },
+      { "q": "Quando sarà disponibile?", "a": "PausAqua è in fase di test. Quando sarà sull'App Store, il pulsante in cima alla pagina porterà direttamente alla scheda." }
+    ]
+  },
+  "closing": {
+    "title": "Bevi un bicchiere. Alzati. Riparti.",
+    "story": "Ho scritto PausAqua per me: passo le giornate al computer e mi dimenticavo di bere e di alzarmi. Sono stato il primo a usarla e la uso ogni giorno su Mac, iPhone, iPad e Apple Watch.",
+    "signature": "Ivan Luminaria, sviluppatore di PausAqua"
+  },
+  "sources": {
+    "title": "Fonti",
+    "lead": "Le informazioni sulla salute di questa pagina si basano su queste pubblicazioni: linee guida di enti pubblici e studi usciti su riviste scientifiche con revisione tra pari."
+  },
+  "footer": {
+    "tagline": "Un promemoria per bere acqua e fare pause, su iPhone, iPad, Mac e Apple Watch.",
+    "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud e App Store sono marchi di Apple Inc., registrati negli Stati Uniti e in altri paesi."
+  }
+}

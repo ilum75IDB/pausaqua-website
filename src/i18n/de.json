@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "title": "PausAqua: Trink-Erinnerung und Bewegungspausen am Computer",
+    "description": "Trink-Erinnerung für iPhone, iPad, Mac und Apple Watch: mehr Wasser trinken und öfter vom Schreibtisch aufstehen. Warum Wasser guttut, belegt mit Studien.",
+    "ogTitle": "PausAqua — trink ein Glas, steh auf, mach weiter"
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "language": "Sprache",
+    "menu": "Abschnitte der Seite",
+    "sourceLabel": "Quelle",
+    "backToTop": "Nach oben",
+    "imagePending": "Bild folgt"
+  },
+  "nav": {
+    "app": "So funktioniert es",
+    "why": "Warum trinken",
+    "pressure": "Blutdruck",
+    "weight": "Gewicht",
+    "privacy": "Datenschutz",
+    "faq": "Fragen"
+  },
+  "hero": {
+    "eyebrow": "Trink-Erinnerung · iPhone, iPad, Mac und Apple Watch",
+    "title": "Trink ein Glas. Steh auf. Mach weiter.",
+    "subtitle": "Du arbeitest oder lernst am Computer, und die Stunden vergehen. Alle 25 Minuten lädt PausAqua dich ein, aufzustehen und ein Glas Wasser zu trinken, und stellt dir danach nur eine Frage: „Hast du getrunken?“. Der Tropfen behält deinen Tag im Blick.",
+    "ctaSoon": "Bald im App Store",
+    "ctaStore": "Im App Store laden",
+    "ctaSecondary": "So funktioniert es",
+    "badge": "Kein Medizinprodukt, sondern eine Hilfe für dein Wohlbefinden.",
+    "dropLabel": "heute"
+  },
+  "moments": {
+    "title": "Erkennst du dich in einem dieser Momente wieder?",
+    "items": [
+      { "title": "Abends, und die Trinkflasche ist noch voll", "text": "Die Arbeit nimmt dich ganz in Anspruch, und die Trinkflasche steht noch da, wo du sie morgens auf den Schreibtisch gestellt hast." },
+      { "title": "Drei Stunden auf dem Stuhl, ohne es zu merken", "text": "Ein Meeting endet, das nächste beginnt, und zwischendurch bist du kein einziges Mal aufgestanden." },
+      { "title": "Die Mitteilung „Trink Wasser“, mit einem Wisch weg", "text": "Eine Erinnerung, die nur „Trink Wasser“ sagt, ist in einer Sekunde weggewischt und hinterlässt keine Spur." }
+    ]
+  },
+  "app": {
+    "title": "Eine Erinnerung, eine Frage, ein Tropfen",
+    "lead": "So funktioniert es: Die App arbeitet im Hintergrund und fragt dich nur eine einzige Sache.",
+    "steps": [
+      { "title": "Du bekommst die Erinnerung", "text": "Alle 25 Minuten oder in dem Abstand, den du wählst, zu den Uhrzeiten und an den Tagen, die du einstellst: „Steh auf, streck die Beine und trink ein Glas Wasser“." },
+      { "title": "Du beantwortest die Frage", "text": "Eine Minute später kommt „Hast du getrunken?“: Ja mit der Größe deines Glases, Noch nicht oder Überspringen. Du antwortest direkt in der Mitteilung, auf iPhone, iPad, Mac oder Apple Watch. Ab deiner Antwort läuft die Zeit bis zur nächsten Erinnerung." },
+      { "title": "Du siehst, wie sich der Tropfen füllt", "text": "Der Tropfen zeigt die heute getrunkenen Milliliter; im Verlauf siehst du Tage, Wochen und Monate." }
+    ],
+    "features": [
+      { "icon": "devices", "title": "iPhone, iPad, Mac und Apple Watch", "text": "Auf dem Mac sitzt die App in der Menüleiste. Dein Trinktagebuch ist auf jedem Gerät dasselbe, synchronisiert über dein iCloud." },
+      { "icon": "glass", "title": "Deine Glasgrößen", "text": "Glas, Tasse, Trinkflasche oder Flasche: Du wählst die Milliliter, und die beiden Größen, die du am häufigsten nutzt, erscheinen direkt in der Mitteilung." },
+      { "icon": "widget", "title": "Widgets und Komplikationen", "text": "Die heutige Gesamtmenge auf dem Home-Bildschirm, auf dem Sperrbildschirm, auf dem Mac-Schreibtisch und auf dem Zifferblatt der Apple Watch." },
+      { "icon": "goal", "title": "Ziel und Uhrzeiten", "text": "Ein Tagesziel in Millilitern oder Unzen, das Zeitfenster, die aktiven Tage und eine Pause, wenn du nicht gestört werden willst." },
+      { "icon": "calendar", "title": "Verlauf und Export", "text": "Kalender, Übersichten und CSV-Export für einen Tag, einen Monat oder einen Zeitraum; du kannst deine Daten auch importieren." },
+      { "icon": "globe", "title": "Hell, dunkel, 10 Sprachen", "text": "Helles, dunkles oder automatisches Design; auf Italienisch, Englisch (USA und Großbritannien), Spanisch, Deutsch, Französisch, Portugiesisch (Portugal und Brasilien), Rumänisch und Niederländisch." }
+    ],
+    "requirements": "Erfordert iOS 17, iPadOS 17, macOS 15 oder watchOS 10 oder neuer."
+  },
+  "why": {
+    "title": "Der Körper hat keinen Wasservorrat",
+    "lead": "Wasser ist der häufigste Bestandteil des menschlichen Körpers: Sein Anteil am Körpergewicht reicht von 75 % bei Neugeborenen bis zu etwa 55 % bei älteren Menschen[[popkin2010]]. Es reguliert die Körpertemperatur, transportiert Nährstoffe, ermöglicht den Nieren, Abfallstoffe auszuscheiden, und hält das Blutvolumen aufrecht.",
+    "paragraphs": [
+      "Jeden Tag verlierst du einen Teil davon über den Atem, den Schweiß und den Urin, und das muss ständig wieder aufgefüllt werden. Für Erwachsene nennt die Europäische Behörde für Lebensmittelsicherheit (EFSA) bei gemäßigten Temperaturen und mäßiger körperlicher Aktivität eine angemessene Zufuhr von etwa <strong>2,0 Litern pro Tag für Frauen</strong> und <strong>2,5 Litern für Männer</strong> – gezählt werden Getränke ebenso wie das Wasser in Lebensmitteln, das etwa 20–30 % davon deckt[[efsa2010]].",
+      "Am Computer, in Besprechungen oder in der Schule vergisst man es leicht. Und mit dem Alter meldet sich der Durst schwächer, wenn der Körper Flüssigkeit verliert, zum Beispiel bei Hitze oder Anstrengung[[kenney2001]]: Deshalb reicht es nicht immer, sich nur auf den Durst zu verlassen."
+    ],
+    "stats": [
+      { "value": "55–75 %", "label": "des Körpergewichts ist Wasser, von Neugeborenen bis zu älteren Menschen" },
+      { "value": "2,0 L", "label": "pro Tag für Frauen (Gesamtwasser, EFSA)" },
+      { "value": "2,5 L", "label": "pro Tag für Männer (Gesamtwasser, EFSA)" }
+    ],
+    "note": "Das sind Referenzwerte für gesunde Erwachsene unter normalen Bedingungen: Hitze, Sport, Schwangerschaft und Stillzeit verändern den Bedarf[[efsa2010]].",
+    "imageAlt": "Eine Person am Schreibtisch trinkt im Morgenlicht ein Glas Wasser"
+  },
+  "benefits": {
+    "title": "Was Wasser laut Studien bewirkt",
+    "lead": "Regelmäßig zu trinken ist kein Heilmittel. Es ist eine einfache Gewohnheit, und die Forschung hat einige ihrer Wirkungen gemessen.",
+    "items": [
+      { "title": "Aufmerksamkeit, Gedächtnis und Stimmung", "text": "Schon ein leichter Flüssigkeitsmangel von etwa 2 % des Körpergewichts kann Aufmerksamkeit, Kurzzeitgedächtnis und Stimmung verschlechtern[[adan2012]]." },
+      { "title": "Nieren und Nierensteine", "text": "Genug zu trinken hilft den Nieren, Abfallstoffe auszuscheiden. In einer Studie mit Menschen nach ihrem ersten Nierenstein hatten diejenigen, die so viel tranken, dass sie mindestens 2 Liter Urin pro Tag ausschieden, in fünf Jahren weniger als halb so viele Rückfälle (12 % gegenüber 27 %)[[borghi1996]]." },
+      { "title": "Temperatur im Griff", "text": "Beim Schwitzen kühlt der Körper ab: Das verlorene Wasser muss ersetzt werden, vor allem bei Hitze und bei körperlicher Aktivität[[popkin2010]]." }
+    ]
+  },
+  "move": {
+    "title": "Das leere Glas ist ein guter Grund aufzustehen",
+    "lead": "Die Erinnerung von PausAqua bittet dich um zwei Dinge auf einmal: aufstehen und trinken.",
+    "paragraphs": [
+      "Die WHO empfiehlt, die Zeit im Sitzen zu begrenzen und sie durch Bewegung jeder Intensität zu ersetzen, auch durch leichte[[who2020]].",
+      "In einer Studie senkten kurze Gehpausen von zwei Minuten alle 20 Minuten den Blutzucker und das Insulin nach dem Essen, verglichen mit ununterbrochenem Sitzen[[dunstan2012]]. Schon das Auffüllen deines Glases ist eine Pause."
+    ],
+    "imageAlt": "Eine Person steht vom Schreibtisch auf und streckt sich am Fenster"
+  },
+  "pressure": {
+    "title": "Wasser und Blutdruck: Was Studien zeigen",
+    "lead": "Wasser ist keine Therapie gegen Bluthochdruck: Studien, in denen die Teilnehmenden mehr Wasser tranken, haben keine klare Wirkung auf den Blutdruck gezeigt[[hakam2024]]. Mit dem Blutdruck hat die Flüssigkeitsversorgung trotzdem zu tun, und zwar auf drei Arten.",
+    "items": [
+      { "title": "Wenn man wenig trinkt", "text": "Wenn der Körper dehydriert ist, funktioniert die Blutdruckregulation schlechter, und Stehen kann Schwindel und Müdigkeit auslösen[[watso2019]]. Bei Menschen mit orthostatischer Hypotonie infolge einer Erkrankung des autonomen Nervensystems hebt ein etwa halber Liter Wasser den Blutdruck innerhalb einer halben Stunde an[[shannon2002]]." },
+      { "title": "Wasser statt Softdrinks", "text": "Zuckerhaltige Getränke sind mit einem höheren Risiko verbunden, Bluthochdruck zu entwickeln[[jayalath2015]]: Sie durch Wasser zu ersetzen, ist eine einfache Umstellung ohne Kalorien." },
+      { "title": "Auf lange Sicht", "text": "Eine Studie, die fast 12.000 Erwachsene 25 Jahre lang begleitet hat, beobachtete: Wer im mittleren Alter einen Natriumwert im Blut im oberen Normalbereich hatte (ein Zeichen für eine schlechtere Flüssigkeitsversorgung), entwickelte häufiger eine Herzinsuffizienz[[dmitrieva2022]]. Das ist ein Zusammenhang, kein Beweis für eine direkte Wirkung." }
+    ],
+    "callout": "Um den Blutdruck zu senken, empfiehlt die Weltgesundheitsorganisation (WHO) vor allem, weniger als 5 g Salz pro Tag zu essen[[who2012]] und sich mehr zu bewegen[[who2020]]. Wenn du Bluthochdruck, eine Herz- oder Nierenerkrankung hast oder dir eine Höchstmenge an Flüssigkeit verordnet wurde, folge den Anweisungen deiner Ärztin oder deines Arztes.",
+    "imageAlt": "Eine Person geht entspannt draußen spazieren, eine Trinkflasche in der Hand"
+  },
+  "weight": {
+    "title": "Wasser und Gewicht: eine Hilfe, keine Diät",
+    "lead": "Ein Glas Wasser allein lässt dich nicht abnehmen. Als Teil einer ausgewogenen Ernährung kann es dich auf einfache Weise unterstützen.",
+    "items": [
+      { "title": "Vor den Mahlzeiten", "text": "In einer kontrollierten Studie nahmen Erwachsene zwischen 55 und 75 Jahren mit kalorienreduzierter Diät, die vor jeder Mahlzeit 500 ml Wasser tranken, in 12 Wochen etwa 2 kg mehr ab als diejenigen, die nur die Diät einhielten[[dennis2010]]. Eine weitere Studie mit Menschen mit Adipositas fand im Schnitt 1,3 kg mehr Gewichtsverlust, wenn sie 30 Minuten vor den Hauptmahlzeiten einen halben Liter tranken: Die Autoren selbst halten das Ergebnis noch für vorläufig[[parretti2015]]." },
+      { "title": "Statt Softdrinks", "text": "Wer zuckerhaltige Getränke, Säfte und Alkohol durch Wasser ersetzt, spart über den Tag Kalorien, ohne neue hinzuzufügen; wie stark sich das auf das Gewicht auswirkt, ist bisher nur wenig untersucht[[daniels2010]]." }
+    ],
+    "callout": "Beim Abnehmen zählen vor allem Ernährung und Bewegung: Lass dich von deiner Ärztin, deinem Arzt oder einer Ernährungsfachkraft beraten, besonders wenn du gesundheitliche Probleme hast.",
+    "imageAlt": "Ein Glas Wasser neben einem Teller mit frischem Gemüse auf einem Holztisch"
+  },
+  "privacy": {
+    "title": "Datenschutz: Deine Daten gehören dir",
+    "paragraphs": [
+      "Dein Trinktagebuch und deine Einstellungen bleiben auf deinem Gerät. PausAqua braucht kein Konto, sammelt keine personenbezogenen Daten, zeigt keine Werbung und verwendet keine Tracking-Systeme.",
+      "Wenn du die Synchronisierung aktivierst, laufen die Daten über dein privates iCloud, auf das der Entwickler keinen Zugriff hat. Die Apple Watch erhält sie direkt von deinem iPhone.",
+      "CSV-Exporte erstellst du selbst, und sie bleiben dort, wo du sie speicherst.",
+      "Diese Website verwendet keine Cookies, lädt keine Inhalte von anderen Websites und enthält keine Analysewerkzeuge. Der Dienst, der sie hostet, kann aus Sicherheitsgründen technische Daten der Besuche protokollieren, etwa die IP-Adresse."
+    ],
+    "contact": "Bei Fragen zum Datenschutz schreib an",
+    "updated": "Zuletzt aktualisiert: 7. Dezember 2026"
+  },
+  "disclaimer": {
+    "title": "PausAqua ist kein Medizinprodukt",
+    "paragraphs": [
+      "PausAqua ist eine Wellness-App: eine Erinnerung, über den Tag Wasser zu trinken und Pausen zu machen. <strong>Sie ist kein Medizinprodukt</strong> im Sinne der Verordnung (EU) 2017/745[[mdr2017]] und dient nicht dazu, irgendeine Krankheit zu diagnostizieren, zu verhüten, zu überwachen, zu behandeln oder zu lindern.",
+      "Die Informationen auf dieser Seite dienen nur der Aufklärung, nennen die wissenschaftlichen Quellen, aus denen sie stammen, und ersetzen nicht den Rat deiner Ärztin oder deines Arztes. Die Werte, die die App vorschlägt, etwa das Tagesziel, sind allgemeine Richtwerte und keine Verordnungen.",
+      "Mehr zu trinken ist nicht für alle gut. Wenn du eine Nieren- oder Herzerkrankung hast (zum Beispiel eine Herzinsuffizienz), Diuretika oder andere Medikamente nimmst, die auf den Flüssigkeitshaushalt wirken, schwanger bist oder dir eine Begrenzung der Trinkmenge empfohlen wurde, frag deine Ärztin oder deinen Arzt, wie viel Wasser du trinken solltest. Sehr große Mengen in kurzer Zeit zu trinken, kann gefährlich sein[[adrogue2000]]."
+    ]
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      { "q": "Wie viel Wasser sollte ich am Tag trinken?", "a": "Für gesunde Erwachsene nennt die EFSA etwa 2,0 Liter pro Tag für Frauen und 2,5 Liter für Männer, einschließlich des Wassers aus Lebensmitteln[[efsa2010]]. Der Bedarf ändert sich mit Hitze, Sport, Alter und Gesundheitszustand: Wenn du unsicher bist, frag deine Ärztin oder deinen Arzt." },
+      { "q": "Ersetzt PausAqua den ärztlichen Rat?", "a": "Die App ist eine Erinnerung für dein Wohlbefinden, kein Medizinprodukt: Sie stellt keine Diagnosen und gibt keine Behandlungsempfehlungen. Für deine Gesundheit bleibt deine Ärztin oder dein Arzt die erste Ansprechperson." },
+      { "q": "Funktioniert sie auch ohne Apple Watch?", "a": "Ja. Sie funktioniert auch allein auf iPhone, iPad und Mac; die Apple Watch ist ein zusätzlicher Komfort, um direkt am Handgelenk zu antworten." },
+      { "q": "Werden meine Daten mit jemandem geteilt?", "a": "Sie bleiben auf deinen Geräten und, wenn du willst, in deinem privaten iCloud. Kein Konto, keine Werbung, kein Tracking." },
+      { "q": "Kann ich wählen, wann ich Erinnerungen bekomme?", "a": "Ja: Du kannst den Abstand zwischen den Erinnerungen, das Zeitfenster und die Wochentage einstellen und die Erinnerungen jederzeit pausieren." },
+      { "q": "Was passiert, wenn ich nicht antworte?", "a": "Die App wiederholt die Frage nach einer Minute; nach einigen „Noch nicht“ oder wenn du nicht antwortest, geht sie zur nächsten Erinnerung über und vermerkt das im Trinktagebuch." },
+      { "q": "Wann ist die App verfügbar?", "a": "PausAqua wird gerade getestet. Sobald die App im App Store ist, führt dich die Schaltfläche oben auf der Seite direkt dorthin." }
+    ]
+  },
+  "closing": {
+    "title": "Trink ein Glas. Steh auf. Mach weiter.",
+    "story": "Ich habe PausAqua für mich selbst geschrieben: Ich verbringe meine Tage am Computer und habe immer wieder vergessen, zu trinken und aufzustehen. Ich war der Erste, der die App benutzt hat, und ich nutze sie jeden Tag auf Mac, iPhone, iPad und Apple Watch.",
+    "signature": "Ivan Luminaria, Entwickler von PausAqua"
+  },
+  "sources": {
+    "title": "Quellen",
+    "lead": "Die Gesundheitsinformationen auf dieser Seite beruhen auf diesen Veröffentlichungen: Leitlinien öffentlicher Stellen und Studien aus wissenschaftlichen Fachzeitschriften mit Peer-Review."
+  },
+  "footer": {
+    "tagline": "Eine Erinnerung, Wasser zu trinken und Pausen zu machen, auf iPhone, iPad, Mac und Apple Watch.",
+    "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud und App Store sind Marken von Apple Inc., eingetragen in den USA und weiteren Ländern."
+  }
+}

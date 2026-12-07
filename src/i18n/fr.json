@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "title": "PausAqua : rappel pour boire de l’eau et faire des pauses",
+    "description": "Rappel pour boire de l’eau et te lever de ton bureau, sur iPhone, iPad, Mac et Apple Watch. Les bienfaits de l’eau, expliqués avec des sources scientifiques.",
+    "ogTitle": "PausAqua — bois un verre, lève-toi, repars"
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "menu": "Sections de la page",
+    "sourceLabel": "Source",
+    "backToTop": "Retour en haut",
+    "imagePending": "Image à venir"
+  },
+  "nav": {
+    "app": "Comment ça marche",
+    "why": "Pourquoi boire",
+    "pressure": "Tension",
+    "weight": "Poids",
+    "privacy": "Confidentialité",
+    "faq": "Questions"
+  },
+  "hero": {
+    "eyebrow": "Rappel pour boire de l’eau · iPhone, iPad, Mac et Apple Watch",
+    "title": "Bois un verre. Lève-toi. Repars.",
+    "subtitle": "Tu travailles ou tu étudies sur ton ordinateur, et les heures filent. Toutes les 25 minutes, PausAqua t’invite à te lever et à boire un verre d’eau, puis te pose une seule question : « As-tu bu ? ». La goutte tient le compte de ta journée.",
+    "ctaSoon": "Bientôt sur l’App Store",
+    "ctaStore": "Télécharger dans l’App Store",
+    "ctaSecondary": "Comment ça marche",
+    "badge": "Ce n’est pas un dispositif médical : c’est une aide pour ton bien-être.",
+    "dropLabel": "aujourd’hui"
+  },
+  "moments": {
+    "title": "Tu te reconnais dans l’un de ces moments ?",
+    "items": [
+      { "title": "Le soir, et la gourde est encore pleine", "text": "Le travail t’absorbe et la gourde reste sur le bureau, là où tu l’avais posée le matin." },
+      { "title": "Trois heures sur ta chaise sans t’en rendre compte", "text": "Une réunion se termine, une autre commence, et pendant ce temps tu n’as pas quitté ta chaise une seule fois." },
+      { "title": "La notification « Bois » balayée d’un geste", "text": "Un rappel qui dit seulement « Bois » se ferme en une seconde et ne laisse aucune trace." }
+    ]
+  },
+  "app": {
+    "title": "Une alerte, une question, une goutte",
+    "lead": "Comment ça marche : l’app travaille en arrière-plan et ne te demande qu’une seule chose.",
+    "steps": [
+      { "title": "Tu reçois l’alerte", "text": "Toutes les 25 minutes, ou selon l’intervalle que tu choisis, aux heures et les jours que tu as définis : « Lève-toi, dégourdis-toi les jambes et bois un verre d’eau »." },
+      { "title": "Tu réponds à la question", "text": "Une minute plus tard arrive « As-tu bu ? » : Oui avec la taille de ton verre, Pas encore ou Passer. Tu réponds depuis la notification, sur iPhone, iPad, Mac ou Apple Watch. La prochaine alerte se cale sur ta réponse." },
+      { "title": "Tu regardes la goutte se remplir", "text": "La goutte affiche les millilitres bus aujourd’hui ; l’Historique te montre les jours, les semaines et les mois." }
+    ],
+    "features": [
+      { "icon": "devices", "title": "iPhone, iPad, Mac et Apple Watch", "text": "Sur le Mac, l’app se loge dans la barre des menus. Ton journal est le même sur chaque appareil, synchronisé via ton iCloud." },
+      { "icon": "glass", "title": "Tes tailles de verre", "text": "Verre, tasse, gourde ou bouteille : choisis les millilitres, et les deux tailles que tu utilises le plus apparaissent directement dans la notification." },
+      { "icon": "widget", "title": "Widgets et complications", "text": "Le total du jour sur l’écran d’accueil, sur l’écran verrouillé, sur le bureau du Mac et sur le cadran de l’Apple Watch." },
+      { "icon": "goal", "title": "Objectif et horaires", "text": "Un objectif quotidien en millilitres ou en onces, la plage horaire, les jours actifs et une pause quand tu ne veux pas être dérangé." },
+      { "icon": "calendar", "title": "Historique et exportation", "text": "Calendrier, récapitulatifs et exportation CSV d’un jour, d’un mois ou d’une période ; tu peux aussi importer tes données." },
+      { "icon": "globe", "title": "Clair, sombre, 10 langues", "text": "Thème clair, sombre ou automatique ; en italien, anglais (États-Unis et Royaume-Uni), espagnol, allemand, français, portugais (Portugal et Brésil), roumain et néerlandais." }
+    ],
+    "requirements": "Nécessite iOS 17, iPadOS 17, macOS 15 ou watchOS 10, ou une version ultérieure."
+  },
+  "why": {
+    "title": "Le corps n’a pas de réserve d’eau",
+    "lead": "L’eau est la substance la plus présente dans le corps humain : elle va de 75 % du poids chez les nouveau-nés à environ 55 % chez les personnes âgées[[popkin2010]]. Elle régule la température, transporte les nutriments, permet aux reins d’éliminer les déchets et maintient le volume sanguin.",
+    "paragraphs": [
+      "Chaque jour, tu en perds une partie par la respiration, la transpiration et les urines, et il faut la remplacer en continu. Pour les adultes, à température et activité physique modérées, l’Autorité européenne de sécurité des aliments (EFSA) indique un apport adéquat d’environ <strong>2,0 litres par jour pour les femmes</strong> et <strong>2,5 litres pour les hommes</strong>, en comptant à la fois les boissons et l’eau contenue dans les aliments, qui en couvre environ 20–30 %[[efsa2010]].",
+      "Devant l’ordinateur, en réunion ou à l’école, on l’oublie facilement. Et avec l’âge, la soif réagit moins quand le corps perd de l’eau, par exemple avec la chaleur ou l’effort[[kenney2001]] : c’est pourquoi se fier uniquement à la soif ne suffit pas toujours."
+    ],
+    "stats": [
+      { "value": "55–75 %", "label": "du poids corporel, c’est de l’eau, des nouveau-nés aux personnes âgées" },
+      { "value": "2,0 L", "label": "par jour pour les femmes (eau totale, EFSA)" },
+      { "value": "2,5 L", "label": "par jour pour les hommes (eau totale, EFSA)" }
+    ],
+    "note": "Ce sont des valeurs de référence pour des adultes en bonne santé, dans des conditions normales : la chaleur, le sport, la grossesse et l’allaitement modifient les besoins[[efsa2010]].",
+    "imageAlt": "Une personne à son bureau boit un verre d’eau dans la lumière du matin"
+  },
+  "benefits": {
+    "title": "Ce que fait l’eau, d’après les études",
+    "lead": "Boire régulièrement n’est pas un traitement. C’est une habitude simple, et la recherche en a mesuré certains effets.",
+    "items": [
+      { "title": "Attention, mémoire et humeur", "text": "Une déshydratation même légère, autour de 2 % du poids corporel, peut altérer l’attention, la mémoire à court terme et l’humeur[[adan2012]]." },
+      { "title": "Reins et calculs rénaux", "text": "Boire suffisamment aide les reins à éliminer les déchets. Dans une étude menée auprès de personnes ayant eu un premier calcul rénal, celles qui buvaient assez pour produire au moins 2 litres d’urine par jour ont eu, en cinq ans, moins de la moitié de récidives (12 % contre 27 %)[[borghi1996]]." },
+      { "title": "La température sous contrôle", "text": "En transpirant, le corps se refroidit : l’eau perdue doit être remplacée, surtout quand il fait chaud et pendant l’activité physique[[popkin2010]]." }
+    ]
+  },
+  "move": {
+    "title": "Le verre vide, une bonne excuse pour te lever",
+    "lead": "L’alerte de PausAqua te demande deux choses à la fois : te lever et boire.",
+    "paragraphs": [
+      "L’OMS recommande de limiter le temps passé assis et de le remplacer par une activité de n’importe quelle intensité, même légère[[who2020]].",
+      "Dans une étude, de courtes pauses de deux minutes de marche toutes les 20 minutes ont réduit la glycémie et l’insuline après le repas par rapport au fait de rester assis sans interruption[[dunstan2012]]. Aller remplir ton verre, c’est déjà une pause."
+    ],
+    "imageAlt": "Une personne se lève de son bureau et s’étire près de la fenêtre"
+  },
+  "pressure": {
+    "title": "Eau et tension artérielle : ce que disent les études",
+    "lead": "L’eau n’est pas un traitement contre l’hypertension : les études qui ont fait boire plus d’eau n’ont pas montré d’effet clair sur la tension[[hakam2024]]. L’hydratation a tout de même un lien avec la tension, de trois façons.",
+    "items": [
+      { "title": "Quand on boit peu", "text": "Quand le corps est déshydraté, la régulation de la tension fonctionne moins bien et rester debout peut provoquer des vertiges et de la fatigue[[watso2019]]. Chez les personnes souffrant d’hypotension orthostatique due à une maladie du système nerveux autonome, boire environ un demi-litre d’eau fait monter la tension dans la demi-heure[[shannon2002]]." },
+      { "title": "L’eau à la place des sodas", "text": "Les boissons sucrées sont associées à un risque plus élevé de développer une hypertension[[jayalath2015]] : les remplacer par de l’eau est un changement simple et sans calories." },
+      { "title": "Sur le long terme", "text": "Une étude qui a suivi près de 12 000 adultes pendant 25 ans a observé que les personnes qui, vers le milieu de leur vie, avaient un taux de sodium sanguin dans le haut des valeurs normales (signe d’une hydratation moins bonne) développaient plus souvent une insuffisance cardiaque[[dmitrieva2022]]. C’est une association, pas la preuve d’un effet direct." }
+    ],
+    "callout": "Pour faire baisser la tension, l’Organisation mondiale de la santé (OMS) recommande surtout de consommer moins de 5 g de sel par jour[[who2012]] et de bouger davantage[[who2020]]. Si tu as de l’hypertension, une maladie cardiaque ou rénale, ou si on t’a prescrit une quantité de liquides à ne pas dépasser, suis les indications de ton médecin.",
+    "imageAlt": "Une personne se promène détendue en plein air, une gourde à la main"
+  },
+  "weight": {
+    "title": "Eau et poids : un coup de pouce, pas un régime",
+    "lead": "Un verre d’eau, à lui seul, ne fait pas maigrir. Dans une alimentation équilibrée, il peut te donner un coup de main, tout simplement.",
+    "items": [
+      { "title": "Avant les repas", "text": "Dans une étude contrôlée, des adultes de 55 à 75 ans suivant un régime hypocalorique qui buvaient 500 ml d’eau avant chaque repas ont perdu environ 2 kg de plus en 12 semaines que ceux qui suivaient seulement le régime[[dennis2010]]. Une autre étude menée chez des personnes en situation d’obésité a trouvé en moyenne 1,3 kg de plus en buvant un demi-litre 30 minutes avant les repas principaux : selon les auteurs, ce résultat reste préliminaire[[parretti2015]]." },
+      { "title": "À la place des sodas", "text": "Remplacer les boissons sucrées, les jus et l’alcool par de l’eau enlève des calories à ta journée sans en ajouter d’autres ; les études sur l’effet réel sur le poids sont encore peu nombreuses[[daniels2010]]." }
+    ],
+    "callout": "Pour perdre du poids, ce sont surtout l’alimentation et l’activité physique qui comptent : demande conseil à ton médecin ou à un nutritionniste, en particulier si tu as des problèmes de santé.",
+    "imageAlt": "Un verre d’eau à côté d’une assiette de légumes frais sur une table en bois"
+  },
+  "privacy": {
+    "title": "Confidentialité : tes données restent à toi",
+    "paragraphs": [
+      "Ton journal et tes réglages restent sur ton appareil. PausAqua ne demande pas de compte, ne collecte aucune donnée personnelle, n’affiche pas de publicité et n’utilise aucun système de suivi.",
+      "Si tu actives la synchronisation, les données passent par ton iCloud privé, auquel le développeur n’a pas accès. L’Apple Watch les reçoit directement de ton iPhone.",
+      "Les exportations CSV, c’est toi qui les crées, et elles restent là où tu décides de les enregistrer.",
+      "Ce site n’utilise pas de cookies, ne charge aucune ressource depuis d’autres sites et ne contient aucun outil d’analyse. Le service qui l’héberge peut enregistrer des données techniques sur les visites, comme l’adresse IP, pour des raisons de sécurité."
+    ],
+    "contact": "Pour toute question sur la confidentialité, écris à",
+    "updated": "Dernière mise à jour : 7 décembre 2026"
+  },
+  "disclaimer": {
+    "title": "PausAqua n’est pas un dispositif médical",
+    "paragraphs": [
+      "PausAqua est une app de bien-être : un rappel pour boire de l’eau et faire des pauses au cours de la journée. <strong>Ce n’est pas un dispositif médical</strong> au sens du Règlement (UE) 2017/745[[mdr2017]] et elle ne sert à diagnostiquer, prévenir, surveiller, traiter ou atténuer aucune maladie.",
+      "Les informations de cette page sont données uniquement à titre informatif, indiquent les sources scientifiques dont elles proviennent et ne remplacent pas l’avis de ton médecin. Les valeurs proposées par l’app, comme l’objectif quotidien, sont des repères généraux et non des prescriptions.",
+      "Boire plus ne convient pas à tout le monde. Si tu as une maladie rénale ou cardiaque (par exemple une insuffisance cardiaque), si tu prends des diurétiques ou d’autres médicaments qui agissent sur les liquides, si tu es enceinte ou si on t’a indiqué une restriction hydrique, demande à ton médecin quelle quantité d’eau boire. Boire de très grandes quantités en peu de temps peut être dangereux[[adrogue2000]]."
+    ]
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      { "q": "Combien d’eau dois-je boire par jour ?", "a": "Pour les adultes en bonne santé, l’EFSA indique environ 2,0 litres par jour pour les femmes et 2,5 litres pour les hommes, en comptant aussi l’eau des aliments[[efsa2010]]. Les besoins varient avec la chaleur, le sport, l’âge et l’état de santé : en cas de doute, demande à ton médecin." },
+      { "q": "PausAqua remplace-t-elle l’avis du médecin ?", "a": "C’est un rappel pour le bien-être, pas un dispositif médical : elle ne pose aucun diagnostic et ne donne aucune indication de traitement. Pour ta santé, la référence reste ton médecin." },
+      { "q": "Ça marche aussi sans Apple Watch ?", "a": "Oui. Elle fonctionne aussi uniquement sur iPhone, iPad ou Mac ; l’Apple Watch est un petit plus pour répondre depuis ton poignet." },
+      { "q": "Mes données sont-elles partagées avec quelqu’un ?", "a": "Elles restent sur tes appareils et, si tu le choisis, dans ton iCloud privé. Pas de compte, pas de publicité, pas de suivi." },
+      { "q": "Puis-je choisir quand recevoir les alertes ?", "a": "Oui : tu peux régler l’intervalle entre deux alertes, la plage horaire et les jours de la semaine, et mettre les rappels en pause quand tu veux." },
+      { "q": "Que se passe-t-il si je ne réponds pas ?", "a": "L’app repose la question au bout d’une minute ; après quelques « Pas encore », ou si tu ne réponds pas, elle passe à l’alerte suivante et le note dans le journal." },
+      { "q": "Quand sera-t-elle disponible ?", "a": "PausAqua est en phase de test. Quand elle sera sur l’App Store, le bouton en haut de la page mènera directement à sa fiche." }
+    ]
+  },
+  "closing": {
+    "title": "Bois un verre. Lève-toi. Repars.",
+    "story": "J’ai écrit PausAqua pour moi : je passe mes journées devant l’ordinateur et j’oubliais de boire et de me lever. J’ai été le premier à l’utiliser, et je m’en sers chaque jour sur Mac, iPhone, iPad et Apple Watch.",
+    "signature": "Ivan Luminaria, développeur de PausAqua"
+  },
+  "sources": {
+    "title": "Sources",
+    "lead": "Les informations de santé de cette page s’appuient sur ces publications : recommandations d’organismes publics et études parues dans des revues scientifiques à comité de lecture."
+  },
+  "footer": {
+    "tagline": "Un rappel pour boire de l’eau et faire des pauses, sur iPhone, iPad, Mac et Apple Watch.",
+    "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud et App Store sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays."
+  }
+}

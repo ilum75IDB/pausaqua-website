@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "title": "PausAqua: memento să bei apă și să faci pauze la calculator",
+    "description": "Memento să bei apă și să te ridici de la birou, pe iPhone, iPad, Mac și Apple Watch. De ce contează hidratarea, explicat cu ajutorul surselor științifice.",
+    "ogTitle": "PausAqua — bea un pahar, ridică-te, continuă"
+  },
+  "ui": {
+    "skip": "Sari la conținut",
+    "language": "Limbă",
+    "menu": "Secțiunile paginii",
+    "sourceLabel": "Sursă",
+    "backToTop": "Înapoi sus",
+    "imagePending": "Imaginea vine în curând"
+  },
+  "nav": {
+    "app": "Cum funcționează",
+    "why": "De ce să bei",
+    "pressure": "Tensiune",
+    "weight": "Greutate",
+    "privacy": "Confidențialitate",
+    "faq": "Întrebări"
+  },
+  "hero": {
+    "eyebrow": "Memento pentru apă · iPhone, iPad, Mac și Apple Watch",
+    "title": "Bea un pahar. Ridică-te. Continuă.",
+    "subtitle": "Lucrezi sau înveți la calculator, iar orele trec. La fiecare 25 de minute, PausAqua te invită să te ridici și să bei un pahar cu apă, apoi îți pune o singură întrebare: „Ai băut?” Picătura ține socoteala zilei tale.",
+    "ctaSoon": "În curând în App Store",
+    "ctaStore": "Descarcă din App Store",
+    "ctaSecondary": "Cum funcționează",
+    "badge": "Nu este un dispozitiv medical: este un ajutor pentru starea ta de bine.",
+    "dropLabel": "azi"
+  },
+  "moments": {
+    "title": "Te regăsești în vreunul dintre aceste momente?",
+    "items": [
+      { "title": "E seară, iar bidonul e încă plin", "text": "Munca te absoarbe, iar bidonul rămâne pe birou, exact unde l-ai pus dimineață." },
+      { "title": "Trei ore pe scaun fără să-ți dai seama", "text": "Se termină o ședință, începe alta, și între timp nu te-ai ridicat nici măcar o dată." },
+      { "title": "Notificarea „bea apă”, închisă dintr-un gest", "text": "Un memento care spune doar „bea apă” se închide într-o secundă și nu lasă nicio urmă." }
+    ]
+  },
+  "app": {
+    "title": "O alertă, o întrebare, o picătură",
+    "lead": "Cum funcționează: aplicația lucrează în fundal și îți cere un singur lucru.",
+    "steps": [
+      { "title": "Primești alerta", "text": "La fiecare 25 de minute sau la intervalul pe care îl alegi, în orele și în zilele pe care le setezi: „Ridică-te, dezmorțește-ți picioarele și bea un pahar cu apă”." },
+      { "title": "Răspunzi la întrebare", "text": "După un minut vine „Ai băut?”: Da cu mărimea paharului tău, Încă nu sau Omite. Răspunzi din notificare sau de pe iPhone, iPad, Mac ori Apple Watch. Următoarea alertă pornește de la răspunsul tău." },
+      { "title": "Vezi cum se umple picătura", "text": "Picătura arată mililitrii băuți azi; Istoricul îți arată zilele, săptămânile și lunile." }
+    ],
+    "features": [
+      { "icon": "devices", "title": "iPhone, iPad, Mac și Apple Watch", "text": "Pe Mac, aplicația stă în bara de meniuri. Jurnalul este același pe fiecare dispozitiv, sincronizat prin iCloud-ul tău." },
+      { "icon": "glass", "title": "Mărimile tale", "text": "Pahar, cană, bidon sau sticlă: alegi mililitrii, iar cele două mărimi pe care le folosești cel mai des apar direct în notificare." },
+      { "icon": "widget", "title": "Widgeturi și complicații", "text": "Totalul de azi pe ecranul principal, pe ecranul de blocare, pe desktopul Mac-ului și pe cadranul Apple Watch." },
+      { "icon": "goal", "title": "Obiectiv și program", "text": "Un obiectiv zilnic în mililitri sau în uncii lichide, intervalul orar, zilele active și o pauză atunci când vrei liniște." },
+      { "icon": "calendar", "title": "Istoric și export", "text": "Calendar, rezumate și export CSV pentru o zi, o lună sau o perioadă; poți și să-ți imporți datele." },
+      { "icon": "globe", "title": "Luminos, întunecat, 10 limbi", "text": "Temă luminoasă, întunecată sau automată; în italiană, engleză (SUA și Regatul Unit), spaniolă, germană, franceză, portugheză (Portugalia și Brazilia), română și neerlandeză." }
+    ],
+    "requirements": "Necesită iOS 17, iPadOS 17, macOS 15 sau watchOS 10 ori versiuni ulterioare."
+  },
+  "why": {
+    "title": "Corpul nu are o rezervă de apă",
+    "lead": "Apa este substanța cea mai prezentă în corpul omenesc: variază de la 75% din greutate la nou-născuți până la aproximativ 55% la vârstnici[[popkin2010]]. Reglează temperatura, transportă nutrienții, le permite rinichilor să elimine deșeurile și menține volumul sângelui.",
+    "paragraphs": [
+      "În fiecare zi pierzi o parte din ea prin respirație, transpirație și urină, iar aceasta trebuie înlocuită continuu. Pentru adulți, la temperaturi și activitate fizică moderate, Autoritatea Europeană pentru Siguranța Alimentară (EFSA) indică un aport adecvat de aproximativ <strong>2,0 litri pe zi pentru femei</strong> și <strong>2,5 litri pentru bărbați</strong>, socotind atât băuturile, cât și apa din alimente, care acoperă cam 20–30% din acest necesar[[efsa2010]].",
+      "La calculator, în ședințe sau la școală e ușor să uiți. Iar odată cu vârsta setea reacționează mai slab când corpul pierde lichide, de exemplu pe căldură sau la efort[[kenney2001]]: de aceea nu e întotdeauna suficient să te bazezi doar pe sete."
+    ],
+    "stats": [
+      { "value": "55–75%", "label": "din greutatea corpului este apă, de la nou-născuți la vârstnici" },
+      { "value": "2,0 L", "label": "pe zi pentru femei (apă totală, EFSA)" },
+      { "value": "2,5 L", "label": "pe zi pentru bărbați (apă totală, EFSA)" }
+    ],
+    "note": "Sunt valori de referință pentru adulți sănătoși, în condiții normale: căldura, sportul, sarcina și alăptarea schimbă necesarul[[efsa2010]].",
+    "imageAlt": "O persoană la birou bea un pahar cu apă în lumina dimineții"
+  },
+  "benefits": {
+    "title": "Ce face apa, potrivit studiilor",
+    "lead": "Să bei apă regulat nu e un leac. E un obicei simplu, iar cercetările i-au măsurat câteva efecte.",
+    "items": [
+      { "title": "Atenție, memorie și dispoziție", "text": "Chiar și o deshidratare ușoară, în jur de 2% din greutatea corporală, poate înrăutăți atenția, memoria de scurtă durată și starea de spirit[[adan2012]]." },
+      { "title": "Rinichii și calculii renali", "text": "Dacă bei suficientă apă, îți ajuți rinichii să elimine deșeurile. Într-un studiu pe persoane aflate la primul calcul renal, cei care beau atât de mult încât să producă cel puțin 2 litri de urină pe zi au avut în cinci ani mai puțin de jumătate din numărul de recidive (12% față de 27%)[[borghi1996]]." },
+      { "title": "Temperatura sub control", "text": "Prin transpirație corpul se răcorește: apa pierdută trebuie înlocuită, mai ales pe căldură și în timpul activității fizice[[popkin2010]]." }
+    ]
+  },
+  "move": {
+    "title": "Paharul gol e un motiv bun să te ridici",
+    "lead": "Alerta PausAqua îți cere două lucruri deodată: să te ridici și să bei.",
+    "paragraphs": [
+      "Organizația Mondială a Sănătății (OMS) recomandă să limitezi timpul petrecut stând jos și să-l înlocuiești cu activitate fizică de orice intensitate, chiar și ușoară[[who2020]].",
+      "Într-un studiu, pauze scurte de două minute de mers la fiecare 20 de minute au redus glicemia și insulina după masă, comparativ cu statul pe scaun fără întreruperi[[dunstan2012]]. Să mergi să-ți umpli paharul este deja o pauză."
+    ],
+    "imageAlt": "O persoană se ridică de la birou și se întinde lângă fereastră"
+  },
+  "pressure": {
+    "title": "Apa și tensiunea arterială: ce spun studiile",
+    "lead": "Apa nu este un tratament pentru tensiunea arterială mare: studiile în care participanții au băut mai multă apă nu au arătat efecte clare asupra tensiunii[[hakam2024]]. Hidratarea are totuși legătură cu tensiunea, în trei feluri.",
+    "items": [
+      { "title": "Când bei prea puțin", "text": "Când corpul este deshidratat, reglarea tensiunii funcționează mai prost, iar statul în picioare poate provoca amețeli și oboseală[[watso2019]]. La persoanele cu hipotensiune ortostatică din cauza unor boli ale sistemului nervos autonom, aproximativ o jumătate de litru de apă băută crește tensiunea în decurs de o jumătate de oră[[shannon2002]]." },
+      { "title": "Apă în locul sucurilor", "text": "Băuturile îndulcite sunt asociate cu un risc mai mare de a dezvolta hipertensiune[[jayalath2015]]: să le înlocuiești cu apă este o schimbare simplă și fără calorii." },
+      { "title": "Pe termen lung", "text": "Un studiu care a urmărit aproape 12.000 de adulți timp de 25 de ani a observat că persoanele care la vârsta mijlocie aveau sodiul din sânge în partea de sus a valorilor normale (un semn de hidratare mai slabă) dezvoltau mai des insuficiență cardiacă[[dmitrieva2022]]. Este o asociere, nu dovada unui efect direct." }
+    ],
+    "callout": "Pentru scăderea tensiunii, OMS recomandă mai ales reducerea sării la sub 5 g pe zi[[who2012]] și mai multă mișcare[[who2020]]. Dacă ai tensiune mare, o boală de inimă sau de rinichi ori ți s-a prescris o cantitate de lichide pe care să nu o depășești, urmează indicațiile medicului tău.",
+    "imageAlt": "O persoană se plimbă relaxată în aer liber, cu un bidon în mână"
+  },
+  "weight": {
+    "title": "Apa și greutatea: un ajutor, nu o dietă",
+    "lead": "Un pahar cu apă nu te face să slăbești de unul singur. Într-o alimentație echilibrată te poate ajuta, într-un mod simplu.",
+    "items": [
+      { "title": "Înainte de mese", "text": "Într-un studiu controlat, adulții între 55 și 75 de ani aflați la o dietă hipocalorică, care beau 500 ml de apă înainte de fiecare masă, au slăbit cu aproximativ 2 kg mai mult în 12 săptămâni decât cei care țineau doar dieta[[dennis2010]]. Un alt studiu, la persoane cu obezitate, a găsit în medie 1,3 kg în plus la cei care beau o jumătate de litru cu 30 de minute înainte de mesele principale: autorii îl consideră un rezultat încă preliminar[[parretti2015]]." },
+      { "title": "În locul sucurilor", "text": "Dacă înlocuiești băuturile îndulcite, sucurile de fructe și alcoolul cu apă, scoți calorii din ziua ta fără să adaugi altele; studiile despre cât influențează asta greutatea sunt încă puține[[daniels2010]]." }
+    ],
+    "callout": "Pentru a slăbi contează mai ales alimentația și mișcarea: cere sfatul medicului tău sau al unui nutriționist, în special dacă ai probleme de sănătate.",
+    "imageAlt": "Un pahar cu apă lângă o farfurie cu legume proaspete, pe o masă de lemn"
+  },
+  "privacy": {
+    "title": "Confidențialitate: datele tale rămân ale tale",
+    "paragraphs": [
+      "Jurnalul cu ce ai băut și setările rămân pe dispozitivul tău. PausAqua nu cere un cont, nu colectează date personale, nu afișează reclame și nu folosește sisteme de urmărire.",
+      "Dacă activezi sincronizarea, datele circulă prin iCloud-ul tău privat, la care dezvoltatorul nu are acces. Apple Watch le primește direct de la iPhone-ul tău.",
+      "Exporturile CSV le creezi tu și rămân acolo unde alegi să le salvezi.",
+      "Acest site nu folosește cookie-uri, nu încarcă resurse de pe alte site-uri și nu conține instrumente de analiză. Serviciul care îl găzduiește poate înregistra date tehnice despre vizite, cum ar fi adresa IP, din motive de securitate."
+    ],
+    "contact": "Pentru întrebări despre confidențialitate, scrie la",
+    "updated": "Ultima actualizare: 7 decembrie 2026"
+  },
+  "disclaimer": {
+    "title": "PausAqua nu este un dispozitiv medical",
+    "paragraphs": [
+      "PausAqua este o aplicație pentru starea de bine: un memento să bei apă și să faci pauze în timpul zilei. <strong>Nu este un dispozitiv medical</strong> în sensul definit de Regulamentul (UE) 2017/745[[mdr2017]] și nu are rolul de a diagnostica, preveni, monitoriza, trata sau ameliora vreo boală.",
+      "Informațiile de pe această pagină au doar scop informativ, indică sursele științifice din care provin și nu înlocuiesc sfatul medicului. Valorile propuse de aplicație, precum obiectivul zilnic, sunt repere generale, nu prescripții.",
+      "Să bei mai multă apă nu este potrivit pentru oricine. Dacă ai o boală de rinichi sau de inimă (de exemplu insuficiență cardiacă), dacă iei diuretice sau alte medicamente care influențează lichidele din corp, dacă ești însărcinată sau dacă ți s-a recomandat să limitezi lichidele, întreabă-ți medicul câtă apă să bei. Să bei cantități foarte mari într-un timp scurt poate fi periculos[[adrogue2000]]."
+    ]
+  },
+  "faq": {
+    "title": "Întrebări frecvente",
+    "items": [
+      { "q": "Câtă apă ar trebui să beau pe zi?", "a": "Pentru adulții sănătoși, EFSA indică aproximativ 2,0 litri pe zi pentru femei și 2,5 litri pentru bărbați, inclusiv apa din alimente[[efsa2010]]. Necesarul se schimbă în funcție de căldură, sport, vârstă și starea de sănătate: dacă ai dubii, întreabă-ți medicul." },
+      { "q": "PausAqua înlocuiește sfatul medicului?", "a": "Este un memento pentru starea de bine, nu un dispozitiv medical: nu pune diagnostice și nu oferă indicații de tratament. Pentru sănătatea ta, reperul rămâne medicul tău." },
+      { "q": "Funcționează și fără Apple Watch?", "a": "Da. Funcționează pe iPhone, iPad și Mac, chiar și pe unul singur; Apple Watch este o comoditate în plus, ca să răspunzi direct de la încheietură." },
+      { "q": "Datele mele sunt partajate cu cineva?", "a": "Rămân pe dispozitivele tale și, dacă alegi asta, în iCloud-ul tău privat. Fără cont, fără reclame, fără urmărire." },
+      { "q": "Pot alege când primesc alertele?", "a": "Da: poți seta timpul dintre două alerte, intervalul orar și zilele săptămânii și poți pune mementourile pe pauză oricând vrei." },
+      { "q": "Ce se întâmplă dacă nu răspund?", "a": "Aplicația repetă întrebarea după un minut; după câteva „Încă nu” sau dacă nu răspunzi, trece la următoarea alertă și notează asta în jurnal." },
+      { "q": "Când va fi disponibilă?", "a": "PausAqua este în faza de testare. Când va fi în App Store, butonul din partea de sus a paginii te va duce direct la pagina aplicației." }
+    ]
+  },
+  "closing": {
+    "title": "Bea un pahar. Ridică-te. Continuă.",
+    "story": "Am scris PausAqua pentru mine: îmi petrec zilele la calculator și uitam să beau apă și să mă ridic. Am fost primul care a folosit-o și o folosesc în fiecare zi pe Mac, iPhone, iPad și Apple Watch.",
+    "signature": "Ivan Luminaria, dezvoltatorul PausAqua"
+  },
+  "sources": {
+    "title": "Surse",
+    "lead": "Informațiile despre sănătate de pe această pagină se bazează pe aceste publicații: ghiduri ale instituțiilor publice și studii apărute în reviste științifice evaluate de specialiști (peer review)."
+  },
+  "footer": {
+    "tagline": "Un memento să bei apă și să faci pauze, pe iPhone, iPad, Mac și Apple Watch.",
+    "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud și App Store sunt mărci comerciale ale Apple Inc., înregistrate în SUA și în alte țări."
+  }
+}

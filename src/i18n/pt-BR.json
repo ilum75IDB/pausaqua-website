@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "title": "PausAqua: app para lembrar de beber água e fazer pausas",
+    "description": "Lembrete para beber água e levantar da cadeira no iPhone, iPad, Mac e Apple Watch. Por que a hidratação faz bem, explicado com base em fontes científicas.",
+    "ogTitle": "PausAqua — beba um copo, levante-se, siga em frente"
+  },
+  "ui": {
+    "skip": "Pular para o conteúdo",
+    "language": "Idioma",
+    "menu": "Seções da página",
+    "sourceLabel": "Fonte",
+    "backToTop": "Voltar ao topo",
+    "imagePending": "Imagem em breve"
+  },
+  "nav": {
+    "app": "Como funciona",
+    "why": "Por que beber",
+    "pressure": "Pressão",
+    "weight": "Peso",
+    "privacy": "Privacidade",
+    "faq": "Perguntas"
+  },
+  "hero": {
+    "eyebrow": "Lembrete para beber água · iPhone, iPad, Mac e Apple Watch",
+    "title": "Beba um copo. Levante-se. Siga em frente.",
+    "subtitle": "Você trabalha ou estuda no computador e as horas passam. A cada 25 minutos, o PausAqua convida você a se levantar e beber um copo de água, e depois faz uma única pergunta: “Já bebeu?”. A gota vai somando o seu dia.",
+    "ctaSoon": "Em breve na App Store",
+    "ctaStore": "Baixar na App Store",
+    "ctaSecondary": "Como funciona",
+    "badge": "Não é um dispositivo médico: é uma ajuda para o seu bem-estar.",
+    "dropLabel": "hoje"
+  },
+  "moments": {
+    "title": "Você se reconhece em algum destes momentos?",
+    "items": [
+      { "title": "Já é noite e a garrafinha continua cheia", "text": "O trabalho toma conta do seu dia e a garrafinha fica na mesa, onde você a deixou de manhã." },
+      { "title": "Três horas na cadeira sem perceber", "text": "Termina uma reunião, começa outra, e nesse meio-tempo você não se levantou nem uma vez." },
+      { "title": "A notificação “beba” fechada com um toque", "text": "Um lembrete que diz só “beba” é fechado em um segundo e não deixa rastro." }
+    ]
+  },
+  "app": {
+    "title": "Um aviso, uma pergunta, uma gota",
+    "lead": "Como funciona: o app trabalha em segundo plano e só pede uma coisa a você.",
+    "steps": [
+      { "title": "Receba o aviso", "text": "A cada 25 minutos, ou no intervalo que você escolher, nos horários e dias que você definir: “Levante-se, estique as pernas e beba um copo de água”." },
+      { "title": "Responda à pergunta", "text": "Um minuto depois chega “Já bebeu?”: Sim com a medida do seu copo, Ainda não ou Pular. Responda pela notificação, pelo iPhone, iPad, Mac ou Apple Watch. O próximo aviso é contado a partir da sua resposta." },
+      { "title": "Veja a gota se encher", "text": "A gota mostra os mililitros que você bebeu hoje; o Histórico mostra dias, semanas e meses." }
+    ],
+    "features": [
+      { "icon": "devices", "title": "iPhone, iPad, Mac e Apple Watch", "text": "No Mac, o app fica na barra de menus. O registro é o mesmo em cada dispositivo, sincronizado pelo seu iCloud." },
+      { "icon": "glass", "title": "Suas medidas", "text": "Copo, caneca, cantil ou garrafa: escolha os mililitros, e as duas medidas que você mais usa aparecem direto na notificação." },
+      { "icon": "widget", "title": "Widgets e complicações", "text": "O total de hoje na Tela de Início, na Tela Bloqueada, na mesa do Mac e no mostrador do Apple Watch." },
+      { "icon": "goal", "title": "Meta e horários", "text": "Uma meta diária em mililitros ou onças, o horário, os dias ativos e uma pausa quando você não quiser ser incomodado." },
+      { "icon": "calendar", "title": "Histórico e exportação", "text": "Calendário, resumos e exportação em CSV de um dia, de um mês ou de um período; você também pode importar seus dados." },
+      { "icon": "globe", "title": "Claro, escuro, 10 idiomas", "text": "Tema claro, escuro ou automático; em italiano, inglês (EUA e Reino Unido), espanhol, alemão, francês, português (Portugal e Brasil), romeno e holandês." }
+    ],
+    "requirements": "Requer iOS 17, iPadOS 17, macOS 15 ou watchOS 10, ou versões posteriores."
+  },
+  "why": {
+    "title": "O corpo não tem um estoque de água",
+    "lead": "A água é a substância mais presente no corpo humano: vai de 75% do peso nos recém-nascidos a cerca de 55% nos idosos[[popkin2010]]. Ela regula a temperatura, transporta os nutrientes, permite que os rins eliminem os resíduos e mantém o volume do sangue.",
+    "paragraphs": [
+      "Todos os dias você perde uma parte pela respiração, pelo suor e pela urina, e ela precisa ser reposta o tempo todo. Para adultos, com temperatura e atividade física moderadas, a Autoridade Europeia para a Segurança dos Alimentos (EFSA) indica uma ingestão adequada de cerca de <strong>2,0 litros por dia para mulheres</strong> e <strong>2,5 litros para homens</strong>, contando tanto as bebidas quanto a água contida nos alimentos, que responde por cerca de 20–30% do total[[efsa2010]].",
+      "No computador, em reunião ou na escola, é fácil esquecer. E, com a idade, a sede responde menos quando o corpo perde líquidos, por exemplo no calor ou durante um esforço[[kenney2001]]: por isso, confiar só na sede nem sempre é suficiente."
+    ],
+    "stats": [
+      { "value": "55–75%", "label": "do peso corporal é água, dos recém-nascidos aos idosos" },
+      { "value": "2,0 L", "label": "por dia para mulheres (água total, EFSA)" },
+      { "value": "2,5 L", "label": "por dia para homens (água total, EFSA)" }
+    ],
+    "note": "São valores de referência para adultos saudáveis em condições normais: calor, esporte, gravidez e amamentação mudam a necessidade de água[[efsa2010]].",
+    "imageAlt": "Uma pessoa na mesa de trabalho bebe um copo de água sob a luz da manhã"
+  },
+  "benefits": {
+    "title": "O que a água faz, segundo os estudos",
+    "lead": "Beber água com regularidade não é uma cura. É um hábito simples, e as pesquisas já mediram alguns dos seus efeitos.",
+    "items": [
+      { "title": "Atenção, memória e humor", "text": "Mesmo uma desidratação leve, em torno de 2% do peso corporal, pode piorar a atenção, a memória de curto prazo e o humor[[adan2012]]." },
+      { "title": "Rins e cálculos renais", "text": "Beber água o suficiente ajuda os rins a eliminar os resíduos. Em um estudo com pessoas que tiveram o primeiro cálculo renal, quem bebia o bastante para produzir pelo menos 2 litros de urina por dia teve, em cinco anos, menos da metade das recidivas (12% contra 27%)[[borghi1996]]." },
+      { "title": "Temperatura sob controle", "text": "Ao suar, o corpo se resfria: a água perdida precisa ser reposta, principalmente no calor e durante a atividade física[[popkin2010]]." }
+    ]
+  },
+  "move": {
+    "title": "O copo vazio é uma boa desculpa para se levantar",
+    "lead": "O aviso do PausAqua pede duas coisas ao mesmo tempo: levantar e beber.",
+    "paragraphs": [
+      "A OMS recomenda limitar o tempo sentado e substituí-lo por atividade de qualquer intensidade, mesmo leve[[who2020]].",
+      "Em um estudo, pausas curtas de dois minutos de caminhada a cada 20 minutos reduziram a glicemia e a insulina depois da refeição, em comparação com ficar sentado sem interrupções[[dunstan2012]]. Ir encher o copo já é uma pausa."
+    ],
+    "imageAlt": "Uma pessoa se levanta da mesa de trabalho e se alonga perto da janela"
+  },
+  "pressure": {
+    "title": "Água e pressão arterial: o que dizem os estudos",
+    "lead": "A água não é um tratamento para pressão alta: os estudos que fizeram as pessoas beber mais água não mostraram efeitos claros sobre a pressão[[hakam2024]]. Ainda assim, a hidratação tem a ver com a pressão de três formas.",
+    "items": [
+      { "title": "Quando se bebe pouco", "text": "Quando o corpo está desidratado, a regulação da pressão funciona pior e ficar em pé pode causar tontura e cansaço[[watso2019]]. Em pessoas com hipotensão ortostática causada por doenças do sistema nervoso autônomo, beber cerca de meio litro de água eleva a pressão em até meia hora[[shannon2002]]." },
+      { "title": "Água no lugar do refrigerante", "text": "As bebidas açucaradas estão associadas a um risco maior de desenvolver hipertensão[[jayalath2015]]: trocá-las por água é uma mudança simples e sem calorias." },
+      { "title": "No longo prazo", "text": "Um estudo que acompanhou quase 12.000 adultos por 25 anos observou que quem, na meia-idade, tinha o sódio no sangue na faixa alta dos valores normais (um sinal de hidratação mais baixa) desenvolvia insuficiência cardíaca com mais frequência[[dmitrieva2022]]. É uma associação, não a prova de um efeito direto." }
+    ],
+    "callout": "Para baixar a pressão, a Organização Mundial da Saúde recomenda principalmente reduzir o sal para menos de 5 g por dia[[who2012]] e se movimentar mais[[who2020]]. Se você tem pressão alta, doença cardíaca ou renal, ou recebeu orientação para não ultrapassar uma certa quantidade de líquidos, siga as orientações do seu médico.",
+    "imageAlt": "Uma pessoa caminha tranquila ao ar livre com uma garrafinha de água na mão"
+  },
+  "weight": {
+    "title": "Água e peso: uma ajuda, não uma dieta",
+    "lead": "Um copo de água, sozinho, não faz emagrecer. Dentro de uma alimentação equilibrada, ele pode dar uma ajuda, de forma simples.",
+    "items": [
+      { "title": "Antes das refeições", "text": "Em um estudo controlado, adultos de 55 a 75 anos em dieta de baixa caloria que bebiam 500 ml de água antes de cada refeição perderam cerca de 2 kg a mais em 12 semanas do que quem fazia só a dieta[[dennis2010]]. Outro estudo com pessoas com obesidade encontrou, em média, uma perda de 1,3 kg a mais bebendo meio litro 30 minutos antes das refeições principais: para os autores, é um resultado ainda preliminar[[parretti2015]]." },
+      { "title": "No lugar do refrigerante", "text": "Trocar bebidas açucaradas, sucos e bebidas alcoólicas por água tira calorias do dia sem acrescentar outras; ainda há poucos estudos sobre quanto isso influencia o peso[[daniels2010]]." }
+    ],
+    "callout": "Para perder peso, o que mais conta é a alimentação e a atividade física: peça orientação ao seu médico ou a um nutricionista, principalmente se você tem algum problema de saúde.",
+    "imageAlt": "Um copo de água ao lado de um prato de legumes frescos sobre uma mesa de madeira"
+  },
+  "privacy": {
+    "title": "Privacidade: seus dados são seus",
+    "paragraphs": [
+      "O registro do que você bebe e os ajustes ficam no seu dispositivo. O PausAqua não pede conta, não coleta dados pessoais, não mostra publicidade e não usa sistemas de rastreamento.",
+      "Se você ativar a sincronização, os dados passam pelo seu iCloud privado, ao qual o desenvolvedor não tem acesso. O Apple Watch recebe os dados diretamente do seu iPhone.",
+      "As exportações em CSV são criadas por você e ficam onde você decidir salvá-las.",
+      "Este site não usa cookies, não carrega recursos de outros sites e não contém ferramentas de análise. O serviço que o hospeda pode registrar dados técnicos das visitas, como o endereço IP, por motivos de segurança."
+    ],
+    "contact": "Para dúvidas sobre privacidade, escreva para",
+    "updated": "Última atualização: 7 de dezembro de 2026"
+  },
+  "disclaimer": {
+    "title": "O PausAqua não é um dispositivo médico",
+    "paragraphs": [
+      "O PausAqua é um app de bem-estar: um lembrete para beber água e fazer pausas ao longo do dia. <strong>Não é um dispositivo médico</strong> nos termos do Regulamento (UE) 2017/745[[mdr2017]] e não serve para diagnosticar, prevenir, monitorar, tratar ou atenuar nenhuma doença.",
+      "As informações desta página têm finalidade apenas informativa, indicam as fontes científicas de onde vêm e não substituem a orientação do médico. Os valores sugeridos pelo app, como a meta diária, são referências gerais, não prescrições.",
+      "Beber mais não é indicado para todo mundo. Se você tem doença renal ou cardíaca (por exemplo, insuficiência cardíaca), toma diuréticos ou outros medicamentos que agem sobre os líquidos, está grávida ou recebeu orientação para restringir líquidos, pergunte ao seu médico quanta água beber. Beber quantidades muito grandes em pouco tempo pode ser perigoso[[adrogue2000]]."
+    ]
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      { "q": "Quanta água devo beber por dia?", "a": "Para adultos saudáveis, a EFSA indica cerca de 2,0 litros por dia para mulheres e 2,5 litros para homens, contando também a água dos alimentos[[efsa2010]]. A necessidade muda com o calor, o esporte, a idade e o estado de saúde: se tiver dúvidas, pergunte ao seu médico." },
+      { "q": "O PausAqua substitui a orientação do médico?", "a": "É um lembrete de bem-estar, não um dispositivo médico: não faz diagnósticos nem dá indicações de tratamento. Para a sua saúde, a referência continua sendo o seu médico." },
+      { "q": "Funciona sem Apple Watch?", "a": "Sim. Funciona no iPhone, no iPad e no Mac, mesmo sozinhos; o Apple Watch é uma comodidade a mais para responder pelo pulso." },
+      { "q": "Meus dados são compartilhados com alguém?", "a": "Eles ficam nos seus dispositivos e, se você quiser, no seu iCloud privado. Sem conta, sem publicidade, sem rastreamento." },
+      { "q": "Posso escolher quando receber os avisos?", "a": "Sim: você pode definir o intervalo entre um aviso e outro, o horário e os dias da semana, e pausar os lembretes quando quiser." },
+      { "q": "O que acontece se eu não responder?", "a": "O app repete a pergunta depois de um minuto; depois de alguns “Ainda não”, ou se você não responder, passa para o próximo aviso e anota isso no registro." },
+      { "q": "Quando vai estar disponível?", "a": "O PausAqua está em fase de testes. Quando estiver na App Store, o botão no topo da página vai levar você direto à página do app." }
+    ]
+  },
+  "closing": {
+    "title": "Beba um copo. Levante-se. Siga em frente.",
+    "story": "Criei o PausAqua para mim: passo os dias no computador e vivia esquecendo de beber água e de levantar. Fui o primeiro a usar e uso todos os dias no Mac, no iPhone, no iPad e no Apple Watch.",
+    "signature": "Ivan Luminaria, desenvolvedor do PausAqua"
+  },
+  "sources": {
+    "title": "Fontes",
+    "lead": "As informações sobre saúde desta página se baseiam nestas publicações: diretrizes de órgãos públicos e estudos publicados em revistas científicas com revisão por pares."
+  },
+  "footer": {
+    "tagline": "Um lembrete para beber água e fazer pausas, no iPhone, iPad, Mac e Apple Watch.",
+    "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud e App Store são marcas da Apple Inc., registradas nos EUA e em outros países."
+  }
+}

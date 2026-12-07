@@ -1,0 +1,103 @@
+{
+  "siteUrl": "https://ilum75idb.github.io/pausaqua-website",
+  "appName": "PausAqua",
+  "publisher": "Ivan Luminaria",
+  "supportEmail": "",
+  "appStoreUrl": "",
+  "defaultLanguage": "en",
+  "languages": [
+    {
+      "code": "it",
+      "path": "it",
+      "hreflang": "it",
+      "htmlLang": "it",
+      "ogLocale": "it_IT",
+      "label": "Italiano",
+      "flag": "it"
+    },
+    {
+      "code": "en",
+      "path": "en",
+      "hreflang": "en",
+      "htmlLang": "en-US",
+      "ogLocale": "en_US",
+      "label": "English (US)",
+      "flag": "us"
+    },
+    {
+      "code": "en-GB",
+      "path": "en-gb",
+      "hreflang": "en-GB",
+      "htmlLang": "en-GB",
+      "ogLocale": "en_GB",
+      "label": "English (UK)",
+      "flag": "gb"
+    },
+    {
+      "code": "es",
+      "path": "es",
+      "hreflang": "es",
+      "htmlLang": "es",
+      "ogLocale": "es_ES",
+      "label": "Español",
+      "flag": "es"
+    },
+    {
+      "code": "de",
+      "path": "de",
+      "hreflang": "de",
+      "htmlLang": "de",
+      "ogLocale": "de_DE",
+      "label": "Deutsch",
+      "flag": "de"
+    },
+    {
+      "code": "fr",
+      "path": "fr",
+      "hreflang": "fr",
+      "htmlLang": "fr",
+      "ogLocale": "fr_FR",
+      "label": "Français",
+      "flag": "fr"
+    },
+    {
+      "code": "pt-PT",
+      "path": "pt-pt",
+      "hreflang": "pt-PT",
+      "htmlLang": "pt-PT",
+      "ogLocale": "pt_PT",
+      "label": "Português (Portugal)",
+      "flag": "pt",
+      "short": "Português (PT)"
+    },
+    {
+      "code": "pt-BR",
+      "path": "pt-br",
+      "hreflang": "pt-BR",
+      "htmlLang": "pt-BR",
+      "ogLocale": "pt_BR",
+      "label": "Português (Brasil)",
+      "flag": "br",
+      "short": "Português (BR)"
+    },
+    {
+      "code": "ro",
+      "path": "ro",
+      "hreflang": "ro",
+      "htmlLang": "ro",
+      "ogLocale": "ro_RO",
+      "label": "Română",
+      "flag": "ro"
+    },
+    {
+      "code": "nl",
+      "path": "nl",
+      "hreflang": "nl",
+      "htmlLang": "nl",
+      "ogLocale": "nl_NL",
+      "label": "Nederlands",
+      "flag": "nl"
+    }
+  ],
+  "imageStyle": "foto"
+}
