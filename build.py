@@ -7,6 +7,7 @@ Scrive public/ (una pagina per lingua, sitemap.xml, robots.txt, pagina di scelta
 Solo libreria standard di Python: nessuna dipendenza.
 """
 import datetime
+import hashlib
 import html
 import json
 import re
@@ -23,6 +24,9 @@ SOURCES = json.loads((SRC / "sources.json").read_text(encoding="utf-8"))
 SOURCE_NUM = {s["id"]: i + 1 for i, s in enumerate(SOURCES)}
 SITE = CONFIG["siteUrl"].rstrip("/")
 TODAY = datetime.date.today().isoformat()
+# Firma del CSS nell'indirizzo: a ogni modifica i browser scaricano subito la versione nuova
+# (GitHub Pages fa tenere i file in memoria per 10 minuti).
+CSS_VER = hashlib.sha1((SRC / "assets" / "style.css").read_bytes()).hexdigest()[:8]
 
 # Immagini delle sezioni (3:2): nome del file senza estensione, in src/assets/img/<stile>/.
 # Se il file non c'è la pagina mostra un riquadro "Immagine in arrivo".
@@ -264,7 +268,7 @@ def render_page(lang, t, langs):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="{prefix}assets/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="{prefix}assets/icons/apple-touch-icon.png">
-<link rel="stylesheet" href="{prefix}assets/style.css">
+<link rel="stylesheet" href="{prefix}assets/style.css?v={CSS_VER}">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
@@ -450,7 +454,7 @@ def render_root(langs):
 <meta name="robots" content="noindex,follow">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v={CSS_VER}">
 <script>
 (function () {{
   var map = {table}, prefs = navigator.languages || [navigator.language || ""];
@@ -484,7 +488,7 @@ def render_404(langs):
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{CONFIG['appName']} · 404</title><meta name="robots" content="noindex">
-<link rel="stylesheet" href="{SITE}/assets/style.css"></head>
+<link rel="stylesheet" href="{SITE}/assets/style.css?v={CSS_VER}"></head>
 <body class="chooser"><main class="wrap narrow">
 <p class="brand"><img src="{SITE}/assets/icons/icon-192.png" alt="" width="48" height="48">{CONFIG['appName']}</p>
 <p>404</p><ul class="foot-langs">{links}</ul></main></body></html>
