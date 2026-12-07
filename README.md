@@ -4,7 +4,7 @@ Sito di presentazione di **PausAqua**, l'app che ricorda di bere acqua e di alza
 
 Una pagina sola in 10 lingue (italiano, inglese USA e Regno Unito, spagnolo, tedesco, francese, portoghese di Portogallo e Brasile, rumeno, olandese). Racconta come funziona l'app e i benefici dell'acqua, con le fonti scientifiche. Riporta anche la privacy e l'avvertenza che PausAqua **non è un dispositivo medico**.
 
-Pubblicato con GitHub Pages: https://ilum75idb.github.io/pausaqua-website/
+Pubblicato con GitHub Pages su https://pausaqua.app (dominio registrato su name.com; HTTPS con certificato di GitHub Pages)
 
 ## Struttura
 
