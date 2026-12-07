@@ -33,26 +33,68 @@
   "moments": {
     "title": "Do any of these moments sound familiar?",
     "items": [
-      { "title": "Evening, and your water bottle is still full", "text": "Work takes over, and the bottle sits on your desk exactly where you put it this morning." },
-      { "title": "Three hours in your chair without noticing", "text": "One meeting ends, another begins, and you haven't got up once." },
-      { "title": "The “drink” notification, swiped away", "text": "A reminder that just says “drink” takes a second to dismiss and leaves no trace." }
+      {
+        "title": "Evening, and your water bottle is still full",
+        "text": "Work takes over, and the bottle sits on your desk exactly where you put it this morning."
+      },
+      {
+        "title": "Three hours in your chair without noticing",
+        "text": "One meeting ends, another begins, and you haven't got up once."
+      },
+      {
+        "title": "The “drink” notification, swiped away",
+        "text": "A reminder that just says “drink” takes a second to dismiss and leaves no trace."
+      }
     ]
   },
   "app": {
     "title": "One reminder, one question, one drop",
     "lead": "How it works: the app runs in the background and asks you just one thing.",
     "steps": [
-      { "title": "Get the reminder", "text": "Every 25 minutes, or at the interval you choose, during the hours and on the days you set: “Stand up, stretch your legs and drink a glass of water”." },
-      { "title": "Answer the question", "text": "A minute later comes “Did you drink?”: Yes with your glass size, Not yet or Skip. Answer from the notification or from iPhone, iPad, Mac or Apple Watch. The next reminder is timed from your answer." },
-      { "title": "Watch the drop fill up", "text": "The drop shows the millilitres you've had today; History shows you days, weeks and months." }
+      {
+        "title": "Get the reminder",
+        "text": "Every 25 minutes, or at the interval you choose, during the hours and on the days you set: “Stand up, stretch your legs and drink a glass of water”."
+      },
+      {
+        "title": "Answer the question",
+        "text": "A minute later comes “Did you drink?”: Yes with your glass size, Not yet or Skip. Answer from the notification or from iPhone, iPad, Mac or Apple Watch. The next reminder is timed from your answer."
+      },
+      {
+        "title": "Watch the drop fill up",
+        "text": "The drop shows the millilitres you've had today; History shows you days, weeks and months."
+      }
     ],
     "features": [
-      { "icon": "devices", "title": "iPhone, iPad, Mac and Apple Watch", "text": "On the Mac, the app lives in the menu bar. Your log is the same on every device, synced through your iCloud." },
-      { "icon": "glass", "title": "Your sizes", "text": "Glass, cup, flask or bottle: choose the millilitres, and the two sizes you use most appear right in the notification." },
-      { "icon": "widget", "title": "Widgets and complications", "text": "Today's total on the Home Screen, the Lock Screen, your Mac desktop and your Apple Watch face." },
-      { "icon": "goal", "title": "Goal and hours", "text": "A daily goal in millilitres or fluid ounces, active hours, active days and a pause for when you don't want to be disturbed." },
-      { "icon": "calendar", "title": "History and export", "text": "Calendar, summaries and CSV export for a day, a month or a longer period; you can also import your data." },
-      { "icon": "globe", "title": "Light, dark, 10 languages", "text": "Light, dark or automatic theme; in Italian, English (US and UK), Spanish, German, French, Portuguese (Portugal and Brazil), Romanian and Dutch." }
+      {
+        "icon": "devices",
+        "title": "iPhone, iPad, Mac and Apple Watch",
+        "text": "On the Mac, the app lives in the menu bar. Your log is the same on every device, synced through your iCloud."
+      },
+      {
+        "icon": "glass",
+        "title": "Your sizes",
+        "text": "Glass, cup, flask or bottle: choose the millilitres, and the two sizes you use most appear right in the notification."
+      },
+      {
+        "icon": "widget",
+        "title": "Widgets and complications",
+        "text": "Today's total on the Home Screen, the Lock Screen, your Mac desktop and your Apple Watch face."
+      },
+      {
+        "icon": "goal",
+        "title": "Goal and hours",
+        "text": "A daily goal in millilitres or fluid ounces, active hours, active days and a pause for when you don't want to be disturbed."
+      },
+      {
+        "icon": "calendar",
+        "title": "History and export",
+        "text": "Calendar, summaries and CSV export for a day, a month or a longer period; you can also import your data."
+      },
+      {
+        "icon": "globe",
+        "title": "Light, dark, 10 languages",
+        "text": "Light, dark or automatic theme; in Italian, English (US and UK), Spanish, German, French, Portuguese (Portugal and Brazil), Romanian and Dutch."
+      }
     ],
     "requirements": "Requires iOS 17, iPadOS 17, macOS 15 or watchOS 10, or later."
   },
@@ -64,9 +106,18 @@
       "At the computer, in meetings or at school, it's easy to forget. And as we get older, thirst responds less when the body loses fluids, for example in the heat or during exertion[[kenney2001]]: that's why relying on thirst alone isn't always enough."
     ],
     "stats": [
-      { "value": "55–75%", "label": "of body weight is water, from newborns to older people" },
-      { "value": "2.0 L", "label": "a day for women (total water, EFSA)" },
-      { "value": "2.5 L", "label": "a day for men (total water, EFSA)" }
+      {
+        "value": "55–75%",
+        "label": "of body weight is water, from newborns to older people"
+      },
+      {
+        "value": "2.0 L",
+        "label": "a day for women (total water, EFSA)"
+      },
+      {
+        "value": "2.5 L",
+        "label": "a day for men (total water, EFSA)"
+      }
     ],
     "note": "These are reference values for healthy adults in normal conditions: heat, exercise, pregnancy and breastfeeding change how much you need[[efsa2010]].",
     "imageAlt": "A person at a desk drinks a glass of water in the morning light"
@@ -75,9 +126,18 @@
     "title": "What water does, according to research",
     "lead": "Drinking regularly isn't a cure. It's a simple habit, and research has measured some of its effects.",
     "items": [
-      { "title": "Attention, memory and mood", "text": "Even mild dehydration, around 2% of body weight, can impair attention, short-term memory and mood[[adan2012]]." },
-      { "title": "Kidneys and kidney stones", "text": "Drinking enough helps your kidneys flush out waste. In a study of people with a first kidney stone, those who drank enough to produce at least 2 litres of urine a day had less than half as many recurrences over five years (12% vs 27%)[[borghi1996]]." },
-      { "title": "Temperature under control", "text": "Sweating cools the body down: the water you lose needs replacing, especially in hot weather and during physical activity[[popkin2010]]." }
+      {
+        "title": "Attention, memory and mood",
+        "text": "Even mild dehydration, around 2% of body weight, can impair attention, short-term memory and mood[[adan2012]]."
+      },
+      {
+        "title": "Kidneys and kidney stones",
+        "text": "Drinking enough helps your kidneys flush out waste. In a study of people with a first kidney stone, those who drank enough to produce at least 2 litres of urine a day had less than half as many recurrences over five years (12% vs 27%)[[borghi1996]]."
+      },
+      {
+        "title": "Temperature under control",
+        "text": "Sweating cools the body down: the water you lose needs replacing, especially in hot weather and during physical activity[[popkin2010]]."
+      }
     ]
   },
   "move": {
@@ -93,9 +153,18 @@
     "title": "Water and blood pressure: what the studies say",
     "lead": "Water is not a treatment for high blood pressure: studies that had people drink more water have not shown clear effects on blood pressure[[hakam2024]]. Hydration is still linked to blood pressure, in three ways.",
     "items": [
-      { "title": "When you drink too little", "text": "When your body is dehydrated, blood pressure regulation works less well, and standing up can bring on dizziness and tiredness[[watso2019]]. In people with orthostatic hypotension caused by disorders of the autonomic nervous system, drinking about half a litre of water raises blood pressure within half an hour[[shannon2002]]." },
-      { "title": "Water instead of fizzy drinks", "text": "Sugary drinks are associated with a higher risk of developing high blood pressure[[jayalath2015]]: swapping them for water is a simple, calorie-free change." },
-      { "title": "In the long run", "text": "A study that followed nearly 12,000 adults for 25 years found that people whose blood sodium in middle age was in the upper part of the normal range (a sign of poorer hydration) more often developed heart failure[[dmitrieva2022]]. This is an association, not proof of a direct effect." }
+      {
+        "title": "When you drink too little",
+        "text": "When your body is dehydrated, blood pressure regulation works less well, and standing up can bring on dizziness and tiredness[[watso2019]]. In people with orthostatic hypotension caused by disorders of the autonomic nervous system, drinking about half a litre of water raises blood pressure within half an hour[[shannon2002]]."
+      },
+      {
+        "title": "Water instead of fizzy drinks",
+        "text": "Sugary drinks are associated with a higher risk of developing high blood pressure[[jayalath2015]]: swapping them for water is a simple, calorie-free change."
+      },
+      {
+        "title": "In the long run",
+        "text": "A study that followed nearly 12,000 adults for 25 years found that people whose blood sodium in middle age was in the upper part of the normal range (a sign of poorer hydration) more often developed heart failure[[dmitrieva2022]]. This is an association, not proof of a direct effect."
+      }
     ],
     "callout": "To lower blood pressure, the WHO mainly recommends cutting salt to less than 5 g a day[[who2012]] and moving more[[who2020]]. If you have high blood pressure, heart or kidney disease, or you've been told not to exceed a certain amount of fluids, follow your doctor's advice.",
     "imageAlt": "A person walks outdoors at a relaxed pace, holding a water bottle"
@@ -104,8 +173,14 @@
     "title": "Water and weight: a helping hand, not a diet",
     "lead": "A glass of water won't make you lose weight on its own. As part of a balanced diet, it can give you a hand in a simple way.",
     "items": [
-      { "title": "Before meals", "text": "In a controlled study, adults aged 55 to 75 on a low-calorie diet who drank 500 ml of water before each meal lost about 2 kg more over 12 weeks than those following the diet alone[[dennis2010]]. Another study in people with obesity found an average of 1.3 kg more by drinking half a litre 30 minutes before main meals; the authors consider this a preliminary result[[parretti2015]]." },
-      { "title": "Instead of fizzy drinks", "text": "Swapping sugary drinks, juices and alcohol for water takes calories out of your day without adding any; there are still few studies on how much this affects weight[[daniels2010]]." }
+      {
+        "title": "Before meals",
+        "text": "In a controlled study, adults aged 55 to 75 on a low-calorie diet who drank 500 ml of water before each meal lost about 2 kg more over 12 weeks than those following the diet alone[[dennis2010]]. Another study in people with obesity found an average of 1.3 kg more by drinking half a litre 30 minutes before main meals; the authors consider this a preliminary result[[parretti2015]]."
+      },
+      {
+        "title": "Instead of fizzy drinks",
+        "text": "Swapping sugary drinks, juices and alcohol for water takes calories out of your day without adding any; there are still few studies on how much this affects weight[[daniels2010]]."
+      }
     ],
     "callout": "What matters most for losing weight is diet and physical activity: ask your doctor or a nutritionist for advice, especially if you have health problems.",
     "imageAlt": "A glass of water next to a plate of fresh vegetables on a wooden table"
@@ -116,6 +191,7 @@
       "Your drink log and settings stay on your device. PausAqua doesn't ask for an account, collect personal data, show adverts or use tracking.",
       "If you turn on syncing, your data travels through your private iCloud, which the developer has no access to. Your Apple Watch receives it directly from your iPhone.",
       "You create CSV exports yourself, and they stay wherever you choose to save them.",
+      "If you write to support, your email address and message are used only to reply to you and are read only by the people who handle support.",
       "This website doesn't use cookies, doesn't load resources from other sites and contains no analytics tools. The service that hosts it may record technical data about visits, such as your IP address, for security reasons."
     ],
     "contact": "For privacy questions, write to",
@@ -132,13 +208,38 @@
   "faq": {
     "title": "Frequently asked questions",
     "items": [
-      { "q": "How much water should I drink a day?", "a": "For healthy adults, EFSA suggests about 2.0 litres a day for women and 2.5 litres for men, including the water in food[[efsa2010]]. How much you need changes with heat, exercise, age and health: if you're unsure, ask your doctor." },
-      { "q": "Does PausAqua replace my doctor's advice?", "a": "It's a well-being reminder, not a medical device: it doesn't diagnose anything or give treatment advice. For your health, your doctor is the one to ask." },
-      { "q": "Does it work without an Apple Watch?", "a": "Yes. It works on iPhone, iPad and Mac on their own; Apple Watch is an extra convenience for answering from your wrist." },
-      { "q": "Is my data shared with anyone?", "a": "It stays on your devices and, if you choose, in your private iCloud. No account, no adverts, no tracking." },
-      { "q": "Can I choose when I get reminders?", "a": "Yes: you can set the interval between reminders, your active hours and the days of the week, and you can pause reminders whenever you like." },
-      { "q": "What happens if I don't answer?", "a": "The app asks again after a minute; after a few “Not yet” answers, or if you don't answer, it moves on to the next reminder and notes it in your log." },
-      { "q": "When will it be available?", "a": "PausAqua is being tested. Once it's on the App Store, the button at the top of this page will take you straight to it." }
+      {
+        "q": "How much water should I drink a day?",
+        "a": "For healthy adults, EFSA suggests about 2.0 litres a day for women and 2.5 litres for men, including the water in food[[efsa2010]]. How much you need changes with heat, exercise, age and health: if you're unsure, ask your doctor."
+      },
+      {
+        "q": "Does PausAqua replace my doctor's advice?",
+        "a": "It's a well-being reminder, not a medical device: it doesn't diagnose anything or give treatment advice. For your health, your doctor is the one to ask."
+      },
+      {
+        "q": "Does it work without an Apple Watch?",
+        "a": "Yes. It works on iPhone, iPad and Mac on their own; Apple Watch is an extra convenience for answering from your wrist."
+      },
+      {
+        "q": "Is my data shared with anyone?",
+        "a": "It stays on your devices and, if you choose, in your private iCloud. No account, no adverts, no tracking."
+      },
+      {
+        "q": "Can I choose when I get reminders?",
+        "a": "Yes: you can set the interval between reminders, your active hours and the days of the week, and you can pause reminders whenever you like."
+      },
+      {
+        "q": "What happens if I don't answer?",
+        "a": "The app asks again after a minute; after a few “Not yet” answers, or if you don't answer, it moves on to the next reminder and notes it in your log."
+      },
+      {
+        "q": "How can I get help?",
+        "a": "Write to {email}. Tell us which device you use PausAqua on (iPhone, iPad, Mac or Apple Watch) and what happens: it helps us reply sooner."
+      },
+      {
+        "q": "When will it be available?",
+        "a": "PausAqua is being tested. Once it's on the App Store, the button at the top of this page will take you straight to it."
+      }
     ]
   },
   "closing": {
@@ -152,6 +253,7 @@
   },
   "footer": {
     "tagline": "A reminder to drink water and take breaks, on iPhone, iPad, Mac and Apple Watch.",
-    "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud and App Store are trademarks of Apple Inc., registered in the US and other countries."
+    "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud and App Store are trademarks of Apple Inc., registered in the US and other countries.",
+    "support": "Support"
   }
 }

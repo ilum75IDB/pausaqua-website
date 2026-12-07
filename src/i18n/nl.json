@@ -33,26 +33,68 @@
   "moments": {
     "title": "Herken je jezelf in een van deze momenten?",
     "items": [
-      { "title": "Avond, en je bidon is nog vol", "text": "Je werk slokt je op en je bidon staat nog op je bureau, waar je hem 's ochtends had neergezet." },
-      { "title": "Drie uur op je stoel zonder het te merken", "text": "De ene vergadering eindigt, de volgende begint, en ondertussen ben je geen moment opgestaan." },
-      { "title": "De melding “Drink” met één veeg weg", "text": "Een herinnering die alleen “Drink” zegt, veeg je in een seconde weg, en er blijft niets van over." }
+      {
+        "title": "Avond, en je bidon is nog vol",
+        "text": "Je werk slokt je op en je bidon staat nog op je bureau, waar je hem 's ochtends had neergezet."
+      },
+      {
+        "title": "Drie uur op je stoel zonder het te merken",
+        "text": "De ene vergadering eindigt, de volgende begint, en ondertussen ben je geen moment opgestaan."
+      },
+      {
+        "title": "De melding “Drink” met één veeg weg",
+        "text": "Een herinnering die alleen “Drink” zegt, veeg je in een seconde weg, en er blijft niets van over."
+      }
     ]
   },
   "app": {
     "title": "Eén herinnering, één vraag, één druppel",
     "lead": "Zo werkt het: de app werkt op de achtergrond en vraagt je maar één ding.",
     "steps": [
-      { "title": "Je krijgt een herinnering", "text": "Elke 25 minuten, of met de tussentijd die je kiest, op de tijden en dagen die je instelt: “Sta op, strek je benen en drink een glas water”." },
-      { "title": "Je beantwoordt de vraag", "text": "Een minuut later komt “Heb je gedronken?”: Ja met de maat van je glas, Nog niet of Sla over. Je antwoordt vanuit de melding, op iPhone, iPad, Mac of Apple Watch. De volgende herinnering telt vanaf je antwoord." },
-      { "title": "Je ziet de druppel vollopen", "text": "De druppel toont de milliliters die je vandaag hebt gedronken; in Geschiedenis zie je dagen, weken en maanden." }
+      {
+        "title": "Je krijgt een herinnering",
+        "text": "Elke 25 minuten, of met de tussentijd die je kiest, op de tijden en dagen die je instelt: “Sta op, strek je benen en drink een glas water”."
+      },
+      {
+        "title": "Je beantwoordt de vraag",
+        "text": "Een minuut later komt “Heb je gedronken?”: Ja met de maat van je glas, Nog niet of Sla over. Je antwoordt vanuit de melding, op iPhone, iPad, Mac of Apple Watch. De volgende herinnering telt vanaf je antwoord."
+      },
+      {
+        "title": "Je ziet de druppel vollopen",
+        "text": "De druppel toont de milliliters die je vandaag hebt gedronken; in Geschiedenis zie je dagen, weken en maanden."
+      }
     ],
     "features": [
-      { "icon": "devices", "title": "iPhone, iPad, Mac en Apple Watch", "text": "Op de Mac zit de app in de menubalk. Je logboek is op elk apparaat hetzelfde, gesynchroniseerd via je eigen iCloud." },
-      { "icon": "glass", "title": "Jouw maten", "text": "Glas, kop, bidon of fles: kies de milliliters, en de twee maten die je het vaakst gebruikt verschijnen direct in de melding." },
-      { "icon": "widget", "title": "Widgets en complicaties", "text": "Het totaal van vandaag op het beginscherm, op het toegangsscherm, op het bureaublad van je Mac en op de wijzerplaat van je Apple Watch." },
-      { "icon": "goal", "title": "Doel en tijden", "text": "Een dagdoel in milliliters of ounces, het tijdvenster, de actieve dagen en een pauze als je niet gestoord wilt worden." },
-      { "icon": "calendar", "title": "Geschiedenis en export", "text": "Kalender, overzichten en CSV-export van een dag, een maand of een periode; je kunt je gegevens ook importeren." },
-      { "icon": "globe", "title": "Licht, donker, 10 talen", "text": "Licht, donker of automatisch thema; in het Italiaans, Engels (Verenigde Staten en Verenigd Koninkrijk), Spaans, Duits, Frans, Portugees (Portugal en Brazilië), Roemeens en Nederlands." }
+      {
+        "icon": "devices",
+        "title": "iPhone, iPad, Mac en Apple Watch",
+        "text": "Op de Mac zit de app in de menubalk. Je logboek is op elk apparaat hetzelfde, gesynchroniseerd via je eigen iCloud."
+      },
+      {
+        "icon": "glass",
+        "title": "Jouw maten",
+        "text": "Glas, kop, bidon of fles: kies de milliliters, en de twee maten die je het vaakst gebruikt verschijnen direct in de melding."
+      },
+      {
+        "icon": "widget",
+        "title": "Widgets en complicaties",
+        "text": "Het totaal van vandaag op het beginscherm, op het toegangsscherm, op het bureaublad van je Mac en op de wijzerplaat van je Apple Watch."
+      },
+      {
+        "icon": "goal",
+        "title": "Doel en tijden",
+        "text": "Een dagdoel in milliliters of ounces, het tijdvenster, de actieve dagen en een pauze als je niet gestoord wilt worden."
+      },
+      {
+        "icon": "calendar",
+        "title": "Geschiedenis en export",
+        "text": "Kalender, overzichten en CSV-export van een dag, een maand of een periode; je kunt je gegevens ook importeren."
+      },
+      {
+        "icon": "globe",
+        "title": "Licht, donker, 10 talen",
+        "text": "Licht, donker of automatisch thema; in het Italiaans, Engels (Verenigde Staten en Verenigd Koninkrijk), Spaans, Duits, Frans, Portugees (Portugal en Brazilië), Roemeens en Nederlands."
+      }
     ],
     "requirements": "Vereist iOS 17, iPadOS 17, macOS 15 of watchOS 10, of nieuwer."
   },
@@ -64,9 +106,18 @@
       "Achter de computer, in een vergadering of op school vergeet je het makkelijk. En naarmate je ouder wordt, reageert je dorst minder sterk als je lichaam vocht verliest, bijvoorbeeld bij warmte of inspanning[[kenney2001]]: daarom is alleen op je dorst vertrouwen niet altijd genoeg."
     ],
     "stats": [
-      { "value": "55–75%", "label": "van het lichaamsgewicht is water, van pasgeborenen tot ouderen" },
-      { "value": "2,0 L", "label": "per dag voor vrouwen (totaal water, EFSA)" },
-      { "value": "2,5 L", "label": "per dag voor mannen (totaal water, EFSA)" }
+      {
+        "value": "55–75%",
+        "label": "van het lichaamsgewicht is water, van pasgeborenen tot ouderen"
+      },
+      {
+        "value": "2,0 L",
+        "label": "per dag voor vrouwen (totaal water, EFSA)"
+      },
+      {
+        "value": "2,5 L",
+        "label": "per dag voor mannen (totaal water, EFSA)"
+      }
     ],
     "note": "Dit zijn referentiewaarden voor gezonde volwassenen onder normale omstandigheden: warmte, sport, zwangerschap en borstvoeding veranderen de behoefte[[efsa2010]].",
     "imageAlt": "Iemand aan een bureau drinkt een glas water in het ochtendlicht"
@@ -75,9 +126,18 @@
     "title": "Wat water doet, volgens onderzoek",
     "lead": "Regelmatig drinken is geen geneesmiddel. Het is een eenvoudige gewoonte, en onderzoek heeft een paar van de effecten ervan gemeten.",
     "items": [
-      { "title": "Aandacht, geheugen en stemming", "text": "Zelfs een lichte uitdroging, rond 2% van het lichaamsgewicht, kan je aandacht, kortetermijngeheugen en stemming verslechteren[[adan2012]]." },
-      { "title": "Nieren en nierstenen", "text": "Genoeg drinken helpt de nieren afvalstoffen af te voeren. In een studie bij mensen met hun eerste niersteen hadden degenen die zoveel dronken dat ze minstens 2 liter urine per dag produceerden, in vijf jaar minder dan half zoveel recidieven (12% tegenover 27%)[[borghi1996]]." },
-      { "title": "Temperatuur onder controle", "text": "Door te zweten koelt je lichaam af: het verloren water moet worden aangevuld, vooral bij warm weer en tijdens lichamelijke activiteit[[popkin2010]]." }
+      {
+        "title": "Aandacht, geheugen en stemming",
+        "text": "Zelfs een lichte uitdroging, rond 2% van het lichaamsgewicht, kan je aandacht, kortetermijngeheugen en stemming verslechteren[[adan2012]]."
+      },
+      {
+        "title": "Nieren en nierstenen",
+        "text": "Genoeg drinken helpt de nieren afvalstoffen af te voeren. In een studie bij mensen met hun eerste niersteen hadden degenen die zoveel dronken dat ze minstens 2 liter urine per dag produceerden, in vijf jaar minder dan half zoveel recidieven (12% tegenover 27%)[[borghi1996]]."
+      },
+      {
+        "title": "Temperatuur onder controle",
+        "text": "Door te zweten koelt je lichaam af: het verloren water moet worden aangevuld, vooral bij warm weer en tijdens lichamelijke activiteit[[popkin2010]]."
+      }
     ]
   },
   "move": {
@@ -93,9 +153,18 @@
     "title": "Water en bloeddruk: wat onderzoek laat zien",
     "lead": "Water is geen therapie tegen hoge bloeddruk: studies waarin mensen meer water gingen drinken, lieten geen duidelijk effect op de bloeddruk zien[[hakam2024]]. Toch heeft je vochtbalans op drie manieren met je bloeddruk te maken.",
     "items": [
-      { "title": "Als je weinig drinkt", "text": "Als je lichaam uitgedroogd is, werkt de regeling van de bloeddruk minder goed en kun je bij het staan duizelig en moe worden[[watso2019]]. Bij mensen met orthostatische hypotensie door een aandoening van het autonome zenuwstelsel verhoogt ongeveer een halve liter water drinken de bloeddruk binnen een halfuur[[shannon2002]]." },
-      { "title": "Water in plaats van frisdrank", "text": "Suikerhoudende dranken worden in verband gebracht met een hoger risico op het ontwikkelen van hoge bloeddruk[[jayalath2015]]: ze vervangen door water is een eenvoudige verandering zonder calorieën." },
-      { "title": "Op de lange termijn", "text": "Een studie die bijna 12.000 volwassenen 25 jaar lang volgde, zag dat mensen die op middelbare leeftijd een natriumgehalte in het bloed hadden aan de bovenkant van de normaalwaarden (een teken van minder goede hydratatie) vaker hartfalen kregen[[dmitrieva2022]]. Het gaat om een verband, niet om bewijs van een direct effect." }
+      {
+        "title": "Als je weinig drinkt",
+        "text": "Als je lichaam uitgedroogd is, werkt de regeling van de bloeddruk minder goed en kun je bij het staan duizelig en moe worden[[watso2019]]. Bij mensen met orthostatische hypotensie door een aandoening van het autonome zenuwstelsel verhoogt ongeveer een halve liter water drinken de bloeddruk binnen een halfuur[[shannon2002]]."
+      },
+      {
+        "title": "Water in plaats van frisdrank",
+        "text": "Suikerhoudende dranken worden in verband gebracht met een hoger risico op het ontwikkelen van hoge bloeddruk[[jayalath2015]]: ze vervangen door water is een eenvoudige verandering zonder calorieën."
+      },
+      {
+        "title": "Op de lange termijn",
+        "text": "Een studie die bijna 12.000 volwassenen 25 jaar lang volgde, zag dat mensen die op middelbare leeftijd een natriumgehalte in het bloed hadden aan de bovenkant van de normaalwaarden (een teken van minder goede hydratatie) vaker hartfalen kregen[[dmitrieva2022]]. Het gaat om een verband, niet om bewijs van een direct effect."
+      }
     ],
     "callout": "Om de bloeddruk te verlagen raadt de Wereldgezondheidsorganisatie (WHO) vooral aan om minder dan 5 g zout per dag te eten[[who2012]] en meer te bewegen[[who2020]]. Heb je hoge bloeddruk, een hart- of nierziekte, of heb je een maximale hoeveelheid vocht voorgeschreven gekregen? Volg dan de aanwijzingen van je arts.",
     "imageAlt": "Iemand wandelt ontspannen buiten met een bidon in de hand"
@@ -104,8 +173,14 @@
     "title": "Water en gewicht: een steuntje, geen dieet",
     "lead": "Een glas water alleen laat je niet afvallen. Als onderdeel van evenwichtig eten kan het je op een eenvoudige manier een handje helpen.",
     "items": [
-      { "title": "Voor de maaltijd", "text": "In een gecontroleerde studie verloren volwassenen tussen 55 en 75 jaar op een caloriearm dieet die voor elke maaltijd 500 ml water dronken, in 12 weken ongeveer 2 kg meer dan mensen die alleen het dieet volgden[[dennis2010]]. Een andere studie bij mensen met obesitas vond gemiddeld 1,3 kg meer gewichtsverlies wanneer ze 30 minuten voor de hoofdmaaltijden een halve liter dronken; volgens de onderzoekers is dat resultaat nog voorlopig[[parretti2015]]." },
-      { "title": "In plaats van frisdrank", "text": "Als je suikerhoudende dranken, sappen en alcohol vervangt door water, haal je calorieën uit je dag zonder er nieuwe aan toe te voegen; hoeveel dat voor je gewicht uitmaakt, is nog maar weinig onderzocht[[daniels2010]]." }
+      {
+        "title": "Voor de maaltijd",
+        "text": "In een gecontroleerde studie verloren volwassenen tussen 55 en 75 jaar op een caloriearm dieet die voor elke maaltijd 500 ml water dronken, in 12 weken ongeveer 2 kg meer dan mensen die alleen het dieet volgden[[dennis2010]]. Een andere studie bij mensen met obesitas vond gemiddeld 1,3 kg meer gewichtsverlies wanneer ze 30 minuten voor de hoofdmaaltijden een halve liter dronken; volgens de onderzoekers is dat resultaat nog voorlopig[[parretti2015]]."
+      },
+      {
+        "title": "In plaats van frisdrank",
+        "text": "Als je suikerhoudende dranken, sappen en alcohol vervangt door water, haal je calorieën uit je dag zonder er nieuwe aan toe te voegen; hoeveel dat voor je gewicht uitmaakt, is nog maar weinig onderzocht[[daniels2010]]."
+      }
     ],
     "callout": "Om af te vallen tellen vooral voeding en beweging: vraag advies aan je arts of een diëtist, zeker als je gezondheidsproblemen hebt.",
     "imageAlt": "Een glas water naast een bord met verse groenten op een houten tafel"
@@ -116,6 +191,7 @@
       "Je drinklogboek en je instellingen blijven op je apparaat. PausAqua vraagt geen account, verzamelt geen persoonsgegevens, toont geen advertenties en gebruikt geen trackingsystemen.",
       "Als je synchronisatie aanzet, gaan de gegevens via je eigen privé-iCloud, waar de ontwikkelaar geen toegang toe heeft. De Apple Watch krijgt ze rechtstreeks van je iPhone.",
       "CSV-exports maak je zelf, en ze blijven waar jij besluit ze te bewaren.",
+      "Als je de support mailt, worden je e-mailadres en je bericht alleen gebruikt om je te antwoorden en alleen gelezen door de mensen die de support verzorgen.",
       "Deze website gebruikt geen cookies, laadt niets van andere websites en bevat geen analysetools. De dienst die de website host, kan om veiligheidsredenen technische gegevens van bezoeken vastleggen, zoals het IP-adres."
     ],
     "contact": "Voor vragen over privacy kun je schrijven naar",
@@ -132,13 +208,38 @@
   "faq": {
     "title": "Veelgestelde vragen",
     "items": [
-      { "q": "Hoeveel water moet ik per dag drinken?", "a": "Voor gezonde volwassenen noemt de EFSA ongeveer 2,0 liter per dag voor vrouwen en 2,5 liter voor mannen, inclusief het water uit voeding[[efsa2010]]. De behoefte verandert met warmte, sport, leeftijd en gezondheid: twijfel je, vraag het dan aan je arts." },
-      { "q": "Vervangt PausAqua het advies van een arts?", "a": "Het is een herinnering voor je welzijn, geen medisch hulpmiddel: het stelt geen diagnoses en geeft geen behandeladvies. Voor je gezondheid blijft je arts je aanspreekpunt." },
-      { "q": "Werkt het ook zonder Apple Watch?", "a": "Ja. Het werkt ook gewoon op alleen een iPhone, iPad of Mac; de Apple Watch is extra gemak om vanaf je pols te antwoorden." },
-      { "q": "Worden mijn gegevens met iemand gedeeld?", "a": "Ze blijven op je apparaten en, als je dat wilt, in je eigen privé-iCloud. Geen account, geen advertenties, geen tracking." },
-      { "q": "Kan ik kiezen wanneer ik herinneringen krijg?", "a": "Ja: je kunt de tijd tussen twee herinneringen, het tijdvenster en de dagen van de week instellen, en de herinneringen pauzeren wanneer je wilt." },
-      { "q": "Wat gebeurt er als ik niet antwoord?", "a": "De app stelt de vraag na een minuut opnieuw; na een paar keer “Nog niet”, of als je niet antwoordt, gaat de app door naar de volgende herinnering en noteert dat in het logboek." },
-      { "q": "Wanneer is de app beschikbaar?", "a": "PausAqua wordt op dit moment getest. Zodra de app in de App Store staat, brengt de knop bovenaan deze pagina je er rechtstreeks naartoe." }
+      {
+        "q": "Hoeveel water moet ik per dag drinken?",
+        "a": "Voor gezonde volwassenen noemt de EFSA ongeveer 2,0 liter per dag voor vrouwen en 2,5 liter voor mannen, inclusief het water uit voeding[[efsa2010]]. De behoefte verandert met warmte, sport, leeftijd en gezondheid: twijfel je, vraag het dan aan je arts."
+      },
+      {
+        "q": "Vervangt PausAqua het advies van een arts?",
+        "a": "Het is een herinnering voor je welzijn, geen medisch hulpmiddel: het stelt geen diagnoses en geeft geen behandeladvies. Voor je gezondheid blijft je arts je aanspreekpunt."
+      },
+      {
+        "q": "Werkt het ook zonder Apple Watch?",
+        "a": "Ja. Het werkt ook gewoon op alleen een iPhone, iPad of Mac; de Apple Watch is extra gemak om vanaf je pols te antwoorden."
+      },
+      {
+        "q": "Worden mijn gegevens met iemand gedeeld?",
+        "a": "Ze blijven op je apparaten en, als je dat wilt, in je eigen privé-iCloud. Geen account, geen advertenties, geen tracking."
+      },
+      {
+        "q": "Kan ik kiezen wanneer ik herinneringen krijg?",
+        "a": "Ja: je kunt de tijd tussen twee herinneringen, het tijdvenster en de dagen van de week instellen, en de herinneringen pauzeren wanneer je wilt."
+      },
+      {
+        "q": "Wat gebeurt er als ik niet antwoord?",
+        "a": "De app stelt de vraag na een minuut opnieuw; na een paar keer “Nog niet”, of als je niet antwoordt, gaat de app door naar de volgende herinnering en noteert dat in het logboek."
+      },
+      {
+        "q": "Hoe krijg ik hulp?",
+        "a": "Mail naar {email}. Vertel ons op welk apparaat je PausAqua gebruikt (iPhone, iPad, Mac of Apple Watch) en wat er gebeurt: dan kunnen we je sneller helpen."
+      },
+      {
+        "q": "Wanneer is de app beschikbaar?",
+        "a": "PausAqua wordt op dit moment getest. Zodra de app in de App Store staat, brengt de knop bovenaan deze pagina je er rechtstreeks naartoe."
+      }
     ]
   },
   "closing": {
@@ -152,6 +253,7 @@
   },
   "footer": {
     "tagline": "Een herinnering om water te drinken en pauzes te nemen, op iPhone, iPad, Mac en Apple Watch.",
-    "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud en App Store zijn handelsmerken van Apple Inc., geregistreerd in de Verenigde Staten en andere landen."
+    "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud en App Store zijn handelsmerken van Apple Inc., geregistreerd in de Verenigde Staten en andere landen.",
+    "support": "Support"
   }
 }

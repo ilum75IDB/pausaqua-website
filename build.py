@@ -54,11 +54,14 @@ def cite(text, ui):
         n = SOURCE_NUM[sid]
         return (f'<sup class="cite"><a href="#src-{sid}" '
                 f'aria-label="{html.escape(ui["sourceLabel"])} {n}">{n}</a></sup>')
-    return CITE_RE.sub(repl, text)
+    text = CITE_RE.sub(repl, text)
+    email = CONFIG.get("supportEmail") or ""
+    return text.replace("{email}", f'<a href="mailto:{email}">{email}</a>')
 
 
 def plain(text):
     """Testo senza tag né citazioni (per meta e dati strutturati)."""
+    text = text.replace("{email}", CONFIG.get("supportEmail") or "")
     return html.unescape(TAG_RE.sub("", CITE_RE.sub("", text))).strip()
 
 
@@ -420,6 +423,7 @@ def render_page(lang, t, langs):
       <li><a href="#privacy">{esc(t['nav']['privacy'])}</a></li>
       <li><a href="#disclaimer">{esc(t['disclaimer']['title'])}</a></li>
       <li><a href="#sources">{esc(t['sources']['title'])}</a></li>
+      {f'<li><a href="mailto:{esc(email)}">{esc(t["footer"]["support"])}: {esc(email)}</a></li>' if email else ''}
       <li><a href="#top">{esc(ui['backToTop'])}</a></li>
     </ul>
     <ul class="foot-langs">{foot_langs}</ul>
