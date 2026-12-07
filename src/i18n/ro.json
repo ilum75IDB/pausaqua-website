@@ -4,6 +4,20 @@
     "description": "Memento să bei apă și să te ridici de la birou, pe iPhone, iPad, Mac și Apple Watch. De ce contează hidratarea, explicat cu ajutorul surselor științifice.",
     "ogTitle": "PausAqua — bea un pahar, ridică-te, continuă"
   },
+  "pages": {
+    "privacy": {
+      "title": "Confidențialitate PausAqua: datele tale rămân ale tale",
+      "description": "PausAqua nu cere cont, nu colectează date personale și nu folosește urmărire: jurnalul tău rămâne pe dispozitivul tău și în iCloud-ul tău privat."
+    },
+    "faq": {
+      "title": "Întrebări frecvente despre PausAqua, memento pentru apă",
+      "description": "Câtă apă să bei, cum funcționează notificările, confidențialitate, dispozitive compatibile și cum ceri ajutor: răspunsuri la întrebările frecvente."
+    },
+    "sources": {
+      "title": "Surse științifice despre apă, hidratare și sănătate",
+      "description": "Publicațiile pe care se bazează informațiile despre sănătate din PausAqua: ghiduri EFSA și OMS și studii din reviste științifice cu evaluare inter pares."
+    }
+  },
   "ui": {
     "skip": "Sari la conținut",
     "language": "Limbă",
@@ -249,7 +263,7 @@
   },
   "sources": {
     "title": "Surse",
-    "lead": "Informațiile despre sănătate de pe această pagină se bazează pe aceste publicații: ghiduri ale instituțiilor publice și studii apărute în reviste științifice evaluate de specialiști (peer review)."
+    "lead": "Informațiile despre sănătate de pe acest site se bazează pe aceste publicații: ghiduri ale instituțiilor publice și studii apărute în reviste științifice evaluate de specialiști (peer review)."
   },
   "footer": {
     "tagline": "Un memento să bei apă și să faci pauze, pe iPhone, iPad, Mac și Apple Watch.",

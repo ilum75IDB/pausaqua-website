@@ -4,6 +4,20 @@
     "description": "Rappel pour boire de l’eau et te lever de ton bureau, sur iPhone, iPad, Mac et Apple Watch. Les bienfaits de l’eau, expliqués avec des sources scientifiques.",
     "ogTitle": "PausAqua — bois un verre, lève-toi, repars"
   },
+  "pages": {
+    "privacy": {
+      "title": "Confidentialité de PausAqua : tes données restent à toi",
+      "description": "PausAqua ne demande pas de compte, ne collecte aucune donnée personnelle et n’utilise aucun pistage : ton journal reste sur ton appareil et ton iCloud."
+    },
+    "faq": {
+      "title": "Questions fréquentes sur PausAqua, le rappel pour boire",
+      "description": "Combien d’eau boire, comment marchent les rappels, confidentialité, appareils compatibles et aide : les réponses aux questions fréquentes sur PausAqua."
+    },
+    "sources": {
+      "title": "Sources scientifiques sur l’eau, l’hydratation et la santé",
+      "description": "Les publications sur lesquelles reposent les infos santé de PausAqua : recommandations de l’EFSA et de l’OMS et études de revues à comité de lecture."
+    }
+  },
   "ui": {
     "skip": "Aller au contenu",
     "language": "Langue",
@@ -249,7 +263,7 @@
   },
   "sources": {
     "title": "Sources",
-    "lead": "Les informations de santé de cette page s’appuient sur ces publications : recommandations d’organismes publics et études parues dans des revues scientifiques à comité de lecture."
+    "lead": "Les informations de santé de ce site s’appuient sur ces publications : recommandations d’organismes publics et études parues dans des revues scientifiques à comité de lecture."
   },
   "footer": {
     "tagline": "Un rappel pour boire de l’eau et faire des pauses, sur iPhone, iPad, Mac et Apple Watch.",

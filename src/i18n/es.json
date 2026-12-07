@@ -4,6 +4,20 @@
     "description": "Recordatorio para beber agua y levantarte de la mesa en iPhone, iPad, Mac y Apple Watch. Por qué hidratarse es bueno, explicado con fuentes científicas.",
     "ogTitle": "PausAqua — bebe un vaso, levántate, sigue con lo tuyo"
   },
+  "pages": {
+    "privacy": {
+      "title": "Privacidad de PausAqua: tus datos son tuyos",
+      "description": "PausAqua no pide cuenta, no recoge datos personales ni usa rastreo: tu registro se queda en tu dispositivo y en tu iCloud privado."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes sobre PausAqua, recordatorio de agua",
+      "description": "Cuánta agua beber, cómo funcionan los avisos, privacidad, dispositivos compatibles y cómo pedir ayuda: respuestas a las preguntas frecuentes sobre PausAqua."
+    },
+    "sources": {
+      "title": "Fuentes científicas sobre agua, hidratación y salud",
+      "description": "Las publicaciones en las que se basa la información de salud de PausAqua: guías de la EFSA y la OMS y estudios de revistas científicas con revisión por pares."
+    }
+  },
   "ui": {
     "skip": "Saltar al contenido",
     "language": "Idioma",
@@ -249,7 +263,7 @@
   },
   "sources": {
     "title": "Fuentes",
-    "lead": "La información sobre salud de esta página se basa en estas publicaciones: guías de organismos públicos y estudios publicados en revistas científicas con revisión por pares."
+    "lead": "La información sobre salud de este sitio se basa en estas publicaciones: guías de organismos públicos y estudios publicados en revistas científicas con revisión por pares."
   },
   "footer": {
     "tagline": "Un recordatorio para beber agua y hacer pausas, en iPhone, iPad, Mac y Apple Watch.",

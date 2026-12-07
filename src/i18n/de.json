@@ -4,6 +4,20 @@
     "description": "Trink-Erinnerung für iPhone, iPad, Mac und Apple Watch: mehr Wasser trinken und öfter vom Schreibtisch aufstehen. Warum Wasser guttut, belegt mit Studien.",
     "ogTitle": "PausAqua — trink ein Glas, steh auf, mach weiter"
   },
+  "pages": {
+    "privacy": {
+      "title": "PausAqua Datenschutz: Deine Daten bleiben deine",
+      "description": "PausAqua braucht kein Konto, sammelt keine persönlichen Daten und nutzt kein Tracking: Dein Protokoll bleibt auf deinem Gerät und in deiner iCloud."
+    },
+    "faq": {
+      "title": "Häufige Fragen zu PausAqua, der Trink-Erinnerung",
+      "description": "Wie viel Wasser trinken, wie die Erinnerungen funktionieren, Datenschutz, Geräte und Hilfe: Antworten auf die häufigsten Fragen zu PausAqua."
+    },
+    "sources": {
+      "title": "Wissenschaftliche Quellen zu Wasser, Trinken und Gesundheit",
+      "description": "Die Veröffentlichungen hinter den Gesundheitsinfos von PausAqua: Leitlinien von EFSA und WHO sowie Studien aus begutachteten Fachzeitschriften."
+    }
+  },
   "ui": {
     "skip": "Zum Inhalt springen",
     "language": "Sprache",
@@ -249,7 +263,7 @@
   },
   "sources": {
     "title": "Quellen",
-    "lead": "Die Gesundheitsinformationen auf dieser Seite beruhen auf diesen Veröffentlichungen: Leitlinien öffentlicher Stellen und Studien aus wissenschaftlichen Fachzeitschriften mit Peer-Review."
+    "lead": "Die Gesundheitsinformationen auf dieser Website beruhen auf diesen Veröffentlichungen: Leitlinien öffentlicher Stellen und Studien aus wissenschaftlichen Fachzeitschriften mit Peer-Review."
   },
   "footer": {
     "tagline": "Eine Erinnerung, Wasser zu trinken und Pausen zu machen, auf iPhone, iPad, Mac und Apple Watch.",
