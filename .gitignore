@@ -5,3 +5,7 @@ __pycache__/
 # Ambiente di sviluppo locale (repo pubblico: restano solo sul Mac)
 CLAUDE.md
 scripts/
+
+# Handoff e resume di sessione: solo locali (descrivono configurazioni interne)
+docs/handoff/
+docs/resume-session/
