@@ -1,3 +1,7 @@
 public/
 .DS_Store
 __pycache__/
+
+# Ambiente di sviluppo locale (repo pubblico: restano solo sul Mac)
+CLAUDE.md
+scripts/
