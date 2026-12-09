@@ -204,12 +204,14 @@
     "paragraphs": [
       "Je drinklogboek en je instellingen blijven op je apparaat. PausAqua vraagt geen account, verzamelt geen persoonsgegevens, toont geen advertenties en gebruikt geen trackingsystemen.",
       "Als je synchronisatie aanzet, gaan de gegevens via je eigen privé-iCloud, waar de ontwikkelaar geen toegang toe heeft. De Apple Watch krijgt ze rechtstreeks van je iPhone.",
+      "Apple Gezondheid: als je ‘Drankjes bewaren in Gezondheid’ aanzet (een functie van PausAqua Pro), schrijft je iPhone de hoeveelheid en het tijdstip van elk drankje naar Water in Gezondheid. PausAqua vraagt alleen toestemming om te schrijven en leest geen andere gezondheidsgegevens. Deze gegevens blijven in de Gezondheid-app en je Apple Account, beheerd door Apple: de ontwikkelaar heeft er geen toegang toe en gebruikt ze niet voor advertenties of andere doelen. Je kunt de toestemming altijd intrekken via Instellingen → Privacy en beveiliging → Gezondheid.",
+      "Aankopen: PausAqua Pro koop je met je Apple Account via de App Store, die de betaling regelt. De ontwikkelaar krijgt je betaalgegevens en je naam niet; de app controleert de aankoop alleen op je apparaat, met de informatie die Apple geeft. Voor aankopen geldt de <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">standaard licentieovereenkomst van Apple voor apps (EULA)</a>.",
       "CSV-exports maak je zelf, en ze blijven waar jij besluit ze te bewaren.",
       "Als je de support mailt, worden je e-mailadres en je bericht alleen gebruikt om je te antwoorden en alleen gelezen door de mensen die de support verzorgen.",
       "Deze website gebruikt geen cookies, laadt niets van andere websites en bevat geen analysetools. De dienst die de website host, kan om veiligheidsredenen technische gegevens van bezoeken vastleggen, zoals het IP-adres."
     ],
     "contact": "Voor vragen over privacy kun je schrijven naar",
-    "updated": "Laatst bijgewerkt: 7 december 2026"
+    "updated": "Laatst bijgewerkt: 9 december 2026"
   },
   "disclaimer": {
     "title": "PausAqua is geen medisch hulpmiddel",
@@ -236,7 +238,7 @@
       },
       {
         "q": "Worden mijn gegevens met iemand gedeeld?",
-        "a": "Ze blijven op je apparaten en, als je dat wilt, in je eigen privé-iCloud. Geen account, geen advertenties, geen tracking."
+        "a": "Ze blijven op je apparaten en, als je dat kiest, in je eigen privé-iCloud en in Apple Gezondheid. Geen account, geen advertenties, geen tracking."
       },
       {
         "q": "Kan ik kiezen wanneer ik herinneringen krijg?",
@@ -245,6 +247,34 @@
       {
         "q": "Wat gebeurt er als ik niet antwoord?",
         "a": "De app stelt de vraag na een minuut opnieuw; na een paar keer “Nog niet”, of als je niet antwoordt, gaat de app door naar de volgende herinnering en noteert dat in het logboek."
+      },
+      {
+        "q": "Is PausAqua gratis?",
+        "a": "Ja. Herinneringen, de vraag ‘Heb je gedronken?’, meldingen op iPhone, iPad, Mac en Apple Watch, het dagboek van deze maand, CSV-import en de widget ‘Druppel’ zijn gratis, zonder advertenties en zonder einddatum. PausAqua Pro voegt je hele geschiedenis toe, onbeperkt maten, CSV-export, Apple Gezondheid, synchronisatie met iCloud, de app voor de Apple Watch met complicaties en alle widgets."
+      },
+      {
+        "q": "Wat kost PausAqua Pro?",
+        "a": "In Italië € 2,99 per maand, € 19,99 per jaar of € 44,99 voor 3 jaar met een eenmalige betaling, zonder automatische verlenging. In andere landen geldt de prijs in de lokale valuta, die de app laat zien voordat je bevestigt. Eén aankoop werkt op iPhone, iPad en Mac met hetzelfde Apple Account; het maand- en jaarabonnement kun je delen met Delen met gezin."
+      },
+      {
+        "q": "Hoe werkt de gratis proefperiode?",
+        "a": "Het jaarabonnement bevat 1 maand gratis, als je die nog niet hebt gebruikt. Als je niet minstens 24 uur voor het einde van de proefperiode opzegt, start het abonnement en wordt het elk jaar verlengd. De app toont de dag waarop de proefperiode eindigt."
+      },
+      {
+        "q": "Hoe zeg ik mijn abonnement op?",
+        "a": "Via de instellingen van je Apple Account: op de iPhone Instellingen → je naam → Abonnementen, of in PausAqua → Instellingen → PausAqua Pro → Beheer abonnement. Opzeggen geldt vanaf het einde van de al betaalde periode. Als Pro stopt, verlies je niets: herinneringen blijven werken en je gegevens blijven bewaard, klaar voor wanneer je het weer aanzet."
+      },
+      {
+        "q": "Ik heb een code: hoe gebruik ik die?",
+        "a": "In PausAqua → Instellingen → Algemeen → ‘Code inwisselen’, of in de App Store via je account → ‘Cadeaukaart of code inwisselen’. De code geldt voor je Apple Account."
+      },
+      {
+        "q": "Schrijft PausAqua naar Apple Gezondheid?",
+        "a": "Ja, met PausAqua Pro en alleen als je het aanzet: je iPhone schrijft elk drankje met tijdstip naar Water in Gezondheid, ook drankjes die je op iPad, Mac en Apple Watch registreert. PausAqua leest geen andere gezondheidsgegevens."
+      },
+      {
+        "q": "Welke voorwaarden gelden voor aankopen?",
+        "a": "Voor aankopen van PausAqua Pro gelden de <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">standaard licentieovereenkomst van Apple voor apps (EULA)</a> en de voorwaarden van de App Store. Voor terugbetalingen en betalingen is Apple je aanspreekpunt."
       },
       {
         "q": "Hoe krijg ik hulp?",

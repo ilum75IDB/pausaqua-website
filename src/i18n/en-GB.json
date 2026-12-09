@@ -204,12 +204,14 @@
     "paragraphs": [
       "Your drink log and settings stay on your device. PausAqua doesn't ask for an account, collect personal data, show adverts or use tracking.",
       "If you turn on syncing, your data travels through your private iCloud, which the developer has no access to. Your Apple Watch receives it directly from your iPhone.",
+      "Apple Health: if you turn on “Save drinks to Health” (a PausAqua Pro feature), your iPhone writes the amount and time of each drink to Water in Health. PausAqua only asks for permission to write and doesn't read any other Health data. This data stays in the Health app and your Apple Account, managed by Apple: the developer has no access to it and doesn't use it for advertising or any other purpose. You can remove the permission at any time in Settings → Privacy & Security → Health.",
+      "Purchases: PausAqua Pro is bought with your Apple Account through the App Store, which handles payment. The developer doesn't receive your payment details or your name; the app checks the purchase only on your device, with the information Apple provides. Purchases are covered by <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">Apple's Standard Licensed Application End User License Agreement (EULA)</a>.",
       "You create CSV exports yourself, and they stay wherever you choose to save them.",
       "If you write to support, your email address and message are used only to reply to you and are read only by the people who handle support.",
       "This website doesn't use cookies, doesn't load resources from other sites and contains no analytics tools. The service that hosts it may record technical data about visits, such as your IP address, for security reasons."
     ],
     "contact": "For privacy questions, write to",
-    "updated": "Last updated: 7 December 2026"
+    "updated": "Last updated: 9 December 2026"
   },
   "disclaimer": {
     "title": "PausAqua is not a medical device",
@@ -236,7 +238,7 @@
       },
       {
         "q": "Is my data shared with anyone?",
-        "a": "It stays on your devices and, if you choose, in your private iCloud. No account, no adverts, no tracking."
+        "a": "It stays on your devices and, if you choose, in your private iCloud and in Apple Health. No account, no ads, no tracking."
       },
       {
         "q": "Can I choose when I get reminders?",
@@ -245,6 +247,34 @@
       {
         "q": "What happens if I don't answer?",
         "a": "The app asks again after a minute; after a few “Not yet” answers, or if you don't answer, it moves on to the next reminder and notes it in your log."
+      },
+      {
+        "q": "Is PausAqua free?",
+        "a": "Yes. Reminders, the “Did you drink?” question, notifications on iPhone, iPad, Mac and Apple Watch, this month's log, CSV import and the “Drop” widget are free, with no ads and no time limit. PausAqua Pro adds your full history, unlimited sizes, CSV export, Apple Health, iCloud sync, the Apple Watch app with complications and all widgets."
+      },
+      {
+        "q": "How much does PausAqua Pro cost?",
+        "a": "In Italy it's €2.99 a month, €19.99 a year, or €44.99 for 3 years as a one-time payment with no automatic renewal. In other countries the price is in your local currency and the app shows it before you confirm. One purchase works on iPhone, iPad and Mac with the same Apple Account; monthly and annual plans can be shared with Family Sharing."
+      },
+      {
+        "q": "How does the free trial work?",
+        "a": "The annual subscription includes 1 month free, if you haven't used it before. If you don't cancel at least 24 hours before the trial ends, the subscription starts and renews every year. The app shows the day the trial ends."
+      },
+      {
+        "q": "How do I cancel my subscription?",
+        "a": "From your Apple Account settings: on iPhone, Settings → your name → Subscriptions, or in PausAqua → Settings → PausAqua Pro → Manage Subscription. Cancelling takes effect at the end of the period you've already paid for. When Pro ends you lose nothing: reminders keep working and your data stays saved, ready for when you turn it back on."
+      },
+      {
+        "q": "I have a code: how do I use it?",
+        "a": "In PausAqua → Settings → General → “Redeem a Code”, or in the App Store from your account → “Redeem Gift Card or Code”. The code applies to your Apple Account."
+      },
+      {
+        "q": "Does PausAqua write to Apple Health?",
+        "a": "Yes, with PausAqua Pro and only if you turn it on: your iPhone writes each drink to Water in Health with its time, including drinks logged on iPad, Mac and Apple Watch. PausAqua doesn't read any other Health data."
+      },
+      {
+        "q": "What terms apply to purchases?",
+        "a": "PausAqua Pro purchases are covered by <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">Apple's Standard Licensed Application End User License Agreement (EULA)</a> and the App Store terms. For refunds and payments, Apple is your point of contact."
       },
       {
         "q": "How can I get help?",

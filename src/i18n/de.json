@@ -204,12 +204,14 @@
     "paragraphs": [
       "Dein Trinktagebuch und deine Einstellungen bleiben auf deinem Gerät. PausAqua braucht kein Konto, sammelt keine personenbezogenen Daten, zeigt keine Werbung und verwendet keine Tracking-Systeme.",
       "Wenn du die Synchronisierung aktivierst, laufen die Daten über dein privates iCloud, auf das der Entwickler keinen Zugriff hat. Die Apple Watch erhält sie direkt von deinem iPhone.",
+      "Apple Health: Wenn du „Getränke in Health sichern“ aktivierst (eine Funktion von PausAqua Pro), trägt das iPhone Menge und Uhrzeit jedes Getränks unter „Wasser“ in Health ein. PausAqua fragt nur nach der Erlaubnis zum Schreiben und liest keine anderen Health-Daten. Diese Daten bleiben in der Health-App und in deinem Apple Account, verwaltet von Apple: Der Entwickler hat keinen Zugriff darauf und nutzt sie weder für Werbung noch für andere Zwecke. Die Erlaubnis kannst du jederzeit unter Einstellungen → Datenschutz & Sicherheit → Health entziehen.",
+      "Käufe: PausAqua Pro kaufst du mit deinem Apple Account über den App Store, der die Zahlung abwickelt. Der Entwickler erhält weder deine Zahlungsdaten noch deinen Namen; die App prüft den Kauf nur auf dem Gerät, mit den Informationen von Apple. Für Käufe gilt der <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">Standard-Lizenzvertrag für Apps von Apple (EULA)</a>.",
       "CSV-Exporte erstellst du selbst, und sie bleiben dort, wo du sie speicherst.",
       "Wenn du dem Support schreibst, werden deine E-Mail-Adresse und deine Nachricht nur für die Antwort verwendet und nur von den Personen gelesen, die sich um den Support kümmern.",
       "Diese Website verwendet keine Cookies, lädt keine Inhalte von anderen Websites und enthält keine Analysewerkzeuge. Der Dienst, der sie hostet, kann aus Sicherheitsgründen technische Daten der Besuche protokollieren, etwa die IP-Adresse."
     ],
     "contact": "Bei Fragen zum Datenschutz schreib an",
-    "updated": "Zuletzt aktualisiert: 7. Dezember 2026"
+    "updated": "Zuletzt aktualisiert: 9. Dezember 2026"
   },
   "disclaimer": {
     "title": "PausAqua ist kein Medizinprodukt",
@@ -236,7 +238,7 @@
       },
       {
         "q": "Werden meine Daten mit jemandem geteilt?",
-        "a": "Sie bleiben auf deinen Geräten und, wenn du willst, in deinem privaten iCloud. Kein Konto, keine Werbung, kein Tracking."
+        "a": "Sie bleiben auf deinen Geräten und, wenn du willst, in deinem privaten iCloud und in Apple Health. Kein Konto, keine Werbung, kein Tracking."
       },
       {
         "q": "Kann ich wählen, wann ich Erinnerungen bekomme?",
@@ -245,6 +247,34 @@
       {
         "q": "Was passiert, wenn ich nicht antworte?",
         "a": "Die App wiederholt die Frage nach einer Minute; nach einigen „Noch nicht“ oder wenn du nicht antwortest, geht sie zur nächsten Erinnerung über und vermerkt das im Trinktagebuch."
+      },
+      {
+        "q": "Ist PausAqua kostenlos?",
+        "a": "Ja. Erinnerungen, die Frage „Hast du getrunken?“, Mitteilungen auf iPhone, iPad, Mac und Apple Watch, das Tagebuch des aktuellen Monats, CSV-Import und das Widget „Tropfen“ sind kostenlos, ohne Werbung und ohne Ablaufdatum. PausAqua Pro bietet zusätzlich den ganzen Verlauf, unbegrenzte Größen, CSV-Export, Apple Health, Synchronisierung mit iCloud, die App für die Apple Watch mit Komplikationen und alle Widgets."
+      },
+      {
+        "q": "Was kostet PausAqua Pro?",
+        "a": "In Italien 2,99 € pro Monat, 19,99 € pro Jahr oder 44,99 € für 3 Jahre als Einmalzahlung ohne automatische Verlängerung. In anderen Ländern gilt der Preis in Landeswährung, den dir die App vor dem Bestätigen zeigt. Ein Kauf gilt auf iPhone, iPad und Mac mit demselben Apple Account; Monats- und Jahresabo lassen sich mit der Familienfreigabe teilen."
+      },
+      {
+        "q": "Wie funktioniert der kostenlose Test?",
+        "a": "Das Jahresabo enthält 1 Gratismonat, wenn du ihn noch nicht genutzt hast. Kündigst du nicht mindestens 24 Stunden vor Ende des Tests, beginnt das Abo und verlängert sich jedes Jahr. Die App zeigt dir den Tag, an dem der Test endet."
+      },
+      {
+        "q": "Wie kündige ich das Abo?",
+        "a": "In den Einstellungen deines Apple Account: auf dem iPhone unter Einstellungen → dein Name → Abonnements oder in PausAqua → Einstellungen → PausAqua Pro → Abo verwalten. Die Kündigung gilt zum Ende des bereits bezahlten Zeitraums. Endet Pro, verlierst du nichts: Die Erinnerungen laufen weiter und deine Daten bleiben gespeichert, bereit für die nächste Aktivierung."
+      },
+      {
+        "q": "Ich habe einen Code: Wie löse ich ihn ein?",
+        "a": "In PausAqua → Einstellungen → Allgemein → „Code einlösen“ oder im App Store über deinen Account → „Geschenkkarte oder Code einlösen“. Der Code gilt für deinen Apple Account."
+      },
+      {
+        "q": "Schreibt PausAqua in Apple Health?",
+        "a": "Ja, mit PausAqua Pro und nur, wenn du es aktivierst: Das iPhone trägt jedes Getränk mit Uhrzeit unter „Wasser“ in Health ein, auch die auf iPad, Mac und Apple Watch erfassten. PausAqua liest keine anderen Health-Daten."
+      },
+      {
+        "q": "Welche Bedingungen gelten für Käufe?",
+        "a": "Für Käufe von PausAqua Pro gelten der <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">Standard-Lizenzvertrag für Apps von Apple (EULA)</a> und die Bedingungen des App Store. Für Erstattungen und Zahlungen ist Apple zuständig."
       },
       {
         "q": "Wie bekomme ich Hilfe?",

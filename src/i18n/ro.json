@@ -204,12 +204,14 @@
     "paragraphs": [
       "Jurnalul cu ce ai băut și setările rămân pe dispozitivul tău. PausAqua nu cere un cont, nu colectează date personale, nu afișează reclame și nu folosește sisteme de urmărire.",
       "Dacă activezi sincronizarea, datele circulă prin iCloud-ul tău privat, la care dezvoltatorul nu are acces. Apple Watch le primește direct de la iPhone-ul tău.",
+      "Apple Sănătate: dacă activezi „Salvează băuturile în Sănătate” (funcție PausAqua Pro), iPhone-ul scrie la Apă, în aplicația Sănătate, cantitatea și ora fiecărei băuturi. PausAqua cere doar permisiunea de scriere și nu citește alte date din Sănătate. Aceste date rămân în aplicația Sănătate și în contul tău Apple, gestionate de Apple: dezvoltatorul nu are acces la ele și nu le folosește pentru publicitate sau alte scopuri. Poți retrage permisiunea oricând din Configurări → Confidențialitate și securitate → Sănătate.",
+      "Achiziții: PausAqua Pro se cumpără cu contul tău Apple prin App Store, care se ocupă de plată. Dezvoltatorul nu primește datele tale de plată și nici numele tău; aplicația verifică achiziția doar pe dispozitiv, cu informațiile oferite de Apple. Achizițiile respectă <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">Contractul de licență standard Apple pentru aplicații (EULA)</a>.",
       "Exporturile CSV le creezi tu și rămân acolo unde alegi să le salvezi.",
       "Dacă scrii la asistență, adresa ta de e-mail și mesajul tău sunt folosite doar pentru a-ți răspunde și sunt citite doar de persoanele care se ocupă de asistență.",
       "Acest site nu folosește cookie-uri, nu încarcă resurse de pe alte site-uri și nu conține instrumente de analiză. Serviciul care îl găzduiește poate înregistra date tehnice despre vizite, cum ar fi adresa IP, din motive de securitate."
     ],
     "contact": "Pentru întrebări despre confidențialitate, scrie la",
-    "updated": "Ultima actualizare: 7 decembrie 2026"
+    "updated": "Ultima actualizare: 9 decembrie 2026"
   },
   "disclaimer": {
     "title": "PausAqua nu este un dispozitiv medical",
@@ -236,7 +238,7 @@
       },
       {
         "q": "Datele mele sunt partajate cu cineva?",
-        "a": "Rămân pe dispozitivele tale și, dacă alegi asta, în iCloud-ul tău privat. Fără cont, fără reclame, fără urmărire."
+        "a": "Rămân pe dispozitivele tale și, dacă alegi, în iCloud-ul tău privat și în Apple Sănătate. Fără cont, fără reclame, fără urmărire."
       },
       {
         "q": "Pot alege când primesc alertele?",
@@ -245,6 +247,34 @@
       {
         "q": "Ce se întâmplă dacă nu răspund?",
         "a": "Aplicația repetă întrebarea după un minut; după câteva „Încă nu” sau dacă nu răspunzi, trece la următoarea alertă și notează asta în jurnal."
+      },
+      {
+        "q": "PausAqua este gratuit?",
+        "a": "Da. Mementourile, întrebarea „Ai băut?”, notificările pe iPhone, iPad, Mac și Apple Watch, jurnalul lunii curente, importul CSV și widgetul „Picătura” sunt gratuite, fără reclame și fără termen. PausAqua Pro adaugă tot istoricul, măsuri nelimitate, exportul CSV, Apple Sănătate, sincronizarea cu iCloud, aplicația pentru Apple Watch cu complicațiile și toate widgeturile."
+      },
+      {
+        "q": "Cât costă PausAqua Pro?",
+        "a": "În Italia, 2,99 € pe lună, 19,99 € pe an sau 44,99 € pentru 3 ani cu o singură plată, fără reînnoire automată. În alte țări prețul este în moneda locală și îl vezi în aplicație înainte de a confirma. O achiziție este valabilă pe iPhone, iPad și Mac cu același cont Apple; abonamentele lunar și anual pot fi partajate prin Partajare familială."
+      },
+      {
+        "q": "Cum funcționează perioada de probă gratuită?",
+        "a": "Abonamentul anual include 1 lună gratuită, dacă nu ai folosit-o deja. Dacă nu anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei de probă, abonamentul începe și se reînnoiește în fiecare an. Aplicația îți arată ziua în care se termină perioada de probă."
+      },
+      {
+        "q": "Cum anulez abonamentul?",
+        "a": "Din configurările contului tău Apple: pe iPhone, Configurări → numele tău → Abonamente, sau în PausAqua → Configurări → PausAqua Pro → Gestionează abonamentul. Anularea are efect la sfârșitul perioadei deja plătite. Când Pro se termină nu pierzi nimic: mementourile continuă, iar datele rămân salvate, gata pentru când îl reactivezi."
+      },
+      {
+        "q": "Am un cod: cum îl folosesc?",
+        "a": "În PausAqua → Configurări → Generale → „Folosește un cod” sau în App Store, din contul tău → „Revendică un card cadou sau un cod”. Codul este valabil pentru contul tău Apple."
+      },
+      {
+        "q": "PausAqua scrie în Apple Sănătate?",
+        "a": "Da, cu PausAqua Pro și doar dacă activezi opțiunea: iPhone-ul scrie fiecare băutură la Apă în Sănătate, cu ora ei, inclusiv pe cele înregistrate pe iPad, Mac și Apple Watch. PausAqua nu citește alte date din Sănătate."
+      },
+      {
+        "q": "Ce condiții se aplică achizițiilor?",
+        "a": "Achizițiile PausAqua Pro respectă <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">Contractul de licență standard Apple pentru aplicații (EULA)</a> și condițiile App Store. Pentru rambursări și plăți, te adresezi companiei Apple."
       },
       {
         "q": "Cum pot cere ajutor?",
