@@ -268,6 +268,7 @@
   "footer": {
     "tagline": "Um lembrete para beber água e fazer pausas, no iPhone, iPad, Mac e Apple Watch.",
     "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud e App Store são marcas da Apple Inc., registradas nos EUA e em outros países.",
-    "support": "Suporte"
+    "support": "Suporte",
+    "createdBy": "App idealizado por {creator}"
   }
 }

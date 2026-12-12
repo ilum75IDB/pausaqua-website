@@ -190,6 +190,7 @@ def render_page(lang, t, langs, page="home"):
     og_locales = "\n".join(f'<meta property="og:locale:alternate" content="{l["ogLocale"]}">'
                            for l in langs if l["code"] != lang["code"])
 
+    OWNER_LD = {"@type": "Organization", "name": CONFIG["owner"], "url": CONFIG["ownerUrl"]}
     graph = [{"@type": "WebPage", "@id": url, "url": url, "name": title,
               "description": description, "inLanguage": lang["htmlLang"],
               "isPartOf": {"@type": "WebSite", "name": CONFIG["appName"], "url": f"{SITE}/"}}]
@@ -198,7 +199,8 @@ def render_page(lang, t, langs, page="home"):
                       "applicationCategory": "HealthApplication",
                       "operatingSystem": "iOS 17, iPadOS 17, macOS 15, watchOS 10",
                       "description": t["meta"]["description"],
-                      "author": {"@type": "Person", "name": CONFIG["publisher"]},
+                      "author": {"@type": "Person", "name": CONFIG["creator"]},
+                      "publisher": OWNER_LD, "copyrightHolder": OWNER_LD,
                       "inLanguage": [l["htmlLang"] for l in langs],
                       **({"downloadUrl": store, "installUrl": store} if store else {})})
     if page == "faq":
@@ -325,7 +327,8 @@ def render_page(lang, t, langs, page="home"):
       <li><a href="#main">{esc(ui['backToTop'])}</a></li>
     </ul>
     <ul class="foot-langs">{foot_langs}</ul>
-    <p class="small">© {year} {esc(CONFIG['publisher'])} · {esc(t['footer']['trademarks'])}</p>
+    <p class="small">© {year} <a href="{esc(CONFIG['ownerUrl'])}">{esc(CONFIG['owner'])}</a> · {esc(t['footer']['createdBy'].replace('{creator}', CONFIG['creator']))}</p>
+    <p class="small">{esc(t['footer']['trademarks'])}</p>
   </div>
 </footer>
 </body>

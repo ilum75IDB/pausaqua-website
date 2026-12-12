@@ -268,6 +268,7 @@
   "footer": {
     "tagline": "Een herinnering om water te drinken en pauzes te nemen, op iPhone, iPad, Mac en Apple Watch.",
     "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud en App Store zijn handelsmerken van Apple Inc., geregistreerd in de Verenigde Staten en andere landen.",
-    "support": "Support"
+    "support": "Support",
+    "createdBy": "App bedacht door {creator}"
   }
 }

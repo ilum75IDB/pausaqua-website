@@ -268,6 +268,7 @@
   "footer": {
     "tagline": "Un memento să bei apă și să faci pauze, pe iPhone, iPad, Mac și Apple Watch.",
     "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud și App Store sunt mărci comerciale ale Apple Inc., înregistrate în SUA și în alte țări.",
-    "support": "Asistență"
+    "support": "Asistență",
+    "createdBy": "Aplicație concepută de {creator}"
   }
 }
