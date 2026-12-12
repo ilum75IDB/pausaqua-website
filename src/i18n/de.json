@@ -249,7 +249,7 @@
       },
       {
         "q": "Was passiert, wenn ich nicht antworte?",
-        "a": "Die App wiederholt die Frage nach einer Minute; nach einigen „Noch nicht“ oder wenn du nicht antwortest, geht sie zur nächsten Erinnerung über und vermerkt das im Trinktagebuch."
+        "a": "Die App wiederholt die Frage nach einer Minute; nach einigen „Noch nicht“ oder wenn du nicht antwortest, geht sie zur nächsten Erinnerung über. Eine übersprungene oder unbeantwortete Erinnerung kommt nicht ins Tagebuch: Sie wird im Verlauf des Geräts gezählt, das sie angezeigt hat. Antwortest du später mit „Ja“, wird das Getränk zur Uhrzeit der Frage eingetragen."
       },
       {
         "q": "Wie bekomme ich Hilfe?",
@@ -258,6 +258,18 @@
       {
         "q": "Wann ist die App verfügbar?",
         "a": "PausAqua wird gerade getestet. Sobald die App im App Store ist, führt dich die Schaltfläche oben auf der Seite direkt dorthin."
+      },
+      {
+        "q": "Warum zeigen die Zähler „Übersprungen · Ohne Antwort“ auf jedem Gerät andere Werte?",
+        "a": "Jedes Gerät zählt die Erinnerungen, die es selbst angezeigt hat. Diese Daten bleiben auf dem Gerät und laufen nicht über iCloud: Das gemeinsame Tagebuch enthält nur die Getränke."
+      },
+      {
+        "q": "Ich habe auf dem iPhone „Überspringen“ gewählt: Warum ist die Frage auf dem Mac noch offen?",
+        "a": "Getränke laufen über iCloud und schließen die Frage auf allen Geräten. „Überspringen“ gilt nur auf dem Gerät, auf dem du es tippst: Auf den anderen schließt sich die Frage bei der nächsten Erinnerung von selbst."
+      },
+      {
+        "q": "Beim Import einer Datei erscheinen einige Zeilen als „Duplikate“. Warum?",
+        "a": "Eine Zeile ist ein Duplikat, wenn im Tagebuch schon ein Getränk mit demselben Datum und derselben Uhrzeit steht, auf die Minute genau. Diese Zeilen werden übersprungen, die anderen importiert."
       }
     ]
   },

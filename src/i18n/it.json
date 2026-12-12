@@ -249,7 +249,7 @@
       },
       {
         "q": "Cosa succede se non rispondo?",
-        "a": "L'app ripete la domanda dopo un minuto; dopo alcuni «Non ancora», o se non rispondi, passa all'avviso successivo e lo annota nel diario."
+        "a": "L'app ripete la domanda dopo un minuto; dopo alcuni «Non ancora», o se non rispondi, passa all'avviso successivo. Il promemoria saltato o senza risposta non finisce nel diario: lo conta lo Storico del dispositivo che l'ha mostrato. Se poi rispondi «Sì», la bevuta viene registrata all'ora della domanda."
       },
       {
         "q": "Come posso chiedere aiuto?",
@@ -258,6 +258,18 @@
       {
         "q": "Quando sarà disponibile?",
         "a": "PausAqua è in fase di test. Quando sarà sull'App Store, il pulsante in cima alla pagina porterà direttamente alla scheda."
+      },
+      {
+        "q": "Perché i contatori «Saltati · Senza risposta» sono diversi su ogni dispositivo?",
+        "a": "Ogni dispositivo conta i promemoria che ha mostrato lui. Questi dati restano sul dispositivo e non passano per iCloud: il diario condiviso contiene solo le bevute."
+      },
+      {
+        "q": "Ho risposto «Salta» sull'iPhone: perché la domanda resta aperta sul Mac?",
+        "a": "Le bevute passano con iCloud e chiudono la domanda su tutti i dispositivi. «Salta» resta sul dispositivo dove lo premi: sugli altri la domanda si chiude da sola al promemoria successivo."
+      },
+      {
+        "q": "Importando un file, alcune righe risultano «duplicati». Perché?",
+        "a": "Una riga è un duplicato se nel diario c'è già una bevuta con la stessa data e la stessa ora, al minuto. Quelle righe vengono saltate, le altre vengono importate."
       }
     ]
   },

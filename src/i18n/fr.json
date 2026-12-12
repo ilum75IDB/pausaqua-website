@@ -249,7 +249,7 @@
       },
       {
         "q": "Que se passe-t-il si je ne réponds pas ?",
-        "a": "L’app repose la question au bout d’une minute ; après quelques « Pas encore », ou si tu ne réponds pas, elle passe à l’alerte suivante et le note dans le journal."
+        "a": "L’app repose la question au bout d’une minute ; après quelques « Pas encore », ou si tu ne réponds pas, elle passe à l’alerte suivante. Un rappel passé ou sans réponse ne va pas dans le journal : il est compté dans l’Historique de l’appareil qui l’a affiché. Si tu réponds « Oui » plus tard, la prise est enregistrée à l’heure de la question."
       },
       {
         "q": "Comment obtenir de l’aide ?",
@@ -258,6 +258,18 @@
       {
         "q": "Quand sera-t-elle disponible ?",
         "a": "PausAqua est en phase de test. Quand elle sera sur l’App Store, le bouton en haut de la page mènera directement à sa fiche."
+      },
+      {
+        "q": "Pourquoi les compteurs « Passés · Sans réponse » sont-ils différents sur chaque appareil ?",
+        "a": "Chaque appareil compte les rappels qu’il a lui-même affichés. Ces données restent sur l’appareil et ne transitent pas par iCloud : le journal partagé ne contient que les prises."
+      },
+      {
+        "q": "J’ai touché « Passer » sur l’iPhone : pourquoi la question reste-t-elle ouverte sur le Mac ?",
+        "a": "Les prises transitent par iCloud et ferment la question sur tous les appareils. « Passer » reste sur l’appareil où tu le touches : sur les autres, la question se ferme d’elle-même au rappel suivant."
+      },
+      {
+        "q": "En important un fichier, certaines lignes apparaissent comme « doublons ». Pourquoi ?",
+        "a": "Une ligne est un doublon si le journal contient déjà une prise avec la même date et la même heure, à la minute près. Ces lignes sont ignorées, les autres sont importées."
       }
     ]
   },

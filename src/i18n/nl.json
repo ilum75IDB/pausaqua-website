@@ -249,7 +249,7 @@
       },
       {
         "q": "Wat gebeurt er als ik niet antwoord?",
-        "a": "De app stelt de vraag na een minuut opnieuw; na een paar keer “Nog niet”, of als je niet antwoordt, gaat de app door naar de volgende herinnering en noteert dat in het logboek."
+        "a": "De app stelt de vraag na een minuut opnieuw; na een paar keer “Nog niet”, of als je niet antwoordt, gaat de app door naar de volgende herinnering. Een overgeslagen of onbeantwoorde herinnering komt niet in het logboek: die telt mee in de Geschiedenis van het apparaat dat hem toonde. Antwoord je later “Ja”, dan wordt het drankje geregistreerd op het tijdstip van de vraag."
       },
       {
         "q": "Hoe krijg ik hulp?",
@@ -258,6 +258,18 @@
       {
         "q": "Wanneer is de app beschikbaar?",
         "a": "PausAqua wordt op dit moment getest. Zodra de app in de App Store staat, brengt de knop bovenaan deze pagina je er rechtstreeks naartoe."
+      },
+      {
+        "q": "Waarom zijn de tellers “Overgeslagen · Zonder antwoord” op elk apparaat anders?",
+        "a": "Elk apparaat telt de herinneringen die het zelf heeft getoond. Die gegevens blijven op het apparaat en gaan niet via iCloud: het gedeelde logboek bevat alleen de drankjes."
+      },
+      {
+        "q": "Ik tikte op de iPhone op “Sla over”: waarom staat de vraag op de Mac nog open?",
+        "a": "Drankjes gaan via iCloud en sluiten de vraag op alle apparaten. “Sla over” blijft op het apparaat waar je erop tikt: op de andere sluit de vraag vanzelf bij de volgende herinnering."
+      },
+      {
+        "q": "Bij het importeren van een bestand staan sommige regels als “duplicaten”. Waarom?",
+        "a": "Een regel is een duplicaat als het logboek al een drankje heeft met dezelfde datum en hetzelfde tijdstip, op de minuut. Die regels worden overgeslagen, de andere geïmporteerd."
       }
     ]
   },

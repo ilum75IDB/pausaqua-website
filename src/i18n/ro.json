@@ -249,7 +249,7 @@
       },
       {
         "q": "Ce se întâmplă dacă nu răspund?",
-        "a": "Aplicația repetă întrebarea după un minut; după câteva „Încă nu” sau dacă nu răspunzi, trece la următoarea alertă și notează asta în jurnal."
+        "a": "Aplicația repetă întrebarea după un minut; după câteva „Încă nu” sau dacă nu răspunzi, trece la următoarea alertă. Un memento omis sau fără răspuns nu intră în jurnal: este numărat în Istoricul dispozitivului care l-a afișat. Dacă răspunzi mai târziu „Da”, băutura este înregistrată la ora întrebării."
       },
       {
         "q": "Cum pot cere ajutor?",
@@ -258,6 +258,18 @@
       {
         "q": "Când va fi disponibilă?",
         "a": "PausAqua este în faza de testare. Când va fi în App Store, butonul din partea de sus a paginii te va duce direct la pagina aplicației."
+      },
+      {
+        "q": "De ce contoarele „Omise · Fără răspuns” sunt diferite pe fiecare dispozitiv?",
+        "a": "Fiecare dispozitiv numără mementourile pe care le-a afișat el. Aceste date rămân pe dispozitiv și nu trec prin iCloud: jurnalul comun conține doar băuturile."
+      },
+      {
+        "q": "Am apăsat „Omite” pe iPhone: de ce întrebarea rămâne deschisă pe Mac?",
+        "a": "Băuturile trec prin iCloud și închid întrebarea pe toate dispozitivele. „Omite” rămâne pe dispozitivul pe care îl apeși: pe celelalte, întrebarea se închide singură la următorul memento."
+      },
+      {
+        "q": "La importul unui fișier, unele rânduri apar ca „duplicate”. De ce?",
+        "a": "Un rând este duplicat dacă în jurnal există deja o băutură cu aceeași dată și aceeași oră, la minut. Acele rânduri sunt omise, celelalte sunt importate."
       }
     ]
   },

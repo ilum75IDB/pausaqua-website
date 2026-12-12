@@ -249,7 +249,7 @@
       },
       {
         "q": "What happens if I don't answer?",
-        "a": "The app asks again after a minute; after a few “Not yet” answers, or if you don't answer, it moves on to the next reminder and notes it in your log."
+        "a": "The app asks again after a minute; after a few “Not yet” answers, or if you don't answer, it moves on to the next reminder. A skipped or unanswered reminder doesn't go into your log: it's counted in the History of the device that showed it. If you answer “Yes” later, the drink is recorded at the time of the question."
       },
       {
         "q": "How can I get help?",
@@ -258,6 +258,18 @@
       {
         "q": "When will it be available?",
         "a": "PausAqua is in testing. Once it's on the App Store, the button at the top of this page will take you straight to it."
+      },
+      {
+        "q": "Why are the “Skipped · No response” counters different on each device?",
+        "a": "Each device counts the reminders it showed itself. This data stays on the device and doesn't go through iCloud: the shared log contains only drinks."
+      },
+      {
+        "q": "I tapped “Skip” on my iPhone: why is the question still open on my Mac?",
+        "a": "Drinks go through iCloud and close the question on every device. “Skip” stays on the device where you tap it: on the others, the question closes by itself at the next reminder."
+      },
+      {
+        "q": "When I import a file, some rows show up as “duplicates”. Why?",
+        "a": "A row is a duplicate if your log already has a drink with the same date and time, to the minute. Those rows are skipped and the others are imported."
       }
     ]
   },

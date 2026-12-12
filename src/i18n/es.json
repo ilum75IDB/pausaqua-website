@@ -249,7 +249,7 @@
       },
       {
         "q": "¿Qué pasa si no respondo?",
-        "a": "La app repite la pregunta al cabo de un minuto; después de varios «Aún no», o si no respondes, pasa al siguiente aviso y lo anota en el registro."
+        "a": "La app repite la pregunta al cabo de un minuto; después de varios «Aún no», o si no respondes, pasa al siguiente aviso. El recordatorio omitido o sin respuesta no entra en el diario: lo cuenta el Historial del dispositivo que lo mostró. Si después respondes «Sí», la toma se registra a la hora de la pregunta."
       },
       {
         "q": "¿Cómo puedo pedir ayuda?",
@@ -258,6 +258,18 @@
       {
         "q": "¿Cuándo estará disponible?",
         "a": "PausAqua está en fase de pruebas. Cuando esté en el App Store, el botón de la parte superior de la página te llevará directamente a su ficha."
+      },
+      {
+        "q": "¿Por qué los contadores «Omitidos · Sin respuesta» son distintos en cada dispositivo?",
+        "a": "Cada dispositivo cuenta los recordatorios que ha mostrado él. Estos datos se quedan en el dispositivo y no pasan por iCloud: el diario compartido contiene solo las tomas."
+      },
+      {
+        "q": "Pulsé «Omitir» en el iPhone: ¿por qué la pregunta sigue abierta en el Mac?",
+        "a": "Las tomas pasan por iCloud y cierran la pregunta en todos los dispositivos. «Omitir» se queda en el dispositivo donde lo pulsas: en los demás, la pregunta se cierra sola con el siguiente recordatorio."
+      },
+      {
+        "q": "Al importar un archivo, algunas filas aparecen como «duplicados». ¿Por qué?",
+        "a": "Una fila es un duplicado si en el diario ya hay una toma con la misma fecha y la misma hora, al minuto. Esas filas se omiten; las demás se importan."
       }
     ]
   },
