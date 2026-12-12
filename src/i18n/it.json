@@ -268,6 +268,7 @@
   "footer": {
     "tagline": "Un promemoria per bere acqua e fare pause, su iPhone, iPad, Mac e Apple Watch.",
     "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud e App Store sono marchi di Apple Inc., registrati negli Stati Uniti e in altri paesi.",
-    "support": "Supporto"
+    "support": "Supporto",
+    "createdBy": "App ideata da {creator}"
   }
 }

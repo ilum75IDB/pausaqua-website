@@ -268,6 +268,7 @@
   "footer": {
     "tagline": "A reminder to drink water and take breaks, on iPhone, iPad, Mac and Apple Watch.",
     "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud and App Store are trademarks of Apple Inc., registered in the US and other countries.",
-    "support": "Support"
+    "support": "Support",
+    "createdBy": "App created by {creator}"
   }
 }

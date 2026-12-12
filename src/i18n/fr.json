@@ -268,6 +268,7 @@
   "footer": {
     "tagline": "Un rappel pour boire de l’eau et faire des pauses, sur iPhone, iPad, Mac et Apple Watch.",
     "trademarks": "Apple, iPhone, iPad, Mac, Apple Watch, iCloud et App Store sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays.",
-    "support": "Support"
+    "support": "Support",
+    "createdBy": "Application imaginée par {creator}"
   }
 }
