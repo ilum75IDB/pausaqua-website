@@ -313,6 +313,37 @@
     "short": "{d} {mon}",
     "shortRange": "{d1}–{d2} {mon}",
     "items": {
+      "2026.12.014": {
+        "groups": [
+          {
+            "title": "Importazione CSV",
+            "points": [
+              "Corretto: una bevuta del file poteva essere scartata come «duplicato» se nello stesso minuto c'era un promemoria saltato o senza risposta. Ora i duplicati si cercano solo tra le bevute.",
+              "L'anteprima mostra il periodo di tutto il file, anche quando le righe sono già tutte nel diario."
+            ]
+          },
+          {
+            "title": "Diario più leggero",
+            "points": [
+              "Il diario contiene solo le bevute. I promemoria saltati o senza risposta restano sul dispositivo e non passano più per iCloud.",
+              "I contatori «Saltati · Senza risposta» dello Storico sono quelli del singolo dispositivo.",
+              "Rispondendo «Sì» in ritardo a un promemoria rimasto senza risposta, la bevuta viene registrata all'ora della domanda."
+            ]
+          }
+        ]
+      },
+      "2026.12.013": {
+        "groups": [
+          {
+            "title": "Impostazioni più pulite",
+            "points": [
+              "Tolte le note esplicative sotto le sezioni su iPhone, iPad e Mac. Restano gli stati (per esempio l'ultimo aggiornamento di iCloud) e le conferme prima di ripristinare o eliminare. Le spiegazioni sono nelle Domande frequenti e nel Manuale del sito.",
+              "Su iPhone e iPad «Notifiche in attesa» è ora nella Diagnostica.",
+              "Dopo il primo collegamento a iCloud, la copia del diario e il resoconto dei diari uniti restano visibili per 7 giorni."
+            ]
+          }
+        ]
+      },
       "2026.12.012": {
         "groups": [
           {

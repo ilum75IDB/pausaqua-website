@@ -313,6 +313,37 @@
     "short": "{d} {mon}",
     "shortRange": "{d1}–{d2} {mon}",
     "items": {
+      "2026.12.014": {
+        "groups": [
+          {
+            "title": "Importação CSV",
+            "points": [
+              "Corrigido: uma bebida do ficheiro podia ser descartada como «duplicado» se no mesmo minuto houvesse um lembrete ignorado ou sem resposta. Agora os duplicados procuram-se apenas entre as bebidas.",
+              "A pré-visualização mostra o período de todo o ficheiro, mesmo quando todas as linhas já estão no diário."
+            ]
+          },
+          {
+            "title": "Diário mais leve",
+            "points": [
+              "O diário contém apenas as bebidas. Os lembretes ignorados ou sem resposta ficam no dispositivo e deixam de passar pelo iCloud.",
+              "Os contadores «Ignorados · Sem resposta» do Histórico são os de cada dispositivo.",
+              "Se responder «Sim» com atraso a um lembrete que ficou sem resposta, a bebida é registada à hora da pergunta."
+            ]
+          }
+        ]
+      },
+      "2026.12.013": {
+        "groups": [
+          {
+            "title": "Definições mais limpas",
+            "points": [
+              "Foram retiradas as notas explicativas por baixo das secções no iPhone, iPad e Mac. Mantêm-se os estados (por exemplo, a última atualização do iCloud) e as confirmações antes de restaurar ou apagar. As explicações estão nas Perguntas frequentes e no Manual do site.",
+              "No iPhone e iPad, «Notificações pendentes» está agora no Diagnóstico.",
+              "Depois da primeira ligação ao iCloud, a cópia do diário e o resumo dos diários unidos ficam visíveis durante 7 dias."
+            ]
+          }
+        ]
+      },
       "2026.12.012": {
         "groups": [
           {

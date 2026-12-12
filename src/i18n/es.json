@@ -313,6 +313,37 @@
     "short": "{d} {mon}",
     "shortRange": "{d1}–{d2} {mon}",
     "items": {
+      "2026.12.014": {
+        "groups": [
+          {
+            "title": "Importación CSV",
+            "points": [
+              "Corregido: una toma del archivo podía descartarse como «duplicado» si en el mismo minuto había un recordatorio omitido o sin respuesta. Ahora los duplicados se buscan solo entre las tomas.",
+              "La vista previa muestra el periodo de todo el archivo, aunque todas las filas ya estén en el diario."
+            ]
+          },
+          {
+            "title": "Un diario más ligero",
+            "points": [
+              "El diario contiene solo las tomas. Los recordatorios omitidos o sin respuesta se quedan en el dispositivo y ya no pasan por iCloud.",
+              "Los contadores «Omitidos · Sin respuesta» del Historial son los de cada dispositivo.",
+              "Si respondes «Sí» con retraso a un recordatorio que quedó sin respuesta, la toma se registra a la hora de la pregunta."
+            ]
+          }
+        ]
+      },
+      "2026.12.013": {
+        "groups": [
+          {
+            "title": "Ajustes más limpios",
+            "points": [
+              "Se han quitado las notas explicativas bajo las secciones en iPhone, iPad y Mac. Se mantienen los estados (por ejemplo, la última actualización de iCloud) y las confirmaciones antes de restablecer o eliminar. Las explicaciones están en las Preguntas frecuentes y en el Manual del sitio web.",
+              "En iPhone e iPad, «Notificaciones pendientes» está ahora en Diagnóstico.",
+              "Tras la primera conexión a iCloud, la copia del diario y el resumen de los diarios unidos siguen visibles durante 7 días."
+            ]
+          }
+        ]
+      },
       "2026.12.012": {
         "groups": [
           {

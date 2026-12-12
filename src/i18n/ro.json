@@ -313,6 +313,37 @@
     "short": "{d} {mon}",
     "shortRange": "{d1}–{d2} {mon}",
     "items": {
+      "2026.12.014": {
+        "groups": [
+          {
+            "title": "Import CSV",
+            "points": [
+              "Corectat: o băutură din fișier putea fi respinsă ca „duplicat” dacă în același minut exista un memento omis sau fără răspuns. Acum duplicatele se caută doar printre băuturi.",
+              "Previzualizarea arată perioada întregului fișier, chiar și când toate rândurile sunt deja în jurnal."
+            ]
+          },
+          {
+            "title": "Jurnal mai ușor",
+            "points": [
+              "Jurnalul conține doar băuturile. Mementourile omise sau fără răspuns rămân pe dispozitiv și nu mai trec prin iCloud.",
+              "Contoarele „Omise · Fără răspuns” din Istoric sunt cele ale fiecărui dispozitiv.",
+              "Dacă răspunzi „Da” cu întârziere la un memento rămas fără răspuns, băutura este înregistrată la ora întrebării."
+            ]
+          }
+        ]
+      },
+      "2026.12.013": {
+        "groups": [
+          {
+            "title": "Configurări mai curate",
+            "points": [
+              "Au dispărut notele explicative de sub secțiuni pe iPhone, iPad și Mac. Rămân stările (de exemplu ultima actualizare iCloud) și confirmările înainte de restabilire sau ștergere. Explicațiile se găsesc în Întrebările frecvente și în Manualul de pe site.",
+              "Pe iPhone și iPad, „Notificări în așteptare” se află acum în Diagnosticare.",
+              "După prima conectare la iCloud, copia jurnalului și raportul jurnalelor unite rămân vizibile timp de 7 zile."
+            ]
+          }
+        ]
+      },
       "2026.12.012": {
         "groups": [
           {
