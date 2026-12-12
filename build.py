@@ -2,9 +2,9 @@
 """Genera il sito di PausAqua in tutte le lingue.
 
 Uso:  python3 build.py [--style foto|illustrazione]
-Legge  site.config.json, src/i18n/<lingua>.json, src/sources.json
-Scrive public/: per ogni lingua la pagina principale e le pagine privacy/, faq/ e sources/,
-più sitemap.xml, robots.txt, pagina di scelta della lingua e 404.
+Legge  site.config.json, src/i18n/<lingua>.json, src/sources.json, src/releases.json
+Scrive public/: per ogni lingua la pagina principale e le pagine privacy/, faq/, sources/ e releases/,
+più sitemap.xml, robots.txt, version.json, pagina di scelta della lingua e 404.
 Solo libreria standard di Python: nessuna dipendenza.
 """
 import datetime
@@ -24,6 +24,8 @@ CONFIG = json.loads((ROOT / "site.config.json").read_text(encoding="utf-8"))
 SOURCES = json.loads((SRC / "sources.json").read_text(encoding="utf-8"))
 SOURCE_NUM = {s["id"]: i + 1 for i, s in enumerate(SOURCES)}
 SOURCE_BY_ID = {s["id"]: s for s in SOURCES}
+# Versioni dell'app, dalla più recente (pagina «Novità» e version.json, issue #1).
+RELEASES = json.loads((SRC / "releases.json").read_text(encoding="utf-8"))
 SITE = CONFIG["siteUrl"].rstrip("/")
 TODAY = datetime.date.today().isoformat()
 # Firma del CSS nell'indirizzo: a ogni modifica i browser scaricano subito la versione nuova
@@ -46,7 +48,7 @@ if STYLE not in STYLES:
     raise SystemExit(f"Stile sconosciuto: {STYLE} (usa {' o '.join(STYLES)})")
 SEO_LIMITS = {"title": 65, "description": 160}
 # Pagine di ogni lingua e loro percorso sotto /<lingua>/.
-PAGES = {"home": "", "privacy": "privacy/", "faq": "faq/", "sources": "sources/"}
+PAGES = {"home": "", "privacy": "privacy/", "faq": "faq/", "sources": "sources/", "releases": "releases/"}
 # Dove puntano le citazioni [[id]] dalla pagina in costruzione (impostato da render_page).
 CITE_HREF = "sources/"
 IMG_EXT = (".webp", ".jpg", ".jpeg", ".png")
@@ -252,6 +254,8 @@ def render_page(lang, t, langs, page="home"):
     {paragraphs(t['privacy']['paragraphs'], ui)}
     {contact}
     <p class="note">{esc(t['privacy']['updated'])}</p>""")
+    elif page == "releases":
+        body = releases_body(t["releases"], lang)
     elif page == "faq":
         faq = "\n".join(
             f'<details class="qa"><summary>{esc(i["q"])}</summary><p>{cite(i["a"], ui)}</p></details>'
@@ -323,6 +327,7 @@ def render_page(lang, t, langs, page="home"):
       <li><a href="{home_rel}privacy/">{esc(t['nav']['privacy'])}</a></li>
       <li><a href="{home_rel}#disclaimer">{esc(t['disclaimer']['title'])}</a></li>
       <li><a href="{home_rel}sources/">{esc(t['sources']['title'])}</a></li>
+      <li><a href="{home_rel}releases/"{' aria-current="page"' if page == "releases" else ""}>{esc(t['nav']['releases'])}</a></li>
       {support}
       <li><a href="#main">{esc(ui['backToTop'])}</a></li>
     </ul>
@@ -334,6 +339,142 @@ def render_page(lang, t, langs, page="home"):
 </body>
 </html>
 """
+
+
+def release_date(r, rt, short=False):
+    """Data (o intervallo) di una versione nel formato della lingua."""
+    def ymd(iso):
+        y, m, d = (int(x) for x in iso.split("-"))
+        return y, m, d
+    y1, m1, d1 = ymd(r["from"])
+    months = rt["monthsShort"] if short else rt["months"]
+    if r.get("to"):
+        y2, m2, d2 = ymd(r["to"])
+        if (y1, m1) == (y2, m2):
+            pattern = rt["shortRange"] if short else rt["dateRange"]
+            return pattern.format(d1=d1, d2=d2, month=months[m1 - 1], mon=months[m1 - 1], y=y1)
+    pattern = rt["short"] if short else rt["date"]
+    return pattern.format(d=d1, month=months[m1 - 1], mon=months[m1 - 1], y=y1)
+
+
+def release_builds(r, rt):
+    b = r["builds"]
+    return f'{rt["build"]} {b[0]}' + (f"–{b[-1]}" if len(b) > 1 else "")
+
+
+RELEASES_JS = """<script>
+/* Novità: banner fisso che si compatta, indice sincronizzato con lo scorrimento,
+   versioni a blocchi di 5. Senza script la pagina mostra tutte le versioni. */
+(function(){
+  var head=document.querySelector('.rel-head'), top=document.querySelector('.top');
+  var items=[].slice.call(document.querySelectorAll('.tl-item'));
+  var links=[].slice.call(document.querySelectorAll('.rel-idx a,.rel-row a'));
+  var row=document.querySelector('.rel-row');
+  var mores=[].slice.call(document.querySelectorAll('.rel-more button,.idx-more'));
+  var STEP=5, shown=items.length, last='';
+  function topH(){ return top?top.offsetHeight:60; }
+  function layout(){
+    head.style.top=topH()+'px';
+    var h=topH()+head.offsetHeight+16;
+    document.documentElement.style.setProperty('--rel-idx-top',h+'px');
+  }
+  function current(){
+    var line=topH()+head.offsetHeight+40, cur=items[0];
+    items.slice(0,shown).forEach(function(it){ if(it.getBoundingClientRect().top<=line) cur=it; });
+    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2) cur=items[shown-1]||cur;
+    return cur.dataset.v;
+  }
+  function sync(){
+    head.classList.toggle('compact', window.scrollY>40);
+    layout();
+    var v=current(); if(v===last) return; last=v;
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.v===v); });
+    var chip=row&&row.querySelector('a[data-v="'+v+'"]');
+    if(chip&&getComputedStyle(row).display!=='none'){ row.scrollTo({left:chip.offsetLeft-row.clientWidth/2+chip.clientWidth/2,behavior:'smooth'}); }
+  }
+  function show(n){
+    shown=Math.min(n,items.length);
+    items.forEach(function(it,i){ it.hidden=i>=shown; });
+    links.forEach(function(a){ var i=items.findIndex(function(it){return it.dataset.v===a.dataset.v;}); a.hidden=i>=shown; });
+    mores.forEach(function(b){ b.hidden=shown>=items.length; });
+    last=''; sync();
+  }
+  function go(el){
+    head.classList.add('compact'); layout();
+    window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-(topH()+head.offsetHeight+16),behavior:'smooth'});
+  }
+  links.forEach(function(a){ a.addEventListener('click',function(ev){
+    ev.preventDefault(); var t=document.getElementById(a.getAttribute('href').slice(1));
+    go(t); history.replaceState(null,'',a.getAttribute('href'));
+  }); });
+  mores.forEach(function(b){ b.addEventListener('click',function(){ var first=items[shown]; show(shown+STEP); if(first) go(first); }); });
+  var start=STEP, m=location.hash.match(/^#v(.+)$/);
+  if(m){ var ti=items.findIndex(function(it){return it.dataset.v===m[1];}); if(ti>=STEP) start=Math.ceil((ti+1)/STEP)*STEP; }
+  window.addEventListener('scroll',sync,{passive:true}); window.addEventListener('resize',sync);
+  show(start);
+  if(m){ var tg=document.getElementById('v'+m[1]); if(tg) setTimeout(function(){ go(tg); },50); }
+})();
+</script>"""
+
+
+def releases_body(rt, lang):
+    """Pagina «Novità»: banner fisso, indice delle versioni e cronologia (mockup D, issue #1)."""
+    links = "".join(
+        f'<a href="#v{esc(r["version"])}" data-v="{esc(r["version"])}">{esc(r["version"])}'
+        f'<small>{esc(release_date(r, rt, short=True))}</small></a>' for r in RELEASES)
+    items = []
+    for i, r in enumerate(RELEASES):
+        v = r["version"]
+        it = rt["items"][v]
+        badges = ""
+        if i == 0:
+            badges += f' <span class="pill new">{esc(rt["latest"])}</span>'
+        if r.get("firstTestflight"):
+            badges += f' <span class="pill">{esc(rt["firstTestflight"])}</span>'
+        intro = f'<p>{esc(it["intro"])}</p>' if it.get("intro") else ""
+        groups = "".join(
+            f'<h3>{esc(gr["title"])}</h3><ul>' + "".join(f"<li>{esc(pt)}</li>" for pt in gr["points"]) + "</ul>"
+            for gr in it["groups"])
+        items.append(f"""<div class="tl-item{' first' if i == 0 else ''}" id="v{esc(v)}" data-v="{esc(v)}"><article class="tl-card rel">
+  <h2>{esc(v)}{badges}</h2>
+  <p class="meta"><time datetime="{r['from']}">{esc(release_date(r, rt))}</time> · {esc(release_builds(r, rt))}</p>
+  {intro}{groups}
+</article></div>""")
+    return f"""<section class="page-head rel-head">
+  <div class="wrap">
+    <p class="eyebrow"><a href="../">{CONFIG['appName']}</a></p>
+    <h1>{esc(rt['title'])}</h1>
+    <p class="lead">{esc(rt['lead'])}</p>
+    <nav class="rel-row" aria-label="{esc(rt['versions'])}">{links}<button class="idx-more" type="button" hidden>{esc(rt['moreChip'])}</button></nav>
+  </div>
+</section>
+<section class="sec page">
+  <div class="wrap">
+    <div class="rel-grid">
+      <nav class="rel-idx" aria-label="{esc(rt['versions'])}"><p>{esc(rt['versions'])}</p>{links}<button class="idx-more" type="button" hidden>{esc(rt['moreIndex'])}</button></nav>
+      <div>
+        <div class="tl">
+{chr(10).join(items)}
+        </div>
+        <div class="rel-more"><button type="button" hidden>{esc(rt['more'])}</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+{RELEASES_JS}"""
+
+
+def render_version_json(langs):
+    """Versione più recente per piattaforma, letta dall'app (#74) e pagina delle novità per lingua."""
+    r = RELEASES[0]
+    platforms = ("ios", "ipados", "macos", "watchos")
+    data = {
+        "latest": {p: r["version"] for p in platforms},
+        "build": {p: r["builds"][-1] for p in platforms},
+        "date": r.get("to") or r["from"],
+        "notesURL": {l["code"]: f"{SITE}/{l['path']}/releases/" for l in langs},
+    }
+    return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
 
 
 def page_body(h1, home_rel, content):
@@ -592,6 +733,9 @@ def main():
     SOURCES[:] = [by_id[sid] for sid in order]
     SOURCE_NUM.clear()
     SOURCE_NUM.update({sid: i + 1 for i, sid in enumerate(order)})
+    missing = [r["version"] for r in RELEASES if r["version"] not in ref["releases"]["items"]]
+    if missing:
+        raise SystemExit(f"Versioni senza testi in it.json: {missing}")
     langs, texts = [], {}
     for lang in CONFIG["languages"]:
         f = SRC / "i18n" / f"{lang['code']}.json"
@@ -629,6 +773,7 @@ def main():
     (OUT / "index.html").write_text(render_root(langs), encoding="utf-8")
     (OUT / "404.html").write_text(render_404(langs), encoding="utf-8")
     (OUT / "sitemap.xml").write_text(render_sitemap(langs), encoding="utf-8")
+    (OUT / "version.json").write_text(render_version_json(langs), encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     print(f"Sito generato in {OUT} ({len(langs)} lingue, immagini: {STYLE}).")

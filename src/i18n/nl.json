@@ -16,6 +16,10 @@
     "sources": {
       "title": "Wetenschappelijke bronnen over water, hydratatie en gezondheid",
       "description": "De publicaties achter de gezondheidsinformatie van PausAqua: richtlijnen van EFSA en WHO en studies uit wetenschappelijke tijdschriften met peerreview."
+    },
+    "releases": {
+      "title": "Nieuw in PausAqua: de notities bij elke versie",
+      "description": "Wat er verandert in elke versie van PausAqua voor iPhone, iPad, Apple Watch en Mac: nieuwe functies en correcties, de nieuwste eerst."
     }
   },
   "ui": {
@@ -32,7 +36,8 @@
     "pressure": "Bloeddruk",
     "weight": "Gewicht",
     "privacy": "Privacy",
-    "faq": "Vragen"
+    "faq": "Vragen",
+    "releases": "Nieuw"
   },
   "hero": {
     "eyebrow": "Drinkherinnering · iPhone, iPad, Mac en Apple Watch",
@@ -264,6 +269,184 @@
   "sources": {
     "title": "Bronnen",
     "lead": "De gezondheidsinformatie op deze website is gebaseerd op deze publicaties: richtlijnen van overheidsinstanties en studies uit wetenschappelijke tijdschriften met peerreview."
+  },
+  "releases": {
+    "title": "Nieuw",
+    "lead": "Wat er nieuw is in elke versie van PausAqua, de nieuwste eerst. Elke versie verschijnt tegelijk voor iPhone, iPad, Apple Watch en Mac.",
+    "versions": "Versies",
+    "latest": "Nieuwste",
+    "firstTestflight": "Eerste versie op TestFlight",
+    "build": "build",
+    "more": "Bekijk eerdere versies",
+    "moreIndex": "Eerdere versies…",
+    "moreChip": "Eerdere…",
+    "months": [
+      "januari",
+      "februari",
+      "maart",
+      "april",
+      "mei",
+      "juni",
+      "juli",
+      "augustus",
+      "september",
+      "oktober",
+      "november",
+      "december"
+    ],
+    "monthsShort": [
+      "jan",
+      "feb",
+      "mrt",
+      "apr",
+      "mei",
+      "jun",
+      "jul",
+      "aug",
+      "sep",
+      "okt",
+      "nov",
+      "dec"
+    ],
+    "date": "{d} {month} {y}",
+    "dateRange": "{d1}–{d2} {month} {y}",
+    "short": "{d} {mon}",
+    "shortRange": "{d1}–{d2} {mon}",
+    "items": {
+      "2026.12.012": {
+        "groups": [
+          {
+            "title": "Dagdoel",
+            "points": [
+              "Elke dag in de Geschiedenis wordt beoordeeld met het doel dat die dag gold. Verhoog je je doel, dan blijven dagen die al gehaald waren gehaald.",
+              "Nieuw: ‘Doelgeschiedenis’ in de instellingen van het doel. Je ziet de periodes met hun waarde en kunt een eerdere periode toevoegen, waarden en datums corrigeren of voorbije periodes verwijderen.",
+              "Met iCloud is de doelgeschiedenis op Mac, iPhone en iPad gelijk.",
+              "‘Verwijder al mijn gegevens’ wist ook de doelgeschiedenis. ‘Herstel standaardwaarden’ bewaart haar."
+            ]
+          },
+          {
+            "title": "Correcties",
+            "points": [
+              "In het Engels stond op de knop die vellen sluit ‘End’ in plaats van ‘Done’."
+            ]
+          }
+        ]
+      },
+      "2026.12.011": {
+        "groups": [
+          {
+            "title": "Over PausAqua",
+            "points": [
+              "Nieuw scherm ‘Over PausAqua’ met de versie, de bedenker en de eigenaar, links naar de website en de privacypagina in de taal van de app en de melding dat PausAqua geen medisch hulpmiddel is.",
+              "‘Mail de support’ maakt een e-mail aan support@pausaqua.app met de versie, het apparaat en het systeem. Is er geen mail-app, dan wordt het adres gekopieerd.",
+              "Op iPhone en iPad open je het via Instellingen → Algemeen, in plaats van de regel ‘Versie’. Op de Mac via het menu PausAqua en het venster Instellingen."
+            ]
+          }
+        ]
+      },
+      "2026.12.010": {
+        "groups": [
+          {
+            "title": "Apple Watch",
+            "points": [
+              "Antwoorden op meldingen op het horloge is betrouwbaarder: de Watch krijgt dezelfde correctie die 2026.12.009 voor de iPhone bracht."
+            ]
+          },
+          {
+            "title": "Diagnose",
+            "points": [
+              "In Instellingen → Info → ‘Synchronisatiediagnose’ staan nu ook de updates van de widgets. Loopt een widget achter, dan zie je waar de update is blijven steken."
+            ]
+          },
+          {
+            "title": "Goed om te weten",
+            "points": [
+              "Een drankje dat op een ander apparaat wordt vastgelegd terwijl de iPhone vergrendeld is, verschijnt in de widgets van iPhone en iPad en in de complicatie van de Watch soms pas als je de app opent. iOS bepaalt wanneer ze op de achtergrond worden bijgewerkt. Het logboek klopt wel altijd."
+            ]
+          }
+        ]
+      },
+      "2026.12.009": {
+        "groups": [
+          {
+            "title": "Correcties",
+            "points": [
+              "Als je met de app gesloten op een melding antwoordde (Ja, Nog niet, Sla over), kon de app direct daarna afsluiten. Je antwoord werd toch bewaard. Dat gebeurt niet meer (build 2).",
+              "Betrouwbaardere Mac-widgets na een update van de app."
+            ]
+          }
+        ]
+      },
+      "2026.12.008": {
+        "groups": [
+          {
+            "title": "iCloud-synchronisatie",
+            "points": [
+              "Eén logboek op Mac, iPhone en iPad, nu ook in de versies die via TestFlight worden verspreid. Een drankje dat op één apparaat wordt vastgelegd, verschijnt meestal binnen enkele seconden op de andere; op de Mac kan het een paar minuten duren."
+            ]
+          },
+          {
+            "title": "Mac-widgets",
+            "points": [
+              "Bij sommige installaties bleven de bureaubladwidgets op een oude waarde staan terwijl de app de juiste gegevens had. De app geeft de samenvatting van vandaag nu directer door aan de widgets."
+            ]
+          }
+        ]
+      },
+      "2026.12.007": {
+        "intro": "Eerste testversie van PausAqua voor iPhone, iPad, Apple Watch en Mac. PausAqua herinnert je regelmatig eraan om op te staan en een glas water te drinken, vraagt of je dat gedaan hebt en houdt een logboek bij van wat je drinkt.",
+        "groups": [
+          {
+            "title": "Herinneringen",
+            "points": [
+              "Elke 25 minuten een herinnering (aan te passen), alleen in het tijdvak en op de dagen die je kiest (standaard: 09:00–19:00, elke dag).",
+              "Na 1 minuut volgt de vraag ‘Heb je gedronken?’: Ja met de glasmaat, Nog niet (de vraag komt na 1 minuut terug; bij de derde ‘Nog niet’ wordt de herinnering overgeslagen) of Sla over. Je antwoordt direct vanuit de melding.",
+              "De volgende herinnering start vanaf het moment dat je antwoordt. Pauzeren en hervatten met één tik.",
+              "Dagdoel (standaard 2 liter) met de mogelijkheid om de herinneringen te stoppen als je het haalt."
+            ]
+          },
+          {
+            "title": "Glazen en drankjes",
+            "points": [
+              "Eigen maten in ml (naam, hoeveelheid, symbool: glas, mok, drinkfles, fles), in de volgorde die je wilt. De eerste twee verschijnen als knoppen in de melding.",
+              "‘+ Glas’ om op elk moment een drankje vast te leggen.",
+              "De druppel laat zien hoeveel je vandaag hebt gedronken, in milliliter of vloeibare ounces."
+            ]
+          },
+          {
+            "title": "Vandaag en Geschiedenis",
+            "points": [
+              "Vandaag: de druppel, de volgende herinnering, de openstaande vraag en het logboek van de dag.",
+              "Geschiedenis per maand en per dag. Je kunt een vergeten drankje toevoegen, corrigeren of verwijderen.",
+              "Exporteer naar CSV één dag, meerdere dagen, één maand of meerdere maanden. Importeer een CSV met een voorbeeld voordat je bewaart: dubbele regels worden overgeslagen."
+            ]
+          },
+          {
+            "title": "Op al je apparaten",
+            "points": [
+              "iCloud: één logboek op Mac, iPhone en iPad, binnen enkele seconden bijgewerkt, ook met een vergrendelde iPhone. Op de Mac komen drankjes van je andere apparaten binnen een minuut binnen, ook als de app in de menubalk gesloten is.",
+              "Apple Watch: de druppel met de ml van vandaag, ‘+ Glas’ voor elke maat en antwoord op de vraag. Drankjes die je op het horloge vastlegt, bereiken de iPhone ook als de app gesloten is. Complicaties voor de wijzerplaat.",
+              "iPad: Vandaag en Geschiedenis op hetzelfde scherm, zonder scrollen, liggend en staand.",
+              "Mac: app in de menubalk met de ml van vandaag; de vraag verschijnt in een ballon onder de druppel; vensters Geschiedenis en Instellingen; opent bij het opstarten van de Mac.",
+              "Widgets voor iPhone, iPad en Mac (Vandaag, Druppel, Overzicht) en voor het toegangsscherm van de iPhone."
+            ]
+          },
+          {
+            "title": "Talen en weergave",
+            "points": [
+              "10 talen: Italiaans, Engels (VS en VK), Spaans, Duits, Frans, Portugees (Portugal en Brazilië), Roemeens, Nederlands. De taal wijzig je in de app.",
+              "Licht of donker thema, of zoals het systeem."
+            ]
+          },
+          {
+            "title": "Privacy",
+            "points": [
+              "Geen account, geen advertenties, geen tracking. Je gegevens blijven op je apparaten en in je iCloud."
+            ]
+          }
+        ]
+      }
+    }
   },
   "footer": {
     "tagline": "Een herinnering om water te drinken en pauzes te nemen, op iPhone, iPad, Mac en Apple Watch.",

@@ -16,6 +16,10 @@
     "sources": {
       "title": "Scientific Sources on Water, Hydration and Health",
       "description": "The publications behind PausAqua's health information: EFSA and WHO guidelines and studies from peer-reviewed scientific journals."
+    },
+    "releases": {
+      "title": "What's New in PausAqua: release notes for every version",
+      "description": "What changes in each version of PausAqua for iPhone, iPad, Apple Watch and Mac: new features and fixes, newest first."
     }
   },
   "ui": {
@@ -32,7 +36,8 @@
     "pressure": "Blood pressure",
     "weight": "Weight",
     "privacy": "Privacy",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "releases": "What's New"
   },
   "hero": {
     "eyebrow": "Water reminder · iPhone, iPad, Mac and Apple Watch",
@@ -264,6 +269,184 @@
   "sources": {
     "title": "Sources",
     "lead": "The health information on this site is based on these publications: guidelines from public health bodies and studies published in peer-reviewed scientific journals."
+  },
+  "releases": {
+    "title": "What's New",
+    "lead": "What's new in each version of PausAqua, newest first. Every version comes out at the same time for iPhone, iPad, Apple Watch and Mac.",
+    "versions": "Versions",
+    "latest": "Latest",
+    "firstTestflight": "First version on TestFlight",
+    "build": "build",
+    "more": "See earlier versions",
+    "moreIndex": "Earlier versions…",
+    "moreChip": "Earlier…",
+    "months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "monthsShort": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "date": "{month} {d}, {y}",
+    "dateRange": "{month} {d1}–{d2}, {y}",
+    "short": "{mon} {d}",
+    "shortRange": "{mon} {d1}–{d2}",
+    "items": {
+      "2026.12.012": {
+        "groups": [
+          {
+            "title": "Daily goal",
+            "points": [
+              "Each day in History is judged against the goal that applied on that day. If you raise your goal, days you already reached stay reached.",
+              "New “Goal History” in the goal settings. It shows each period with its value and lets you add an earlier period, correct values and dates, or delete past periods.",
+              "With iCloud, your goal history is the same on Mac, iPhone and iPad.",
+              "“Delete All My Data” also deletes the goal history. “Restore Defaults” keeps it."
+            ]
+          },
+          {
+            "title": "Fixes",
+            "points": [
+              "In English, the button that closes sheets said “End” instead of “Done”."
+            ]
+          }
+        ]
+      },
+      "2026.12.011": {
+        "groups": [
+          {
+            "title": "About PausAqua",
+            "points": [
+              "New “About PausAqua” screen with the version, creator and owner, links to the website and the privacy page in the app's language, and the notice that PausAqua is not a medical device.",
+              "“Contact Support” prepares an email to support@pausaqua.app with your version, device and system. If there is no mail app, it copies the address.",
+              "On iPhone and iPad it opens from Settings → General, in place of the “Version” row. On Mac, from the PausAqua menu and the Settings window."
+            ]
+          }
+        ]
+      },
+      "2026.12.010": {
+        "groups": [
+          {
+            "title": "Apple Watch",
+            "points": [
+              "Answering notifications on the watch is more reliable: the watch gets the same fix that 2026.12.009 brought to iPhone."
+            ]
+          },
+          {
+            "title": "Diagnostics",
+            "points": [
+              "Settings → About → “Sync diagnostics” now also lists widget updates, so you can see where an update stopped if a widget falls behind."
+            ]
+          },
+          {
+            "title": "Good to know",
+            "points": [
+              "A drink logged on another device while your iPhone is locked may only show up in the iPhone and iPad widgets and in the Watch complication when you open the app. iOS decides when to refresh them in the background. Your log is always correct."
+            ]
+          }
+        ]
+      },
+      "2026.12.009": {
+        "groups": [
+          {
+            "title": "Fixes",
+            "points": [
+              "When you answered a notification (Yes, Not yet, Skip) with the app closed, the app could quit right afterwards. Your answer was still saved. This no longer happens (build 2).",
+              "Mac widgets are more reliable after an app update."
+            ]
+          }
+        ]
+      },
+      "2026.12.008": {
+        "groups": [
+          {
+            "title": "iCloud sync",
+            "points": [
+              "One log across Mac, iPhone and iPad, now also in the versions distributed through TestFlight. A drink logged on one device usually shows up on the others within seconds; on Mac it can take up to a few minutes."
+            ]
+          },
+          {
+            "title": "Mac widgets",
+            "points": [
+              "On some installs, desktop widgets stayed stuck on an old value while the app had the right data. The app now passes today's summary to the widgets more directly."
+            ]
+          }
+        ]
+      },
+      "2026.12.007": {
+        "intro": "First test version of PausAqua for iPhone, iPad, Apple Watch and Mac. PausAqua reminds you at regular intervals to get up and drink a glass of water, asks whether you did, and keeps a log of how much you drink.",
+        "groups": [
+          {
+            "title": "Reminders",
+            "points": [
+              "A reminder every 25 minutes (you can change it), only during the hours and on the days you choose (default: 9:00 AM–7:00 PM, every day).",
+              "After 1 minute comes the question “Did you drink?”: Yes with your glass size, Not yet (the question comes back after 1 minute; after the third “Not yet” the reminder is skipped) or Skip. You answer right from the notification.",
+              "The next reminder starts from when you answer. Pause and resume with one tap.",
+              "Daily goal (2 liters by default) with the option to stop reminders once you reach it."
+            ]
+          },
+          {
+            "title": "Glasses and drinks",
+            "points": [
+              "Your own sizes in ml (name, amount, icon: glass, mug, water bottle, bottle), in the order you like. The first two appear as buttons in the notification.",
+              "“+ Glass” to log a drink at any time.",
+              "The drop shows how much you've drunk today, in milliliters or fluid ounces."
+            ]
+          },
+          {
+            "title": "Today and History",
+            "points": [
+              "Today: the drop, the next reminder, any pending question and the day's log.",
+              "History by month and by day. You can add a drink you forgot, correct it or delete it.",
+              "Export to CSV one day, several days, one month or several months. Import a CSV with a preview before saving: duplicates are skipped."
+            ]
+          },
+          {
+            "title": "On all your devices",
+            "points": [
+              "iCloud: one log across Mac, iPhone and iPad, updated within seconds even with your iPhone locked. On Mac, drinks from your other devices arrive in under a minute even with the app closed in the menu bar.",
+              "Apple Watch: the drop with today's ml, “+ Glass” for each size, and answers to the question. Drinks logged on the watch reach your iPhone even with the app closed. Complications for your watch face.",
+              "iPad: Today and History on the same screen, without scrolling, in landscape and portrait.",
+              "Mac: a menu bar app with today's ml; the question appears in a bubble under the drop; History and Settings windows; opens when your Mac starts.",
+              "Widgets for iPhone, iPad and Mac (Today, Drop, Summary) and for the iPhone Lock Screen."
+            ]
+          },
+          {
+            "title": "Languages and appearance",
+            "points": [
+              "10 languages: Italian, English (US and UK), Spanish, German, French, Portuguese (Portugal and Brazil), Romanian, Dutch. You can change the language in the app.",
+              "Light theme, dark theme, or the same as your system."
+            ]
+          },
+          {
+            "title": "Privacy",
+            "points": [
+              "No account, no ads, no tracking. Your data stays on your devices and in your iCloud."
+            ]
+          }
+        ]
+      }
+    }
   },
   "footer": {
     "tagline": "A reminder to drink water and take breaks, on iPhone, iPad, Mac, and Apple Watch.",

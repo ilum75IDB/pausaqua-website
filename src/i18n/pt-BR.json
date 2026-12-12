@@ -16,6 +16,10 @@
     "sources": {
       "title": "Fontes científicas sobre água, hidratação e saúde",
       "description": "As publicações em que se baseiam as informações sobre saúde: diretrizes da EFSA e da OMS e estudos de revistas científicas com revisão por pares."
+    },
+    "releases": {
+      "title": "Novidades do PausAqua: as notas de cada versão",
+      "description": "O que muda em cada versão do PausAqua para iPhone, iPad, Apple Watch e Mac: novas funções e correções, da mais recente para a mais antiga."
     }
   },
   "ui": {
@@ -32,7 +36,8 @@
     "pressure": "Pressão",
     "weight": "Peso",
     "privacy": "Privacidade",
-    "faq": "Perguntas"
+    "faq": "Perguntas",
+    "releases": "Novidades"
   },
   "hero": {
     "eyebrow": "Lembrete para beber água · iPhone, iPad, Mac e Apple Watch",
@@ -264,6 +269,184 @@
   "sources": {
     "title": "Fontes",
     "lead": "As informações sobre saúde deste site se baseiam nestas publicações: diretrizes de órgãos públicos e estudos publicados em revistas científicas com revisão por pares."
+  },
+  "releases": {
+    "title": "Novidades",
+    "lead": "As novidades de cada versão do PausAqua, da mais recente para a mais antiga. Cada versão sai ao mesmo tempo para iPhone, iPad, Apple Watch e Mac.",
+    "versions": "Versões",
+    "latest": "Mais recente",
+    "firstTestflight": "Primeira versão no TestFlight",
+    "build": "build",
+    "more": "Ver as versões anteriores",
+    "moreIndex": "Versões anteriores…",
+    "moreChip": "Anteriores…",
+    "months": [
+      "janeiro",
+      "fevereiro",
+      "março",
+      "abril",
+      "maio",
+      "junho",
+      "julho",
+      "agosto",
+      "setembro",
+      "outubro",
+      "novembro",
+      "dezembro"
+    ],
+    "monthsShort": [
+      "jan.",
+      "fev.",
+      "mar.",
+      "abr.",
+      "maio",
+      "jun.",
+      "jul.",
+      "ago.",
+      "set.",
+      "out.",
+      "nov.",
+      "dez."
+    ],
+    "date": "{d} de {month} de {y}",
+    "dateRange": "{d1}–{d2} de {month} de {y}",
+    "short": "{d} {mon}",
+    "shortRange": "{d1}–{d2} {mon}",
+    "items": {
+      "2026.12.012": {
+        "groups": [
+          {
+            "title": "Meta diária",
+            "points": [
+              "Cada dia do Histórico é avaliado com a meta que valia naquele dia. Se você aumentar a meta, os dias já atingidos continuam atingidos.",
+              "Novo «Histórico da meta» nos ajustes da meta. Mostra os períodos com o seu valor e permite adicionar um período anterior, corrigir valores e datas ou apagar períodos passados.",
+              "Com o iCloud, o histórico da meta é o mesmo no Mac, iPhone e iPad.",
+              "«Apagar todos os meus dados» apaga também o histórico da meta. «Restaurar padrões» o mantém."
+            ]
+          },
+          {
+            "title": "Correções",
+            "points": [
+              "Em inglês, o botão que fecha as folhas dizia «End» em vez de «Done»."
+            ]
+          }
+        ]
+      },
+      "2026.12.011": {
+        "groups": [
+          {
+            "title": "Sobre o PausAqua",
+            "points": [
+              "Nova tela «Sobre o PausAqua» com a versão, o idealizador e o proprietário, links para o site e para a privacidade no idioma do app e o aviso de que o PausAqua não é um dispositivo médico.",
+              "«Falar com o suporte» prepara um e-mail para support@pausaqua.app com a versão, o dispositivo e o sistema. Se não houver app de e-mail, copia o endereço.",
+              "No iPhone e no iPad abre em Ajustes → Geral, no lugar da linha «Versão». No Mac, pelo menu PausAqua e pela janela Ajustes."
+            ]
+          }
+        ]
+      },
+      "2026.12.010": {
+        "groups": [
+          {
+            "title": "Apple Watch",
+            "points": [
+              "Responder às notificações no relógio ficou mais confiável: o Watch recebe a mesma correção que a 2026.12.009 trouxe para o iPhone."
+            ]
+          },
+          {
+            "title": "Diagnóstico",
+            "points": [
+              "Em Ajustes → Sobre → «Diagnóstico da sincronização» aparecem também as atualizações dos widgets. Se um widget ficar para trás, dá para ver onde a atualização parou."
+            ]
+          },
+          {
+            "title": "Bom saber",
+            "points": [
+              "Um registro feito em outro dispositivo enquanto o iPhone está bloqueado pode aparecer nos widgets do iPhone e do iPad e na complicação do Watch só ao abrir o app. É o iOS que decide quando atualizá-los em segundo plano. O diário, por outro lado, está sempre certo."
+            ]
+          }
+        ]
+      },
+      "2026.12.009": {
+        "groups": [
+          {
+            "title": "Correções",
+            "points": [
+              "Ao responder a uma notificação (Sim, Ainda não, Pular) com o app fechado, o app podia fechar logo em seguida. A resposta era salva mesmo assim. Isso não acontece mais (build 2).",
+              "Widgets do Mac mais confiáveis após uma atualização do app."
+            ]
+          }
+        ]
+      },
+      "2026.12.008": {
+        "groups": [
+          {
+            "title": "Sincronização com o iCloud",
+            "points": [
+              "Um único diário entre Mac, iPhone e iPad também nas versões distribuídas pelo TestFlight. Um registro feito em um dispositivo costuma aparecer nos outros em poucos segundos; no Mac pode levar alguns minutos."
+            ]
+          },
+          {
+            "title": "Widgets do Mac",
+            "points": [
+              "Em algumas instalações, os widgets da mesa ficavam parados em um valor antigo enquanto o app tinha os dados certos. Agora o app passa o resumo de hoje aos widgets de forma mais direta."
+            ]
+          }
+        ]
+      },
+      "2026.12.007": {
+        "intro": "Primeira versão de teste do PausAqua para iPhone, iPad, Apple Watch e Mac. O PausAqua lembra você, em intervalos regulares, de se levantar e beber um copo de água, pergunta se você bebeu e mantém um diário de quanto você bebe.",
+        "groups": [
+          {
+            "title": "Lembretes",
+            "points": [
+              "Um aviso a cada 25 minutos (dá para mudar), só no horário e nos dias que você escolher (padrão: 09:00–19:00, todos os dias).",
+              "Depois de 1 minuto vem a pergunta «Já bebeu?»: Sim com a medida do copo, Ainda não (a pergunta volta após 1 minuto; no terceiro «Ainda não» o lembrete é pulado) ou Pular. Você responde direto na notificação.",
+              "O lembrete seguinte começa a partir do momento em que você responde. Pausa e retomada com um toque.",
+              "Meta diária (2 litros por padrão) com a opção de parar os lembretes ao atingi-la."
+            ]
+          },
+          {
+            "title": "Copos e registros",
+            "points": [
+              "Medidas próprias em ml (nome, quantidade, ícone: copo, caneca, cantil, garrafa), na ordem que você preferir. As duas primeiras aparecem como botões na notificação.",
+              "«+ Copo» para registrar uma bebida a qualquer momento.",
+              "A gota mostra quanto você bebeu hoje, em mililitros ou onças líquidas."
+            ]
+          },
+          {
+            "title": "Hoje e Histórico",
+            "points": [
+              "Hoje: a gota, o próximo lembrete, a pergunta pendente e o registro do dia.",
+              "Histórico por mês e por dia. Você pode adicionar uma bebida esquecida, corrigi-la ou apagá-la.",
+              "Exporte em CSV um dia, vários dias, um mês ou vários meses. Importe um CSV com prévia antes de salvar: os duplicados são pulados."
+            ]
+          },
+          {
+            "title": "Em todos os seus dispositivos",
+            "points": [
+              "iCloud: um único diário entre Mac, iPhone e iPad, atualizado em poucos segundos mesmo com o iPhone bloqueado. No Mac, as bebidas dos outros dispositivos chegam em menos de um minuto, mesmo com o app fechado na barra de menus.",
+              "Apple Watch: a gota com os ml de hoje, «+ Copo» para cada medida e resposta à pergunta. As bebidas registradas no relógio chegam ao iPhone mesmo com o app fechado. Complicações para o mostrador.",
+              "iPad: Hoje e Histórico na mesma tela, sem rolar, na horizontal e na vertical.",
+              "Mac: app na barra de menus com os ml de hoje; a pergunta aparece num balão sob a gota; janelas Histórico e Ajustes; abertura ao iniciar o Mac.",
+              "Widgets para iPhone, iPad e Mac (Hoje, Gota, Resumo) e para a tela bloqueada do iPhone."
+            ]
+          },
+          {
+            "title": "Idiomas e aparência",
+            "points": [
+              "10 idiomas: italiano, inglês (EUA e Reino Unido), espanhol, alemão, francês, português (Portugal e Brasil), romeno e holandês. O idioma é trocado no app.",
+              "Tema claro, escuro ou igual ao sistema."
+            ]
+          },
+          {
+            "title": "Privacidade",
+            "points": [
+              "Sem conta, sem publicidade, sem rastreamento. Os dados ficam nos seus dispositivos e no seu iCloud."
+            ]
+          }
+        ]
+      }
+    }
   },
   "footer": {
     "tagline": "Um lembrete para beber água e fazer pausas, no iPhone, iPad, Mac e Apple Watch.",
