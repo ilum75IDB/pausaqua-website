@@ -599,7 +599,10 @@
           }
         ],
         "shots": [
+          "Hinweis „Pause!“: Steh auf und trink ein Glas Wasser",
+          "Eine Minute später kommt die Frage „Hast du getrunken?“",
           "Mitteilung „Hast du getrunken?“ mit den Tasten",
+          "Einstellungen → Mitteilungen: aktive Tage, Zeitfenster und Erinnerungszyklus",
           "Sprechblase der Frage unter dem Tropfen"
         ]
       },
@@ -627,7 +630,9 @@
           }
         ],
         "shots": [
-          "Einstellungen → Gläser mit den Größen"
+          "Einstellungen → Gläser mit den Größen",
+          "„Größe hinzufügen“: Name, Milliliter und Symbol",
+          "Die neue Größe am Ende der Liste"
         ]
       },
       {
@@ -637,7 +642,8 @@
           {
             "title": "Heute",
             "text": [
-              "Der Tropfen zeigt, wie viel du heute getrunken hast (ab einem Liter in Litern) und wie viel bis zum Ziel fehlt. Darunter stehen der Stand der Erinnerungen, eine offene Frage, mit einem „Ja“ für jede Größe, und das Protokoll des Tages."
+              "Der Tropfen zeigt, wie viel du heute getrunken hast (ab einem Liter in Litern) und wie viel bis zum Ziel fehlt. Darunter stehen der Stand der Erinnerungen, eine offene Frage, mit einem „Ja“ für jede Größe, und das Protokoll des Tages.",
+              "Um ein Getränk einzutragen, tippst du einfach auf „+ Glas 250 ml“: Es wird sofort mit deiner Standardgröße hinzugefügt, ohne auf die Erinnerung zu warten. Halte die Taste gedrückt, um eine andere Größe zu wählen."
             ],
             "steps": [],
             "after": []
@@ -666,6 +672,12 @@
         ],
         "shots": [
           "Heute mit dem Tropfen und dem Protokoll",
+          "Verlauf des Monats, mit ✓ an den erreichten Tagen",
+          "Ein Tag im Detail, mit allen Getränken",
+          "„Getränk hinzufügen“: Tag, Uhrzeit und Menge",
+          "Tag wählen",
+          "Uhrzeit wählen",
+          "„Getränk bearbeiten“ mit „Getränk löschen“",
           "Heute und Verlauf auf einem Bildschirm"
         ]
       },
@@ -693,7 +705,12 @@
         ],
         "shots": [
           "Zieleinstellungen",
-          "Zielverlauf mit zwei Zeiträumen"
+          "Zielverlauf mit nur einem Zeitraum",
+          "„Früheren Zeitraum hinzufügen“: damaliges Ziel und Enddatum",
+          "Den letzten Tag des Zeitraums wählen",
+          "Früherer Zeitraum fertig, mit dem Ergebnis",
+          "Zielverlauf mit zwei Zeiträumen",
+          "„Zeitraum bearbeiten“ mit „Zeitraum löschen“"
         ]
       },
       {
@@ -726,6 +743,16 @@
           }
         ],
         "shots": [
+          "„CSV exportieren“ nach Tagen: tippe die Tage im Kalender an",
+          "Einen Monat exportieren",
+          "Mehrere Monate exportieren",
+          "„Zeitraum nicht beendet“: „Trotzdem exportieren“ oder „Abbrechen“",
+          "Die Datei, bereit zum Teilen",
+          "„In Dateien sichern“: Ordner wählen",
+          "CSV-Import aus dem Verlauf",
+          "Datei in der App „Dateien“ wählen",
+          "Vorschau vor dem Import",
+          "Import abgeschlossen",
           "Vorschau des Imports"
         ]
       },
@@ -843,7 +870,12 @@
           }
         ],
         "shots": [
-          "Widget „Heute“ auf dem Home-Bildschirm"
+          "Die Widgets auf dem Home-Bildschirm: „Tropfen“, „Übersicht“ und „Heute“",
+          "Leere Stelle gedrückt halten → Bearbeiten → Widget hinzufügen",
+          "PausAqua unter den Widgets suchen",
+          "Widget „Heute“: Das große hat „+ Glas“",
+          "Widget „Tropfen“",
+          "Widget „Übersicht“"
         ]
       },
       {
@@ -876,7 +908,14 @@
             "after": []
           }
         ],
-        "shots": []
+        "shots": [
+          "Einstellungen → Allgemein: Ziel, Erinnerungen und Mitteilungen",
+          "Allgemein, ganz unten: Informationen, Ersteinrichtung, Zurücksetzen und Löschen der Daten",
+          "Einstellungen → Darstellung: Sprache, Design und Maßeinheit",
+          "Englisch gewählt: Der Tab Darstellung wechselt sofort, ohne Neustart",
+          "Der Bildschirm Heute auf Englisch",
+          "Dunkles Design"
+        ]
       },
       {
         "title": "Brauchst du Hilfe?",

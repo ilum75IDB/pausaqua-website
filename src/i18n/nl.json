@@ -599,7 +599,10 @@
           }
         ],
         "shots": [
+          "Melding ‘Pauze!’: sta op en drink een glas water",
+          "Een minuut later komt de vraag ‘Heb je gedronken?’",
           "Melding ‘Heb je gedronken?’ met de knoppen",
+          "Instellingen → Meldingen: actieve dagen, tijdvenster en herinneringscyclus",
           "Ballon met de vraag onder de druppel"
         ]
       },
@@ -627,7 +630,9 @@
           }
         ],
         "shots": [
-          "Instellingen → Glazen met de maten"
+          "Instellingen → Glazen met de maten",
+          "‘Voeg maat toe’: naam, milliliters en pictogram",
+          "De nieuwe maat onderaan de lijst"
         ]
       },
       {
@@ -637,7 +642,8 @@
           {
             "title": "Vandaag",
             "text": [
-              "De druppel laat zien hoeveel je vandaag hebt gedronken (boven een liter in liters) en hoeveel er nog ontbreekt tot je doel. Daaronder staan de stand van de herinneringen, een openstaande vraag, met een ‘Ja’ voor elke maat, en het logboek van de dag."
+              "De druppel laat zien hoeveel je vandaag hebt gedronken (boven een liter in liters) en hoeveel er nog ontbreekt tot je doel. Daaronder staan de stand van de herinneringen, een openstaande vraag, met een ‘Ja’ voor elke maat, en het logboek van de dag.",
+              "Om een drankje te registreren, tik je gewoon op ‘+ Glas 250 ml’: het wordt meteen toegevoegd met je standaardmaat, zonder op de herinnering te wachten. Houd de knop ingedrukt om een andere maat te kiezen."
             ],
             "steps": [],
             "after": []
@@ -666,6 +672,12 @@
         ],
         "shots": [
           "Vandaag met de druppel en het logboek",
+          "Geschiedenis van de maand, met ✓ op de gehaalde dagen",
+          "Eén dag in detail, met alle drankjes",
+          "“Voeg drankje toe”: dag, tijd en maat",
+          "De dag kiezen",
+          "De tijd kiezen",
+          "“Wijzig drankje”, met “Verwijder drankje”",
           "Vandaag en Geschiedenis op één scherm"
         ]
       },
@@ -693,7 +705,12 @@
         ],
         "shots": [
           "Instellingen van het doel",
-          "Doelgeschiedenis met twee periodes"
+          "Doelgeschiedenis met één periode",
+          "‘Eerdere periode toevoegen’: het doel van toen en de einddatum",
+          "De laatste dag van de periode kiezen",
+          "Eerdere periode klaar, met het resultaat",
+          "Doelgeschiedenis met twee periodes",
+          "‘Periode bewerken’, met ‘Verwijder periode’"
         ]
       },
       {
@@ -726,6 +743,16 @@
           }
         ],
         "shots": [
+          "‘Exporteer CSV’ per dag: tik op de dagen in de kalender",
+          "Een maand exporteren",
+          "Meerdere maanden exporteren",
+          "‘Periode niet voorbij’: ‘Exporteer toch’ of ‘Annuleer’",
+          "Het bestand klaar om te delen",
+          "‘Bewaar in Bestanden’: kies de map",
+          "CSV importeren vanuit Geschiedenis",
+          "Het bestand kiezen in de app Bestanden",
+          "Voorbeeld vóór het importeren",
+          "Importeren voltooid",
           "Voorbeeld van de import"
         ]
       },
@@ -843,7 +870,12 @@
           }
         ],
         "shots": [
-          "Widget ‘Vandaag’ op het beginscherm"
+          "De widgets op het beginscherm: ‘Druppel’, ‘Overzicht’ en ‘Vandaag’",
+          "Houd een lege plek ingedrukt → Wijzig → Voeg widget toe",
+          "Zoek PausAqua tussen de widgets",
+          "Widget ‘Vandaag’: de grote heeft ‘+ Glas’",
+          "Widget ‘Druppel’",
+          "Widget ‘Overzicht’"
         ]
       },
       {
@@ -876,7 +908,14 @@
             "after": []
           }
         ],
-        "shots": []
+        "shots": [
+          "Instellingen → Algemeen: doel, herinneringen en meldingen",
+          "Algemeen, onderaan: informatie, eerste instelling, herstellen en gegevens verwijderen",
+          "Instellingen → Weergave: taal, thema en eenheden",
+          "Engels gekozen: het tabblad Weergave verandert meteen, zonder herstart",
+          "Het scherm Vandaag in het Engels",
+          "Donker thema"
+        ]
       },
       {
         "title": "Hulp nodig?",

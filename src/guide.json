@@ -54,7 +54,19 @@
     "shots": [
       {
         "device": "P",
+        "name": "iphone-avviso"
+      },
+      {
+        "device": "P",
+        "name": "iphone-domanda-arrivo"
+      },
+      {
+        "device": "P",
         "name": "iphone-domanda"
+      },
+      {
+        "device": "P",
+        "name": "iphone-notifiche"
       },
       {
         "device": "M",
@@ -73,6 +85,14 @@
       {
         "device": "P",
         "name": "iphone-bicchieri"
+      },
+      {
+        "device": "P",
+        "name": "iphone-bicchiere-nuovo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-bicchieri-aggiunto"
       }
     ]
   },
@@ -88,6 +108,30 @@
       {
         "device": "P",
         "name": "iphone-oggi"
+      },
+      {
+        "device": "P",
+        "name": "iphone-storico"
+      },
+      {
+        "device": "P",
+        "name": "iphone-storico-giorno"
+      },
+      {
+        "device": "P",
+        "name": "iphone-aggiungi-bevuta"
+      },
+      {
+        "device": "P",
+        "name": "iphone-aggiungi-giorno"
+      },
+      {
+        "device": "P",
+        "name": "iphone-aggiungi-ora"
+      },
+      {
+        "device": "P",
+        "name": "iphone-modifica-bevuta"
       },
       {
         "device": "D",
@@ -109,7 +153,27 @@
       },
       {
         "device": "P",
+        "name": "iphone-storico-obiettivo-uno"
+      },
+      {
+        "device": "P",
+        "name": "iphone-periodo-precedente"
+      },
+      {
+        "device": "P",
+        "name": "iphone-periodo-precedente-data"
+      },
+      {
+        "device": "P",
+        "name": "iphone-periodo-precedente-pronto"
+      },
+      {
+        "device": "P",
         "name": "iphone-storico-obiettivo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-modifica-periodo"
       }
     ]
   },
@@ -122,6 +186,46 @@
       "PDMW"
     ],
     "shots": [
+      {
+        "device": "P",
+        "name": "iphone-esporta-giorni"
+      },
+      {
+        "device": "P",
+        "name": "iphone-esporta-mese"
+      },
+      {
+        "device": "P",
+        "name": "iphone-esporta-piu-mesi"
+      },
+      {
+        "device": "P",
+        "name": "iphone-esporta-non-terminato"
+      },
+      {
+        "device": "P",
+        "name": "iphone-esporta-condividi"
+      },
+      {
+        "device": "P",
+        "name": "iphone-esporta-salva"
+      },
+      {
+        "device": "P",
+        "name": "iphone-importa"
+      },
+      {
+        "device": "P",
+        "name": "iphone-importa-file"
+      },
+      {
+        "device": "P",
+        "name": "iphone-importa-anteprima"
+      },
+      {
+        "device": "P",
+        "name": "iphone-importa-completata"
+      },
       {
         "device": "M",
         "name": "mac-importa"
@@ -183,6 +287,26 @@
       {
         "device": "P",
         "name": "iphone-widget"
+      },
+      {
+        "device": "P",
+        "name": "iphone-widget-menu"
+      },
+      {
+        "device": "P",
+        "name": "iphone-widget-cerca"
+      },
+      {
+        "device": "P",
+        "name": "iphone-widget-scelta-oggi"
+      },
+      {
+        "device": "P",
+        "name": "iphone-widget-scelta-goccia"
+      },
+      {
+        "device": "P",
+        "name": "iphone-widget-scelta-riepilogo"
       }
     ]
   },
@@ -194,7 +318,32 @@
       "PDM",
       "PDM"
     ],
-    "shots": []
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-generali"
+      },
+      {
+        "device": "P",
+        "name": "iphone-generali-fondo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-aspetto"
+      },
+      {
+        "device": "P",
+        "name": "iphone-lingua-inglese"
+      },
+      {
+        "device": "P",
+        "name": "iphone-lingua-inglese-oggi"
+      },
+      {
+        "device": "P",
+        "name": "iphone-tema-scuro"
+      }
+    ]
   },
   {
     "id": "aiuto",

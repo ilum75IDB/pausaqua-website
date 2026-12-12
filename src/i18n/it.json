@@ -599,7 +599,10 @@
           }
         ],
         "shots": [
+          "Avviso «Pausa!»: alzati e bevi un bicchiere d'acqua",
+          "Dopo un minuto arriva la domanda «Hai bevuto?»",
           "Notifica «Hai bevuto?» con i pulsanti",
+          "Impostazioni → Notifiche: giorni attivi, fascia oraria e ciclo promemoria",
           "Fumetto della domanda sotto la goccia"
         ]
       },
@@ -627,7 +630,9 @@
           }
         ],
         "shots": [
-          "Impostazioni → Bicchieri con le misure"
+          "Impostazioni → Bicchieri con le misure",
+          "«Aggiungi misura»: nome, millilitri e icona",
+          "La misura nuova in fondo all'elenco"
         ]
       },
       {
@@ -637,7 +642,8 @@
           {
             "title": "Oggi",
             "text": [
-              "La goccia mostra quanto hai bevuto oggi (oltre il litro in litri) e quanto manca all'obiettivo. Sotto trovi lo stato dei promemoria, l'eventuale domanda in sospeso, con un «Sì» per ogni misura, e il registro della giornata."
+              "La goccia mostra quanto hai bevuto oggi (oltre il litro in litri) e quanto manca all'obiettivo. Sotto trovi lo stato dei promemoria, l'eventuale domanda in sospeso, con un «Sì» per ogni misura, e il registro della giornata.",
+              "Per registrare una bevuta basta toccare «+ Bicchiere 250 ml»: viene aggiunta subito, con la misura predefinita, senza aspettare il promemoria. Tieni premuto il pulsante per scegliere un'altra misura."
             ],
             "steps": [],
             "after": []
@@ -666,6 +672,12 @@
         ],
         "shots": [
           "Oggi con la goccia e il registro",
+          "Storico del mese, con la ✓ sui giorni raggiunti",
+          "Dettaglio di un giorno, con tutte le bevute",
+          "«Aggiungi bevuta»: giorno, ora e misura",
+          "Scelta del giorno",
+          "Scelta dell'ora",
+          "«Modifica bevuta», con «Elimina bevuta»",
           "Oggi e Storico nella stessa schermata"
         ]
       },
@@ -693,7 +705,12 @@
         ],
         "shots": [
           "Scheda dell'obiettivo",
-          "Storico dell'obiettivo con due periodi"
+          "Storico dell'obiettivo con un solo periodo",
+          "«Aggiungi un periodo precedente»: obiettivo di allora e data di fine",
+          "Scelta del giorno in cui finisce il periodo",
+          "Periodo precedente pronto, con il risultato",
+          "Storico dell'obiettivo con due periodi",
+          "«Modifica periodo», con «Elimina periodo»"
         ]
       },
       {
@@ -726,6 +743,16 @@
           }
         ],
         "shots": [
+          "«Esporta CSV» per giorni: tocca i giorni nel calendario",
+          "Esportazione di un mese",
+          "Esportazione di più mesi",
+          "«Periodo non terminato»: «Esporta comunque» o «Annulla»",
+          "Il file pronto da condividere",
+          "«Salva su File»: scegli la cartella",
+          "Importa CSV dallo Storico",
+          "Scelta del file nell'app File",
+          "Anteprima prima di importare",
+          "Importazione completata",
           "Anteprima dell'importazione"
         ]
       },
@@ -843,7 +870,12 @@
           }
         ],
         "shots": [
-          "Widget «Oggi» nella schermata Home"
+          "I widget nella schermata Home: «Goccia», «Riepilogo» e «Oggi»",
+          "Tieni premuto su uno spazio vuoto → Modifica → Aggiungi widget",
+          "Cerca PausAqua tra i widget",
+          "Widget «Oggi»: il grande ha «+ Bicchiere»",
+          "Widget «Goccia»",
+          "Widget «Riepilogo»"
         ]
       },
       {
@@ -876,7 +908,14 @@
             "after": []
           }
         ],
-        "shots": []
+        "shots": [
+          "Impostazioni → Generali: obiettivo, promemoria e notifiche",
+          "Generali, in fondo: informazioni, configurazione iniziale, ripristino ed eliminazione dei dati",
+          "Impostazioni → Aspetto: lingua, tema e unità di misura",
+          "Lingua inglese: la scheda Aspetto cambia subito, senza riavviare",
+          "La schermata Oggi in inglese",
+          "Tema scuro"
+        ]
       },
       {
         "title": "Serve aiuto?",

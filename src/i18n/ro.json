@@ -599,7 +599,10 @@
           }
         ],
         "shots": [
+          "Alerta „Pauză!”: ridică-te și bea un pahar cu apă",
+          "După un minut vine întrebarea „Ai băut?”",
           "Notificarea „Ai băut?” cu butoanele",
+          "Configurări → Notificări: zile active, interval orar și ciclul mementourilor",
           "Balonul întrebării sub picătură"
         ]
       },
@@ -627,7 +630,9 @@
           }
         ],
         "shots": [
-          "Configurări → Pahare cu mărimile"
+          "Configurări → Pahare cu mărimile",
+          "„Adaugă mărime”: nume, mililitri și pictogramă",
+          "Mărimea nouă la sfârșitul listei"
         ]
       },
       {
@@ -637,7 +642,8 @@
           {
             "title": "Azi",
             "text": [
-              "Picătura arată cât ai băut azi (în litri peste un litru) și cât mai lipsește până la obiectiv. Dedesubt găsești starea mementourilor, întrebarea în așteptare, cu un „Da” pentru fiecare mărime, și jurnalul zilei."
+              "Picătura arată cât ai băut azi (în litri peste un litru) și cât mai lipsește până la obiectiv. Dedesubt găsești starea mementourilor, întrebarea în așteptare, cu un „Da” pentru fiecare mărime, și jurnalul zilei.",
+              "Ca să înregistrezi o băutură, atinge „+ Pahar 250 ml”: se adaugă imediat, cu mărimea implicită, fără să aștepți mementoul. Ține apăsat butonul pentru a alege altă mărime."
             ],
             "steps": [],
             "after": []
@@ -666,6 +672,12 @@
         ],
         "shots": [
           "Azi cu picătura și jurnalul",
+          "Istoricul lunii, cu ✓ în zilele atinse",
+          "Detaliul unei zile, cu toate băuturile",
+          "„Adaugă o băutură”: ziua, ora și măsura",
+          "Alegerea zilei",
+          "Alegerea orei",
+          "„Editează băutura”, cu „Șterge băutura”",
           "Azi și Istoric pe același ecran"
         ]
       },
@@ -693,7 +705,12 @@
         ],
         "shots": [
           "Setările obiectivului",
-          "Istoricul obiectivului cu două perioade"
+          "Istoricul obiectivului cu o singură perioadă",
+          "„Adaugă o perioadă anterioară”: obiectivul de atunci și data de sfârșit",
+          "Alegerea zilei în care se încheie perioada",
+          "Perioada anterioară gata, cu rezultatul",
+          "Istoricul obiectivului cu două perioade",
+          "„Modifică perioada”, cu „Șterge perioada”"
         ]
       },
       {
@@ -726,6 +743,16 @@
           }
         ],
         "shots": [
+          "„Exportă CSV” pe zile: atinge zilele în calendar",
+          "Exportul unei luni",
+          "Exportul mai multor luni",
+          "„Perioadă neîncheiată”: „Exportă oricum” sau „Anulează”",
+          "Fișierul gata de partajat",
+          "„Salvează în Fișiere”: alege dosarul",
+          "Import CSV din Istoric",
+          "Alegerea fișierului în aplicația Fișiere",
+          "Previzualizare înainte de import",
+          "Import finalizat",
           "Previzualizarea importului"
         ]
       },
@@ -843,7 +870,12 @@
           }
         ],
         "shots": [
-          "Widgetul „Azi” pe ecranul principal"
+          "Widgeturile pe ecranul principal: „Picătură”, „Rezumat” și „Azi”",
+          "Ține apăsat pe un spațiu gol → Editează → Adaugă widget",
+          "Caută PausAqua printre widgeturi",
+          "Widgetul „Azi”: cel mare are „+ Pahar”",
+          "Widgetul „Picătură”",
+          "Widgetul „Rezumat”"
         ]
       },
       {
@@ -876,7 +908,14 @@
             "after": []
           }
         ],
-        "shots": []
+        "shots": [
+          "Configurări → Generale: obiectiv, mementouri și notificări",
+          "Generale, jos: informații, configurarea inițială, resetarea și ștergerea datelor",
+          "Configurări → Aspect: limbă, temă și unitate de măsură",
+          "Engleza aleasă: fila Aspect se schimbă imediat, fără repornire",
+          "Ecranul Azi în engleză",
+          "Temă întunecată"
+        ]
       },
       {
         "title": "Ai nevoie de ajutor?",

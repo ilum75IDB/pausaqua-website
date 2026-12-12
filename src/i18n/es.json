@@ -599,7 +599,10 @@
           }
         ],
         "shots": [
+          "Aviso «¡Pausa!»: levántate y bebe un vaso de agua",
+          "Un minuto después llega la pregunta «¿Has bebido?»",
           "Notificación «¿Has bebido?» con los botones",
+          "Ajustes → Notificaciones: días activos, franja horaria y ciclo de recordatorios",
           "Globo de la pregunta bajo la gota"
         ]
       },
@@ -627,7 +630,9 @@
           }
         ],
         "shots": [
-          "Ajustes → Vasos con las medidas"
+          "Ajustes → Vasos con las medidas",
+          "«Añadir tamaño»: nombre, mililitros e icono",
+          "La medida nueva al final de la lista"
         ]
       },
       {
@@ -637,7 +642,8 @@
           {
             "title": "Hoy",
             "text": [
-              "La gota muestra cuánto has bebido hoy (en litros a partir de un litro) y cuánto falta para el objetivo. Debajo están el estado de los recordatorios, la pregunta pendiente, con un «Sí» para cada medida, y el registro del día."
+              "La gota muestra cuánto has bebido hoy (en litros a partir de un litro) y cuánto falta para el objetivo. Debajo están el estado de los recordatorios, la pregunta pendiente, con un «Sí» para cada medida, y el registro del día.",
+              "Para registrar una toma basta con tocar «+ Vaso 250 ml»: se añade al momento, con la medida predeterminada, sin esperar al recordatorio. Mantén pulsado el botón para elegir otra medida."
             ],
             "steps": [],
             "after": []
@@ -666,6 +672,12 @@
         ],
         "shots": [
           "Hoy con la gota y el registro",
+          "Historial del mes, con ✓ en los días cumplidos",
+          "Detalle de un día, con todas las tomas",
+          "«Añadir bebida»: día, hora y medida",
+          "Elección del día",
+          "Elección de la hora",
+          "«Editar bebida», con «Eliminar bebida»",
           "Hoy e Historial en la misma pantalla"
         ]
       },
@@ -693,7 +705,12 @@
         ],
         "shots": [
           "Ajustes del objetivo",
-          "Historial del objetivo con dos periodos"
+          "Historial del objetivo con un solo periodo",
+          "«Añadir un periodo anterior»: objetivo de entonces y fecha de fin",
+          "Elección del día en que termina el periodo",
+          "Periodo anterior listo, con el resultado",
+          "Historial del objetivo con dos periodos",
+          "«Editar periodo», con «Eliminar periodo»"
         ]
       },
       {
@@ -726,6 +743,16 @@
           }
         ],
         "shots": [
+          "«Exportar CSV» por días: toca los días en el calendario",
+          "Exportar un mes",
+          "Exportar varios meses",
+          "«Periodo sin terminar»: «Exportar igualmente» o «Cancelar»",
+          "El archivo listo para compartir",
+          "«Guardar en Archivos»: elige la carpeta",
+          "Importar CSV desde el Historial",
+          "Elección del archivo en la app Archivos",
+          "Vista previa antes de importar",
+          "Importación completada",
           "Vista previa de la importación"
         ]
       },
@@ -843,7 +870,12 @@
           }
         ],
         "shots": [
-          "Widget «Hoy» en la pantalla de inicio"
+          "Los widgets en la pantalla de inicio: «Gota», «Resumen» y «Hoy»",
+          "Mantén pulsado un espacio vacío → Editar → Añadir widget",
+          "Busca PausAqua entre los widgets",
+          "Widget «Hoy»: el grande tiene «+ Vaso»",
+          "Widget «Gota»",
+          "Widget «Resumen»"
         ]
       },
       {
@@ -876,7 +908,14 @@
             "after": []
           }
         ],
-        "shots": []
+        "shots": [
+          "Ajustes → General: objetivo, recordatorios y notificaciones",
+          "General, al final: información, configuración inicial, restablecer y eliminar los datos",
+          "Ajustes → Aspecto: idioma, tema y unidad de medida",
+          "Inglés elegido: la pestaña Aspecto cambia al momento, sin reiniciar",
+          "La pantalla Hoy en inglés",
+          "Tema oscuro"
+        ]
       },
       {
         "title": "¿Necesitas ayuda?",

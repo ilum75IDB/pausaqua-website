@@ -599,7 +599,10 @@
           }
         ],
         "shots": [
+          "Aviso “Pausa!”: levante-se e beba um copo de água",
+          "Um minuto depois chega a pergunta “Já bebeu?”",
           "Notificação «Já bebeu?» com os botões",
+          "Ajustes → Notificações: dias ativos, horário e ciclo de lembretes",
           "Balão da pergunta sob a gota"
         ]
       },
@@ -627,7 +630,9 @@
           }
         ],
         "shots": [
-          "Ajustes → Copos com as medidas"
+          "Ajustes → Copos com as medidas",
+          "“Adicionar tamanho”: nome, mililitros e ícone",
+          "A medida nova no fim da lista"
         ]
       },
       {
@@ -637,7 +642,8 @@
           {
             "title": "Hoje",
             "text": [
-              "A gota mostra quanto você bebeu hoje (em litros acima de um litro) e quanto falta para a meta. Abaixo ficam o estado dos lembretes, a pergunta pendente, com um «Sim» para cada medida, e o registro do dia."
+              "A gota mostra quanto você bebeu hoje (em litros acima de um litro) e quanto falta para a meta. Abaixo ficam o estado dos lembretes, a pergunta pendente, com um «Sim» para cada medida, e o registro do dia.",
+              "Para registrar uma bebida, basta tocar em «+ Copo 250 ml»: ela é adicionada na hora, com a medida padrão, sem esperar o lembrete. Toque e segure o botão para escolher outra medida."
             ],
             "steps": [],
             "after": []
@@ -666,6 +672,12 @@
         ],
         "shots": [
           "Hoje com a gota e o registro",
+          "Histórico do mês, com ✓ nos dias em que você bateu a meta",
+          "Detalhe de um dia, com todas as bebidas",
+          "“Adicionar bebida”: dia, horário e medida",
+          "Escolha do dia",
+          "Escolha do horário",
+          "“Editar bebida”, com “Apagar bebida”",
           "Hoje e Histórico na mesma tela"
         ]
       },
@@ -693,7 +705,12 @@
         ],
         "shots": [
           "Ajustes da meta",
-          "Histórico da meta com dois períodos"
+          "Histórico da meta com um só período",
+          "“Adicionar um período anterior”: a meta da época e a data de fim",
+          "Escolha do dia em que o período termina",
+          "Período anterior pronto, com o resultado",
+          "Histórico da meta com dois períodos",
+          "“Editar período”, com “Apagar período”"
         ]
       },
       {
@@ -726,6 +743,16 @@
           }
         ],
         "shots": [
+          "“Exportar CSV” por dias: toque nos dias do calendário",
+          "Exportar um mês",
+          "Exportar vários meses",
+          "“Período não terminado”: “Exportar mesmo assim” ou “Cancelar”",
+          "O arquivo pronto para compartilhar",
+          "“Salvar em Arquivos”: escolha a pasta",
+          "Importar CSV pelo Histórico",
+          "Escolha do arquivo no app Arquivos",
+          "Prévia antes de importar",
+          "Importação concluída",
           "Prévia da importação"
         ]
       },
@@ -843,7 +870,12 @@
           }
         ],
         "shots": [
-          "Widget «Hoje» na tela de Início"
+          "Os widgets na tela de Início: “Gota”, “Resumo” e “Hoje”",
+          "Toque e segure num espaço vazio → Editar → Adicionar widget",
+          "Procure PausAqua entre os widgets",
+          "Widget “Hoje”: o grande tem “+ Copo”",
+          "Widget “Gota”",
+          "Widget “Resumo”"
         ]
       },
       {
@@ -876,7 +908,14 @@
             "after": []
           }
         ],
-        "shots": []
+        "shots": [
+          "Ajustes → Geral: meta, lembretes e notificações",
+          "Geral, no fim: informações, configuração inicial, redefinir e apagar os dados",
+          "Ajustes → Aparência: idioma, tema e unidades de medida",
+          "Inglês escolhido: a aba Aparência muda na hora, sem reiniciar",
+          "A tela Hoje em inglês",
+          "Tema escuro"
+        ]
       },
       {
         "title": "Precisa de ajuda?",

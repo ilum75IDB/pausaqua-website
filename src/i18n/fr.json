@@ -599,7 +599,10 @@
           }
         ],
         "shots": [
+          "Alerte « Pause ! » : lève-toi et bois un verre d’eau",
+          "Une minute plus tard arrive la question « As-tu bu ? »",
           "Notification « As-tu bu ? » avec ses boutons",
+          "Réglages → Notifications : jours actifs, plage horaire et cycle de rappels",
           "Bulle de la question sous la goutte"
         ]
       },
@@ -627,7 +630,9 @@
           }
         ],
         "shots": [
-          "Réglages → Verres avec les tailles"
+          "Réglages → Verres avec les tailles",
+          "« Ajouter une taille » : nom, millilitres et icône",
+          "La nouvelle taille en bas de la liste"
         ]
       },
       {
@@ -637,7 +642,8 @@
           {
             "title": "Aujourd'hui",
             "text": [
-              "La goutte montre ce que tu as bu aujourd'hui (en litres au-delà d'un litre) et ce qui manque pour l'objectif. En dessous : l'état des rappels, la question en attente, avec un « Oui » pour chaque taille, et le journal de la journée."
+              "La goutte montre ce que tu as bu aujourd'hui (en litres au-delà d'un litre) et ce qui manque pour l'objectif. En dessous : l'état des rappels, la question en attente, avec un « Oui » pour chaque taille, et le journal de la journée.",
+              "Pour enregistrer une prise, il suffit de toucher « + Verre 250 ml » : elle est ajoutée tout de suite, avec la taille par défaut, sans attendre le rappel. Maintiens le bouton appuyé pour choisir une autre taille."
             ],
             "steps": [],
             "after": []
@@ -666,6 +672,12 @@
         ],
         "shots": [
           "Aujourd'hui avec la goutte et le journal",
+          "Historique du mois, avec ✓ les jours atteints",
+          "Le détail d’une journée, avec toutes les prises",
+          "« Ajouter une boisson » : jour, heure et mesure",
+          "Choix du jour",
+          "Choix de l’heure",
+          "« Modifier la boisson », avec « Supprimer la boisson »",
           "Aujourd'hui et Historique sur le même écran"
         ]
       },
@@ -693,7 +705,12 @@
         ],
         "shots": [
           "Réglages de l'objectif",
-          "Historique de l'objectif avec deux périodes"
+          "Historique de l'objectif avec une seule période",
+          "« Ajouter une période précédente » : objectif de l'époque et date de fin",
+          "Choix du dernier jour de la période",
+          "Période précédente prête, avec le résultat",
+          "Historique de l'objectif avec deux périodes",
+          "« Modifier la période », avec « Supprimer la période »"
         ]
       },
       {
@@ -726,6 +743,16 @@
           }
         ],
         "shots": [
+          "« Exporter en CSV » par jours : touche les jours dans le calendrier",
+          "Exporter un mois",
+          "Exporter plusieurs mois",
+          "« Période non terminée » : « Exporter quand même » ou « Annuler »",
+          "Le fichier prêt à partager",
+          "« Enregistrer dans Fichiers » : choisis le dossier",
+          "Importer un CSV depuis l’Historique",
+          "Choix du fichier dans l’app Fichiers",
+          "Aperçu avant l’importation",
+          "Importation terminée",
           "Aperçu de l'importation"
         ]
       },
@@ -843,7 +870,12 @@
           }
         ],
         "shots": [
-          "Widget « Aujourd'hui » sur l'écran d'accueil"
+          "Les widgets sur l'écran d'accueil : « Goutte », « Résumé » et « Aujourd’hui »",
+          "Appuie longuement sur un espace vide → Modifier → Ajouter un widget",
+          "Cherche PausAqua parmi les widgets",
+          "Widget « Aujourd’hui » : le grand a « + Verre »",
+          "Widget « Goutte »",
+          "Widget « Résumé »"
         ]
       },
       {
@@ -876,7 +908,14 @@
             "after": []
           }
         ],
-        "shots": []
+        "shots": [
+          "Réglages → Général : objectif, rappels et notifications",
+          "Général, en bas : informations, configuration initiale, réinitialisation et suppression des données",
+          "Réglages → Apparence : langue, thème et unités de mesure",
+          "Anglais choisi : l’onglet Apparence change tout de suite, sans redémarrer",
+          "L’écran Aujourd’hui en anglais",
+          "Thème sombre"
+        ]
       },
       {
         "title": "Besoin d'aide ?",

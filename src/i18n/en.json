@@ -599,7 +599,10 @@
           }
         ],
         "shots": [
+          "“Break time!” alert: get up and drink a glass of water",
+          "A minute later, the “Did you drink?” question arrives",
           "“Did you drink?” notification with its buttons",
+          "Settings → Notifications: active days, active hours and reminder cycle",
           "Question bubble under the drop"
         ]
       },
@@ -627,7 +630,9 @@
           }
         ],
         "shots": [
-          "Settings → Glasses with your sizes"
+          "Settings → Glasses with your sizes",
+          "“Add Size”: name, milliliters and icon",
+          "The new size at the end of the list"
         ]
       },
       {
@@ -637,7 +642,8 @@
           {
             "title": "Today",
             "text": [
-              "The drop shows how much you've drunk today (in liters above one liter) and how much is left to your goal. Below it you'll find the reminder status, any pending question, with a “Yes” for each size, and the day's log."
+              "The drop shows how much you've drunk today (in liters above one liter) and how much is left to your goal. Below it you'll find the reminder status, any pending question, with a “Yes” for each size, and the day's log.",
+              "To log a drink, just tap “+ Glass 250 ml”: it's added right away, with your default size, without waiting for the reminder. Touch and hold the button to choose another size."
             ],
             "steps": [],
             "after": []
@@ -666,6 +672,12 @@
         ],
         "shots": [
           "Today with the drop and the log",
+          "History for the month, with ✓ on the days you reached your goal",
+          "A single day in detail, with every drink",
+          "“Add Drink”: day, time and size",
+          "Choosing the day",
+          "Choosing the time",
+          "“Edit Drink”, with “Delete Drink”",
           "Today and History on one screen"
         ]
       },
@@ -693,7 +705,12 @@
         ],
         "shots": [
           "Goal settings",
-          "Goal History with two periods"
+          "Goal History with a single period",
+          "“Add an Earlier Period”: the goal back then and the end date",
+          "Choosing the day the period ends",
+          "Earlier period ready, with the result",
+          "Goal History with two periods",
+          "“Edit Period”, with “Delete Period”"
         ]
       },
       {
@@ -726,6 +743,16 @@
           }
         ],
         "shots": [
+          "“Export CSV” by days: tap the days in the calendar",
+          "Exporting a month",
+          "Exporting multiple months",
+          "“Period Not Over”: “Export Anyway” or “Cancel”",
+          "The file ready to share",
+          "“Save to Files”: choose the folder",
+          "Import CSV from History",
+          "Choosing the file in the Files app",
+          "Preview before importing",
+          "Import complete",
           "Import preview"
         ]
       },
@@ -843,7 +870,12 @@
           }
         ],
         "shots": [
-          "“Today” widget on the Home Screen"
+          "The widgets on the Home Screen: “Drop”, “Summary” and “Today”",
+          "Touch and hold an empty area → Edit → Add Widget",
+          "Search for PausAqua among the widgets",
+          "“Today” widget: the large one has “+ Glass”",
+          "“Drop” widget",
+          "“Summary” widget"
         ]
       },
       {
@@ -876,7 +908,14 @@
             "after": []
           }
         ],
-        "shots": []
+        "shots": [
+          "Settings → General: goal, reminders and notifications",
+          "General, at the bottom: information, first setup, reset and data deletion",
+          "Settings → Appearance: language, theme and units",
+          "English selected: the Appearance tab changes right away, with no restart",
+          "The Today screen in English",
+          "Dark theme"
+        ]
       },
       {
         "title": "Need help?",
