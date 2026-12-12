@@ -254,7 +254,7 @@
       },
       {
         "q": "O que acontece se não responder?",
-        "a": "A app repete a pergunta passado um minuto; depois de alguns «Ainda não», ou se não responderes, passa ao aviso seguinte e anota-o no registo."
+        "a": "A app repete a pergunta passado um minuto; depois de alguns «Ainda não», ou se não responderes, passa ao aviso seguinte. Um lembrete ignorado ou sem resposta não entra no diário: é contado no Histórico do dispositivo que o mostrou. Se mais tarde responderes «Sim», a bebida fica registada à hora da pergunta."
       },
       {
         "q": "Como posso pedir ajuda?",
@@ -263,6 +263,18 @@
       {
         "q": "Quando vai estar disponível?",
         "a": "O PausAqua está em fase de testes. Quando estiver na App Store, o botão no topo da página leva-te diretamente à página da app."
+      },
+      {
+        "q": "Porque é que os contadores «Ignorados · Sem resposta» são diferentes em cada dispositivo?",
+        "a": "Cada dispositivo conta os lembretes que ele próprio mostrou. Estes dados ficam no dispositivo e não passam pelo iCloud: o diário partilhado contém apenas as bebidas."
+      },
+      {
+        "q": "Toquei em «Ignorar» no iPhone: porque é que a pergunta continua aberta no Mac?",
+        "a": "As bebidas passam pelo iCloud e fecham a pergunta em todos os dispositivos. «Ignorar» fica no dispositivo onde toca: nos outros, a pergunta fecha-se sozinha no lembrete seguinte."
+      },
+      {
+        "q": "Ao importar um ficheiro, algumas linhas aparecem como «duplicados». Porquê?",
+        "a": "Uma linha é um duplicado se o diário já tiver uma bebida com a mesma data e a mesma hora, ao minuto. Essas linhas são ignoradas; as restantes são importadas."
       }
     ]
   },

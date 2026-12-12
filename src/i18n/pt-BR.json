@@ -254,7 +254,7 @@
       },
       {
         "q": "O que acontece se eu não responder?",
-        "a": "O app repete a pergunta depois de um minuto; depois de alguns “Ainda não”, ou se você não responder, passa para o próximo aviso e anota isso no registro."
+        "a": "O app repete a pergunta depois de um minuto; depois de alguns “Ainda não”, ou se você não responder, passa para o próximo aviso. Um lembrete pulado ou sem resposta não entra no diário: ele é contado no Histórico do dispositivo que o mostrou. Se você responder “Sim” mais tarde, a bebida é registrada no horário da pergunta."
       },
       {
         "q": "Como posso pedir ajuda?",
@@ -263,6 +263,18 @@
       {
         "q": "Quando vai estar disponível?",
         "a": "O PausAqua está em fase de testes. Quando estiver na App Store, o botão no topo da página vai levar você direto à página do app."
+      },
+      {
+        "q": "Por que os contadores “Pulados · Sem resposta” são diferentes em cada dispositivo?",
+        "a": "Cada dispositivo conta os lembretes que ele mesmo mostrou. Esses dados ficam no dispositivo e não passam pelo iCloud: o diário compartilhado contém só as bebidas."
+      },
+      {
+        "q": "Toquei em “Pular” no iPhone: por que a pergunta continua aberta no Mac?",
+        "a": "As bebidas passam pelo iCloud e fecham a pergunta em todos os dispositivos. “Pular” fica no dispositivo onde você toca: nos outros, a pergunta se fecha sozinha no próximo lembrete."
+      },
+      {
+        "q": "Ao importar um arquivo, algumas linhas aparecem como “duplicadas”. Por quê?",
+        "a": "Uma linha é duplicada se o diário já tiver uma bebida com a mesma data e o mesmo horário, no minuto. Essas linhas são ignoradas; as outras são importadas."
       }
     ]
   },
