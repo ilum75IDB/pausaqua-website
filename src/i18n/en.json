@@ -318,6 +318,37 @@
     "short": "{mon} {d}",
     "shortRange": "{mon} {d1}–{d2}",
     "items": {
+      "2026.12.014": {
+        "groups": [
+          {
+            "title": "CSV import",
+            "points": [
+              "Fixed: a drink from the file could be rejected as a “duplicate” if a skipped or unanswered reminder fell in the same minute. Duplicates are now checked only against drinks.",
+              "The preview shows the date range of the whole file, even when every row is already in your log."
+            ]
+          },
+          {
+            "title": "A lighter log",
+            "points": [
+              "Your log now holds only drinks. Skipped and unanswered reminders stay on the device and no longer go through iCloud.",
+              "The “Skipped · No response” counters in History refer to that device only.",
+              "If you answer “Yes” late to a reminder that went unanswered, the drink is logged at the time of the question."
+            ]
+          }
+        ]
+      },
+      "2026.12.013": {
+        "groups": [
+          {
+            "title": "Cleaner settings",
+            "points": [
+              "The explanatory notes under the sections are gone on iPhone, iPad and Mac. Status details (for example the last iCloud update) and the confirmations before restoring or deleting remain. The explanations are in the website's FAQ and User Guide.",
+              "On iPhone and iPad, “Pending Notifications” is now under Diagnostics.",
+              "After the first connection to iCloud, the copy of your log and the summary of the merged logs stay visible for 7 days."
+            ]
+          }
+        ]
+      },
       "2026.12.012": {
         "groups": [
           {

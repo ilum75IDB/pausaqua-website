@@ -318,6 +318,37 @@
     "short": "{d} {mon}",
     "shortRange": "{d1}–{d2} {mon}",
     "items": {
+      "2026.12.014": {
+        "groups": [
+          {
+            "title": "CSV-import",
+            "points": [
+              "Opgelost: een drankje uit het bestand kon als ‘duplicaat’ worden weggelaten als er in dezelfde minuut een overgeslagen of onbeantwoorde herinnering was. Duplicaten worden nu alleen nog tussen de drankjes gezocht.",
+              "Het voorbeeld toont de periode van het hele bestand, ook als alle regels al in het logboek staan."
+            ]
+          },
+          {
+            "title": "Lichter logboek",
+            "points": [
+              "Het logboek bevat alleen nog drankjes. Overgeslagen of onbeantwoorde herinneringen blijven op het apparaat en gaan niet meer via iCloud.",
+              "De tellers ‘Overgeslagen · Zonder antwoord’ in Geschiedenis gelden per apparaat.",
+              "Antwoord je te laat ‘Ja’ op een herinnering die onbeantwoord bleef, dan wordt het drankje vastgelegd op het tijdstip van de vraag."
+            ]
+          }
+        ]
+      },
+      "2026.12.013": {
+        "groups": [
+          {
+            "title": "Overzichtelijkere instellingen",
+            "points": [
+              "De toelichtingen onder de onderdelen zijn weg op iPhone, iPad en Mac. De statussen (bijvoorbeeld de laatste iCloud-update) en de bevestigingen voor herstellen of verwijderen blijven. De uitleg staat in de Veelgestelde vragen en de Handleiding op de website.",
+              "Op iPhone en iPad staat ‘Wachtende meldingen’ nu onder Diagnose.",
+              "Na de eerste koppeling met iCloud blijven de kopie van het logboek en het overzicht van de samengevoegde logboeken 7 dagen zichtbaar."
+            ]
+          }
+        ]
+      },
       "2026.12.012": {
         "groups": [
           {

@@ -318,6 +318,37 @@
     "short": "{d}. {mon}",
     "shortRange": "{d1}.–{d2}. {mon}",
     "items": {
+      "2026.12.014": {
+        "groups": [
+          {
+            "title": "CSV-Import",
+            "points": [
+              "Behoben: Ein Getränk aus der Datei konnte als „Duplikat“ verworfen werden, wenn in derselben Minute eine übersprungene oder unbeantwortete Erinnerung lag. Duplikate werden jetzt nur noch unter den Getränken gesucht.",
+              "Die Vorschau zeigt den Zeitraum der ganzen Datei, auch wenn alle Zeilen schon im Tagebuch stehen."
+            ]
+          },
+          {
+            "title": "Schlankeres Tagebuch",
+            "points": [
+              "Das Tagebuch enthält nur noch Getränke. Übersprungene oder unbeantwortete Erinnerungen bleiben auf dem Gerät und laufen nicht mehr über iCloud.",
+              "Die Zähler „Übersprungen · Ohne Antwort“ im Verlauf gelten jeweils nur für das einzelne Gerät.",
+              "Antwortest du verspätet mit „Ja“ auf eine unbeantwortete Erinnerung, wird das Getränk zur Uhrzeit der Frage eingetragen."
+            ]
+          }
+        ]
+      },
+      "2026.12.013": {
+        "groups": [
+          {
+            "title": "Aufgeräumte Einstellungen",
+            "points": [
+              "Die Erläuterungen unter den Abschnitten sind auf iPhone, iPad und Mac entfernt. Geblieben sind die Statusangaben (zum Beispiel die letzte iCloud-Aktualisierung) und die Rückfragen vor dem Wiederherstellen oder Löschen. Die Erklärungen stehen in den häufigen Fragen und im Handbuch auf der Website.",
+              "Auf iPhone und iPad steht „Ausstehende Mitteilungen“ jetzt unter Diagnose.",
+              "Nach der ersten Verbindung mit iCloud bleiben die Kopie des Tagebuchs und die Übersicht der zusammengeführten Tagebücher 7 Tage lang sichtbar."
+            ]
+          }
+        ]
+      },
       "2026.12.012": {
         "groups": [
           {

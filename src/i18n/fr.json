@@ -318,6 +318,37 @@
     "short": "{d} {mon}",
     "shortRange": "{d1}–{d2} {mon}",
     "items": {
+      "2026.12.014": {
+        "groups": [
+          {
+            "title": "Import CSV",
+            "points": [
+              "Corrigé : une prise du fichier pouvait être écartée comme « doublon » si, dans la même minute, un rappel avait été passé ou était resté sans réponse. Les doublons ne sont désormais cherchés que parmi les prises.",
+              "L'aperçu affiche la période de tout le fichier, même quand toutes les lignes sont déjà dans le journal."
+            ]
+          },
+          {
+            "title": "Un journal plus léger",
+            "points": [
+              "Le journal ne contient que les prises. Les rappels passés ou sans réponse restent sur l'appareil et ne transitent plus par iCloud.",
+              "Les compteurs « Passés · Sans réponse » de l'Historique sont propres à chaque appareil.",
+              "Si tu réponds « Oui » en retard à un rappel resté sans réponse, la prise est enregistrée à l'heure de la question."
+            ]
+          }
+        ]
+      },
+      "2026.12.013": {
+        "groups": [
+          {
+            "title": "Réglages épurés",
+            "points": [
+              "Les notes explicatives sous les sections ont disparu sur iPhone, iPad et Mac. Restent les états (par exemple la dernière mise à jour iCloud) et les confirmations avant de rétablir ou de supprimer. Les explications se trouvent dans les Questions fréquentes et dans le Manuel du site.",
+              "Sur iPhone et iPad, « Notifications en attente » se trouve désormais dans Diagnostic.",
+              "Après la première connexion à iCloud, la copie du journal et le compte rendu des journaux fusionnés restent visibles pendant 7 jours."
+            ]
+          }
+        ]
+      },
       "2026.12.012": {
         "groups": [
           {
