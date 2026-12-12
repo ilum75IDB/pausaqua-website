@@ -233,8 +233,8 @@ def render_page(lang, t, langs, page="home"):
                  (f"{home_rel}#why", t["nav"]["why"], False),
                  (f"{home_rel}#pressure", t["nav"]["pressure"], False),
                  (f"{home_rel}#weight", t["nav"]["weight"], False),
-                 (f"{home_rel}faq/", t["nav"]["faq"], page == "faq"),
-                 (f"{home_rel}privacy/", t["nav"]["privacy"], page == "privacy")]
+                 (f"{home_rel}faq/", t["nav"]["faq"], page == "faq")]
+    # Privacy solo nel footer (dove c'è già il link), non nel menu in alto.
     nav = "\n".join(f'<li><a href="{h}"{" aria-current=\"page\"" if cur else ""}>{esc(label)}</a></li>'
                     for h, label, cur in nav_items)
 
