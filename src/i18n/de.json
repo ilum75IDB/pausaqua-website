@@ -16,6 +16,10 @@
     "sources": {
       "title": "Wissenschaftliche Quellen zu Wasser, Trinken und Gesundheit",
       "description": "Die Veröffentlichungen hinter den Gesundheitsinfos von PausAqua: Leitlinien von EFSA und WHO sowie Studien aus begutachteten Fachzeitschriften."
+    },
+    "releases": {
+      "title": "Neuigkeiten in PausAqua: die Hinweise zu jeder Version",
+      "description": "Was sich in jeder Version von PausAqua für iPhone, iPad, Apple Watch und Mac ändert: neue Funktionen und Korrekturen, die neueste zuerst."
     }
   },
   "ui": {
@@ -32,7 +36,8 @@
     "pressure": "Blutdruck",
     "weight": "Gewicht",
     "privacy": "Datenschutz",
-    "faq": "Fragen"
+    "faq": "Fragen",
+    "releases": "Neuigkeiten"
   },
   "hero": {
     "eyebrow": "Trink-Erinnerung · iPhone, iPad, Mac und Apple Watch",
@@ -264,6 +269,184 @@
   "sources": {
     "title": "Quellen",
     "lead": "Die Gesundheitsinformationen auf dieser Website beruhen auf diesen Veröffentlichungen: Leitlinien öffentlicher Stellen und Studien aus wissenschaftlichen Fachzeitschriften mit Peer-Review."
+  },
+  "releases": {
+    "title": "Neuigkeiten",
+    "lead": "Die Neuigkeiten jeder Version von PausAqua, die neueste zuerst. Jede Version erscheint gleichzeitig für iPhone, iPad, Apple Watch und Mac.",
+    "versions": "Versionen",
+    "latest": "Neueste",
+    "firstTestflight": "Erste Version auf TestFlight",
+    "build": "Build",
+    "more": "Frühere Versionen anzeigen",
+    "moreIndex": "Frühere Versionen …",
+    "moreChip": "Frühere …",
+    "months": [
+      "Januar",
+      "Februar",
+      "März",
+      "April",
+      "Mai",
+      "Juni",
+      "Juli",
+      "August",
+      "September",
+      "Oktober",
+      "November",
+      "Dezember"
+    ],
+    "monthsShort": [
+      "Jan.",
+      "Feb.",
+      "März",
+      "Apr.",
+      "Mai",
+      "Juni",
+      "Juli",
+      "Aug.",
+      "Sept.",
+      "Okt.",
+      "Nov.",
+      "Dez."
+    ],
+    "date": "{d}. {month} {y}",
+    "dateRange": "{d1}.–{d2}. {month} {y}",
+    "short": "{d}. {mon}",
+    "shortRange": "{d1}.–{d2}. {mon}",
+    "items": {
+      "2026.12.012": {
+        "groups": [
+          {
+            "title": "Tagesziel",
+            "points": [
+              "Jeder Tag im Verlauf wird mit dem Ziel bewertet, das an diesem Tag galt. Erhöhst du dein Ziel, bleiben bereits erreichte Tage erreicht.",
+              "Neu: „Zielverlauf“ in den Zieleinstellungen. Er zeigt die Zeiträume mit ihrem Wert und erlaubt, einen früheren Zeitraum hinzuzufügen, Werte und Daten zu korrigieren oder vergangene Zeiträume zu löschen.",
+              "Mit iCloud ist der Zielverlauf auf Mac, iPhone und iPad gleich.",
+              "„Alle meine Daten löschen“ löscht auch den Zielverlauf. „Standardwerte wiederherstellen“ behält ihn."
+            ]
+          },
+          {
+            "title": "Korrekturen",
+            "points": [
+              "Auf Englisch zeigte die Taste, die Blätter schließt, „End“ statt „Done“."
+            ]
+          }
+        ]
+      },
+      "2026.12.011": {
+        "groups": [
+          {
+            "title": "Über PausAqua",
+            "points": [
+              "Neuer Bildschirm „Über PausAqua“ mit Version, Ideengeber und Eigentümer, Links zur Website und zum Datenschutz in der Sprache der App und dem Hinweis, dass PausAqua kein Medizinprodukt ist.",
+              "„Support kontaktieren“ bereitet eine E-Mail an support@pausaqua.app mit Version, Gerät und System vor. Gibt es keine Mail-App, wird die Adresse kopiert.",
+              "Auf iPhone und iPad öffnet er sich unter Einstellungen → Allgemein, anstelle der Zeile „Version“. Auf dem Mac über das Menü PausAqua und das Fenster Einstellungen."
+            ]
+          }
+        ]
+      },
+      "2026.12.010": {
+        "groups": [
+          {
+            "title": "Apple Watch",
+            "points": [
+              "Antworten auf Mitteilungen an der Uhr sind zuverlässiger: Die Watch erhält dieselbe Korrektur, die 2026.12.009 für das iPhone gebracht hat."
+            ]
+          },
+          {
+            "title": "Diagnose",
+            "points": [
+              "Unter Einstellungen → Info → „Synchronisierungsdiagnose“ erscheinen jetzt auch die Aktualisierungen der Widgets. Bleibt ein Widget zurück, sieht man, wo die Aktualisierung stehen geblieben ist."
+            ]
+          },
+          {
+            "title": "Gut zu wissen",
+            "points": [
+              "Ein Getränk, das auf einem anderen Gerät eingetragen wird, während das iPhone gesperrt ist, erscheint in den Widgets von iPhone und iPad und in der Komplikation der Watch unter Umständen erst beim Öffnen der App. iOS entscheidet, wann sie im Hintergrund aktualisiert werden. Das Tagebuch stimmt dagegen immer."
+            ]
+          }
+        ]
+      },
+      "2026.12.009": {
+        "groups": [
+          {
+            "title": "Korrekturen",
+            "points": [
+              "Wenn du bei geschlossener App auf eine Mitteilung geantwortet hast (Ja, Noch nicht, Überspringen), konnte sich die App gleich danach beenden. Die Antwort wurde trotzdem gespeichert. Das passiert nicht mehr (Build 2).",
+              "Zuverlässigere Mac-Widgets nach einem Update der App."
+            ]
+          }
+        ]
+      },
+      "2026.12.008": {
+        "groups": [
+          {
+            "title": "iCloud-Synchronisierung",
+            "points": [
+              "Ein einziges Tagebuch auf Mac, iPhone und iPad, jetzt auch in den über TestFlight verteilten Versionen. Ein auf einem Gerät eingetragenes Getränk erscheint auf den anderen meist in wenigen Sekunden; auf dem Mac kann es bis zu einigen Minuten dauern."
+            ]
+          },
+          {
+            "title": "Mac-Widgets",
+            "points": [
+              "Bei manchen Installationen blieben die Schreibtisch-Widgets auf einem alten Wert stehen, obwohl die App die richtigen Daten hatte. Die App gibt die Zusammenfassung des Tages jetzt direkter an die Widgets weiter."
+            ]
+          }
+        ]
+      },
+      "2026.12.007": {
+        "intro": "Erste Testversion von PausAqua für iPhone, iPad, Apple Watch und Mac. PausAqua erinnert dich in regelmäßigen Abständen daran, aufzustehen und ein Glas Wasser zu trinken, fragt, ob du es getan hast, und führt ein Tagebuch darüber, wie viel du trinkst.",
+        "groups": [
+          {
+            "title": "Erinnerungen",
+            "points": [
+              "Eine Erinnerung alle 25 Minuten (änderbar), nur in dem Zeitraum und an den Tagen, die du wählst (Standard: 09:00–19:00, jeden Tag).",
+              "Nach 1 Minute kommt die Frage „Hast du getrunken?“: Ja mit der Glasgröße, Noch nicht (die Frage kommt nach 1 Minute wieder; beim dritten „Noch nicht“ wird die Erinnerung übersprungen) oder Überspringen. Du antwortest direkt in der Mitteilung.",
+              "Die nächste Erinnerung beginnt ab dem Moment deiner Antwort. Pause und Fortsetzen mit einem Tipp.",
+              "Tagesziel (standardmäßig 2 Liter) mit der Möglichkeit, die Erinnerungen bei erreichtem Ziel zu stoppen."
+            ]
+          },
+          {
+            "title": "Gläser und Getränke",
+            "points": [
+              "Eigene Größen in ml (Name, Menge, Symbol: Glas, Tasse, Trinkflasche, Flasche) in der Reihenfolge deiner Wahl. Die ersten beiden erscheinen als Tasten in der Mitteilung.",
+              "„+ Glas“, um jederzeit ein Getränk einzutragen.",
+              "Der Tropfen zeigt, wie viel du heute getrunken hast, in Millilitern oder Flüssigunzen."
+            ]
+          },
+          {
+            "title": "Heute und Verlauf",
+            "points": [
+              "Heute: Tropfen, nächste Erinnerung, offene Frage und Protokoll des Tages.",
+              "Verlauf nach Monat und Tag. Du kannst ein vergessenes Getränk hinzufügen, korrigieren oder löschen.",
+              "Export als CSV für einen Tag, mehrere Tage, einen Monat oder mehrere Monate. Import einer CSV mit Vorschau vor dem Speichern: Doppelte Einträge werden übersprungen."
+            ]
+          },
+          {
+            "title": "Auf all deinen Geräten",
+            "points": [
+              "iCloud: ein einziges Tagebuch auf Mac, iPhone und iPad, in wenigen Sekunden aktualisiert, auch bei gesperrtem iPhone. Auf dem Mac kommen die Getränke der anderen Geräte in weniger als einer Minute an, auch wenn die App in der Menüleiste geschlossen ist.",
+              "Apple Watch: Tropfen mit den ml von heute, „+ Glas“ für jede Größe und Antwort auf die Frage. Auf der Uhr eingetragene Getränke erreichen das iPhone auch bei geschlossener App. Komplikationen für das Zifferblatt.",
+              "iPad: Heute und Verlauf auf demselben Bildschirm, ohne Scrollen, im Quer- und Hochformat.",
+              "Mac: App in der Menüleiste mit den ml von heute; die Frage erscheint in einer Sprechblase unter dem Tropfen; Fenster Verlauf und Einstellungen; Start beim Hochfahren des Mac.",
+              "Widgets für iPhone, iPad und Mac (Heute, Tropfen, Übersicht) und für den Sperrbildschirm des iPhone."
+            ]
+          },
+          {
+            "title": "Sprachen und Darstellung",
+            "points": [
+              "10 Sprachen: Italienisch, Englisch (USA und Vereinigtes Königreich), Spanisch, Deutsch, Französisch, Portugiesisch (Portugal und Brasilien), Rumänisch, Niederländisch. Die Sprache lässt sich in der App ändern.",
+              "Helles oder dunkles Design oder wie das System."
+            ]
+          },
+          {
+            "title": "Datenschutz",
+            "points": [
+              "Kein Konto, keine Werbung, kein Tracking. Deine Daten bleiben auf deinen Geräten und in deinem iCloud."
+            ]
+          }
+        ]
+      }
+    }
   },
   "footer": {
     "tagline": "Eine Erinnerung, Wasser zu trinken und Pausen zu machen, auf iPhone, iPad, Mac und Apple Watch.",

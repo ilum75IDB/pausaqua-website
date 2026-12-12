@@ -16,6 +16,10 @@
     "sources": {
       "title": "Surse științifice despre apă, hidratare și sănătate",
       "description": "Publicațiile pe care se bazează informațiile despre sănătate din PausAqua: ghiduri EFSA și OMS și studii din reviste științifice cu evaluare inter pares."
+    },
+    "releases": {
+      "title": "Noutăți în PausAqua: notele fiecărei versiuni",
+      "description": "Ce se schimbă în fiecare versiune PausAqua pentru iPhone, iPad, Apple Watch și Mac: funcții noi și corecturi, de la cea mai recentă."
     }
   },
   "ui": {
@@ -32,7 +36,8 @@
     "pressure": "Tensiune",
     "weight": "Greutate",
     "privacy": "Confidențialitate",
-    "faq": "Întrebări"
+    "faq": "Întrebări",
+    "releases": "Noutăți"
   },
   "hero": {
     "eyebrow": "Memento pentru apă · iPhone, iPad, Mac și Apple Watch",
@@ -264,6 +269,184 @@
   "sources": {
     "title": "Surse",
     "lead": "Informațiile despre sănătate de pe acest site se bazează pe aceste publicații: ghiduri ale instituțiilor publice și studii apărute în reviste științifice evaluate de specialiști (peer review)."
+  },
+  "releases": {
+    "title": "Noutăți",
+    "lead": "Noutățile fiecărei versiuni PausAqua, de la cea mai recentă. Fiecare versiune apare în același timp pentru iPhone, iPad, Apple Watch și Mac.",
+    "versions": "Versiuni",
+    "latest": "Cea mai recentă",
+    "firstTestflight": "Prima versiune pe TestFlight",
+    "build": "build",
+    "more": "Vezi versiunile anterioare",
+    "moreIndex": "Versiuni anterioare…",
+    "moreChip": "Anterioare…",
+    "months": [
+      "ianuarie",
+      "februarie",
+      "martie",
+      "aprilie",
+      "mai",
+      "iunie",
+      "iulie",
+      "august",
+      "septembrie",
+      "octombrie",
+      "noiembrie",
+      "decembrie"
+    ],
+    "monthsShort": [
+      "ian.",
+      "feb.",
+      "mar.",
+      "apr.",
+      "mai",
+      "iun.",
+      "iul.",
+      "aug.",
+      "sept.",
+      "oct.",
+      "nov.",
+      "dec."
+    ],
+    "date": "{d} {month} {y}",
+    "dateRange": "{d1}–{d2} {month} {y}",
+    "short": "{d} {mon}",
+    "shortRange": "{d1}–{d2} {mon}",
+    "items": {
+      "2026.12.012": {
+        "groups": [
+          {
+            "title": "Obiectiv zilnic",
+            "points": [
+              "Fiecare zi din Istoric este evaluată cu obiectivul valabil în acea zi. Dacă îți mărești obiectivul, zilele deja atinse rămân atinse.",
+              "Nou: „Istoricul obiectivului” în setările obiectivului. Arată perioadele cu valoarea lor și îți permite să adaugi o perioadă anterioară, să corectezi valori și date sau să ștergi perioadele trecute.",
+              "Cu iCloud, istoricul obiectivului este același pe Mac, iPhone și iPad.",
+              "„Șterge toate datele mele” șterge și istoricul obiectivului. „Restabilește valorile implicite” îl păstrează."
+            ]
+          },
+          {
+            "title": "Corecturi",
+            "points": [
+              "În engleză, butonul care închide foile afișa „End” în loc de „Done”."
+            ]
+          }
+        ]
+      },
+      "2026.12.011": {
+        "groups": [
+          {
+            "title": "Despre PausAqua",
+            "points": [
+              "Ecran nou „Despre PausAqua” cu versiunea, autorul ideii și proprietarul, linkuri către site și către pagina de confidențialitate în limba aplicației și avertismentul că PausAqua nu este un dispozitiv medical.",
+              "„Scrie la asistență” pregătește un e-mail către support@pausaqua.app cu versiunea, dispozitivul și sistemul. Dacă nu există o aplicație de e-mail, copiază adresa.",
+              "Pe iPhone și iPad se deschide din Configurări → Generale, în locul rândului „Versiune”. Pe Mac, din meniul PausAqua și din fereastra Configurări."
+            ]
+          }
+        ]
+      },
+      "2026.12.010": {
+        "groups": [
+          {
+            "title": "Apple Watch",
+            "points": [
+              "Răspunsurile la notificări pe ceas sunt mai sigure: Watch primește aceeași corectură pe care 2026.12.009 a adus-o pe iPhone."
+            ]
+          },
+          {
+            "title": "Diagnosticare",
+            "points": [
+              "În Configurări → Informații → „Diagnosticarea sincronizării” apar și actualizările widgeturilor. Dacă un widget rămâne în urmă, se vede unde s-a oprit actualizarea."
+            ]
+          },
+          {
+            "title": "De știut",
+            "points": [
+              "O băutură înregistrată pe alt dispozitiv cât timp iPhone-ul este blocat poate apărea în widgeturile de pe iPhone și iPad și în complicația de pe Watch doar la deschiderea aplicației. iOS decide când le actualizează în fundal. Jurnalul, în schimb, este mereu corect."
+            ]
+          }
+        ]
+      },
+      "2026.12.009": {
+        "groups": [
+          {
+            "title": "Corecturi",
+            "points": [
+              "Dacă răspundeai la o notificare (Da, Încă nu, Omite) cu aplicația închisă, aplicația se putea închide imediat după. Răspunsul era totuși salvat. Acum nu se mai întâmplă (build 2).",
+              "Widgeturi pe Mac mai sigure după o actualizare a aplicației."
+            ]
+          }
+        ]
+      },
+      "2026.12.008": {
+        "groups": [
+          {
+            "title": "Sincronizare iCloud",
+            "points": [
+              "Un singur jurnal pe Mac, iPhone și iPad, acum și în versiunile distribuite prin TestFlight. O băutură înregistrată pe un dispozitiv apare de obicei pe celelalte în câteva secunde; pe Mac poate dura câteva minute."
+            ]
+          },
+          {
+            "title": "Widgeturi pe Mac",
+            "points": [
+              "La unele instalări, widgeturile de pe birou rămâneau blocate la o valoare veche, deși aplicația avea datele corecte. Acum aplicația transmite widgeturilor rezumatul zilei mai direct."
+            ]
+          }
+        ]
+      },
+      "2026.12.007": {
+        "intro": "Prima versiune de test a PausAqua pentru iPhone, iPad, Apple Watch și Mac. PausAqua îți amintește la intervale regulate să te ridici și să bei un pahar cu apă, te întreabă dacă ai făcut-o și ține un jurnal cu cât bei.",
+        "groups": [
+          {
+            "title": "Mementouri",
+            "points": [
+              "Un memento la fiecare 25 de minute (se poate schimba), doar în intervalul orar și în zilele pe care le alegi (implicit: 09:00–19:00, în fiecare zi).",
+              "După 1 minut vine întrebarea „Ai băut?”: Da, cu mărimea paharului, Încă nu (întrebarea revine după 1 minut; la al treilea „Încă nu”, mementoul este omis) sau Omite. Răspunzi direct din notificare.",
+              "Următorul memento pornește din momentul în care răspunzi. Pauză și reluare cu o atingere.",
+              "Obiectiv zilnic (implicit 2 litri), cu opțiunea de a opri mementourile când îl atingi."
+            ]
+          },
+          {
+            "title": "Pahare și băuturi",
+            "points": [
+              "Mărimi proprii în ml (nume, cantitate, pictogramă: pahar, cană, sticlă de apă, sticlă), în ordinea dorită. Primele două apar ca butoane în notificare.",
+              "„+ Pahar” pentru a înregistra o băutură oricând.",
+              "Picătura arată cât ai băut azi, în mililitri sau uncii lichide."
+            ]
+          },
+          {
+            "title": "Azi și Istoric",
+            "points": [
+              "Azi: picătura, următorul memento, întrebarea în așteptare și jurnalul zilei.",
+              "Istoric pe luni și pe zile. Poți adăuga o băutură uitată, o poți corecta sau șterge.",
+              "Exportă în CSV o zi, mai multe zile, o lună sau mai multe luni. Importă un CSV cu previzualizare înainte de salvare: dublurile sunt omise."
+            ]
+          },
+          {
+            "title": "Pe toate dispozitivele tale",
+            "points": [
+              "iCloud: un singur jurnal pe Mac, iPhone și iPad, actualizat în câteva secunde chiar și cu iPhone-ul blocat. Pe Mac, băuturile de pe celelalte dispozitive ajung în mai puțin de un minut, chiar și cu aplicația închisă în bara de meniu.",
+              "Apple Watch: picătura cu ml de azi, „+ Pahar” pentru fiecare mărime și răspuns la întrebare. Băuturile înregistrate pe ceas ajung pe iPhone chiar și cu aplicația închisă. Complicații pentru cadran.",
+              "iPad: Azi și Istoric pe același ecran, fără derulare, pe orizontală și pe verticală.",
+              "Mac: aplicație în bara de meniu cu ml de azi; întrebarea apare într-un balon sub picătură; ferestrele Istoric și Configurări; pornire la deschiderea Mac-ului.",
+              "Widgeturi pentru iPhone, iPad și Mac (Azi, Picătură, Rezumat) și pentru ecranul de blocare al iPhone-ului."
+            ]
+          },
+          {
+            "title": "Limbi și aspect",
+            "points": [
+              "10 limbi: italiană, engleză (SUA și Regatul Unit), spaniolă, germană, franceză, portugheză (Portugalia și Brazilia), română, olandeză. Limba se schimbă din aplicație.",
+              "Temă deschisă, întunecată sau ca sistemul."
+            ]
+          },
+          {
+            "title": "Confidențialitate",
+            "points": [
+              "Fără cont, fără reclame, fără urmărire. Datele rămân pe dispozitivele tale și în iCloud-ul tău."
+            ]
+          }
+        ]
+      }
+    }
   },
   "footer": {
     "tagline": "Un memento să bei apă și să faci pauze, pe iPhone, iPad, Mac și Apple Watch.",
