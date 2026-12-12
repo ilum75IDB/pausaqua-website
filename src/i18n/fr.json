@@ -508,6 +508,8 @@
           "Configuration initiale : début de la journée",
           "Configuration initiale : fin de la journée",
           "Configuration initiale : résumé",
+          "Configuration initiale : autorisation des notifications",
+          "Configuration initiale : rappels activés",
           "Configuration initiale dans la bulle sous la goutte"
         ]
       },

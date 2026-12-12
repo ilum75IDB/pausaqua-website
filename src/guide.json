@@ -29,6 +29,14 @@
         "name": "iphone-guida-riepilogo"
       },
       {
+        "device": "P",
+        "name": "iphone-guida-permesso"
+      },
+      {
+        "device": "P",
+        "name": "iphone-guida-attivi"
+      },
+      {
         "device": "M",
         "name": "mac-guida-fumetto"
       }

@@ -508,6 +508,8 @@
           "First setup: start of the day",
           "First setup: end of the day",
           "First setup: summary",
+          "First setup: notification permission",
+          "First setup: reminders on",
           "First setup in the bubble under the drop"
         ]
       },
