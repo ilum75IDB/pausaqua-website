@@ -1,0 +1,199 @@
+[
+  {
+    "id": "primi-passi",
+    "icon": "🚀",
+    "sections": [
+      "PDMW",
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-guida-lingua"
+      },
+      {
+        "device": "P",
+        "name": "iphone-guida-obiettivo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-guida-inizio"
+      },
+      {
+        "device": "P",
+        "name": "iphone-guida-fine"
+      },
+      {
+        "device": "P",
+        "name": "iphone-guida-riepilogo"
+      },
+      {
+        "device": "M",
+        "name": "mac-guida-fumetto"
+      }
+    ]
+  },
+  {
+    "id": "promemoria",
+    "icon": "⏰",
+    "sections": [
+      "PDMW",
+      "PDM",
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-domanda"
+      },
+      {
+        "device": "M",
+        "name": "mac-fumetto-domanda"
+      }
+    ]
+  },
+  {
+    "id": "bicchieri",
+    "icon": "🥛",
+    "sections": [
+      "PDM",
+      "PDMW"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-bicchieri"
+      }
+    ]
+  },
+  {
+    "id": "oggi-storico",
+    "icon": "📅",
+    "sections": [
+      "PDM",
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-oggi"
+      },
+      {
+        "device": "D",
+        "name": "ipad-oggi-storico"
+      }
+    ]
+  },
+  {
+    "id": "obiettivo",
+    "icon": "🎯",
+    "sections": [
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-obiettivo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-storico-obiettivo"
+      }
+    ]
+  },
+  {
+    "id": "esporta",
+    "icon": "📤",
+    "sections": [
+      "PDM",
+      "PDM",
+      "PDMW"
+    ],
+    "shots": [
+      {
+        "device": "M",
+        "name": "mac-importa"
+      }
+    ]
+  },
+  {
+    "id": "icloud",
+    "icon": "☁️",
+    "sections": [
+      "PDM",
+      "PDM",
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-icloud"
+      }
+    ]
+  },
+  {
+    "id": "watch",
+    "icon": "⌚️",
+    "sections": [
+      "W",
+      "W"
+    ],
+    "shots": [
+      {
+        "device": "W",
+        "name": "watch-oggi"
+      }
+    ]
+  },
+  {
+    "id": "mac",
+    "icon": "💻",
+    "sections": [
+      "M",
+      "M"
+    ],
+    "shots": [
+      {
+        "device": "M",
+        "name": "mac-pannello"
+      }
+    ]
+  },
+  {
+    "id": "widget",
+    "icon": "🧩",
+    "sections": [
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-widget"
+      }
+    ]
+  },
+  {
+    "id": "impostazioni",
+    "icon": "⚙️",
+    "sections": [
+      "PDM",
+      "PDM",
+      "PDM"
+    ],
+    "shots": []
+  },
+  {
+    "id": "aiuto",
+    "icon": "🛟",
+    "sections": [
+      "PDMW"
+    ],
+    "shots": []
+  }
+]

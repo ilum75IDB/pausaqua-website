@@ -20,6 +20,10 @@
     "releases": {
       "title": "What's New in PausAqua: release notes for every version",
       "description": "What changes in each version of PausAqua for iPhone, iPad, Apple Watch and Mac: new features and fixes, newest first."
+    },
+    "guide": {
+      "title": "PausAqua User Guide: how to use it on iPhone, iPad, Mac and Watch",
+      "description": "How to use PausAqua: first setup, reminders, glasses, History, daily goal, iCloud, Apple Watch, Mac and widgets, step by step."
     }
   },
   "ui": {
@@ -37,7 +41,8 @@
     "weight": "Weight",
     "privacy": "Privacy",
     "faq": "FAQ",
-    "releases": "What's New"
+    "releases": "What's New",
+    "guide": "User Guide"
   },
   "hero": {
     "eyebrow": "Water reminder · iPhone, iPad, Mac and Apple Watch",
@@ -447,6 +452,403 @@
         ]
       }
     }
+  },
+  "guide": {
+    "title": "User Guide",
+    "lead": "How to use PausAqua on iPhone, iPad, Mac and Apple Watch, from the first setup to iCloud sync. Pick a topic.",
+    "devices": {
+      "P": "iPhone",
+      "D": "iPad",
+      "M": "Mac",
+      "W": "Apple Watch"
+    },
+    "deviceLabel": "Device",
+    "prevShot": "Previous screen",
+    "nextShot": "Next screen",
+    "chapters": [
+      {
+        "title": "Getting started",
+        "intro": "Install PausAqua and answer four questions: your reminders are ready in a minute.",
+        "sections": [
+          {
+            "title": "Installing the app",
+            "text": [
+              "Download PausAqua from the App Store on iPhone, iPad or Mac. On Apple Watch the app comes with the iPhone app: if it doesn't appear, open it from the Watch app on your iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "First setup",
+            "text": [],
+            "steps": [
+              "Choose your language: your system language is already selected.",
+              "Choose your daily goal, for example 2 litres, or “None”.",
+              "Set when your day starts: the first reminder arrives at that time.",
+              "Set when it ends: reminders stop after that time.",
+              "Check the summary and tap “Start”. PausAqua asks for permission to send notifications."
+            ],
+            "after": [
+              "On Mac the setup appears in the bubble under the drop in the menu bar, with the extra option “Open at login”."
+            ]
+          },
+          {
+            "title": "If you said no to notifications",
+            "text": [
+              "PausAqua still works for logging your drinks by hand, but without reminders. To turn them back on: on iPhone and iPad, Settings → Notifications → PausAqua; on Mac, System Settings → Notifications → PausAqua.",
+              "You can run the setup again at any time from Settings → General → “Review initial setup”."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "First setup: language",
+          "First setup: choosing the goal",
+          "First setup: start of the day",
+          "First setup: end of the day",
+          "First setup: summary",
+          "First setup in the bubble under the drop"
+        ]
+      },
+      {
+        "title": "How reminders work",
+        "intro": "A reminder at regular intervals, then a question: did you drink?",
+        "sections": [
+          {
+            "title": "Reminder and question",
+            "text": [],
+            "steps": [
+              "Every 25 minutes you get the reminder “Get up, stretch your legs and drink a glass of water”.",
+              "1 minute later comes the question “Did you drink?”.",
+              "Answer from the notification: “Yes” with your glass size, “Not yet” (the question comes back after 1 minute) or “Skip”.",
+              "The next reminder starts from the moment you answer."
+            ],
+            "after": [
+              "On iPhone and iPad, touch and hold the notification to see the buttons. On Mac the question appears in a bubble under the drop; if you prefer, you can choose the macOS notification in Settings. With your iPhone locked, the question arrives on your Apple Watch."
+            ]
+          },
+          {
+            "title": "If you don't answer",
+            "text": [
+              "After the third “Not yet” the reminder is skipped. If you don't answer at all, the log shows “No response”; if you answer later, the entry is updated."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Pause",
+            "text": [
+              "To stop reminders for a while, tap “Pause” in Today or turn off “Reminders on” in Settings → General. “Resume” starts them again."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Hours, days and interval",
+            "text": [
+              "In Settings → Notifications choose the active days, the time window, how often the reminder comes, how long until the question and how many “Not yet” answers to allow. “Send test notification” sends a reminder after 5 seconds and the question after 15: answers to the test don't go into your log."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "“Did you drink?” notification with its buttons",
+          "Question bubble under the drop"
+        ]
+      },
+      {
+        "title": "Glasses and sizes",
+        "intro": "Your own sizes, from glass to water bottle: one tap to log what you drink.",
+        "sections": [
+          {
+            "title": "Sizes",
+            "text": [
+              "You start with “Glass 250 ml”, the default size (★). In Settings → Glasses you can add more, with a name, millilitres (50 to 2000) and an icon: glass, mug, water bottle or bottle.",
+              "Drag the sizes to change their order: the first two become the notification buttons (🔔)."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "+ Glass",
+            "text": [
+              "“+ Glass” logs a drink at any time. On iPhone and iPad a tap uses the default size and a long press lets you choose. On Mac there's the ⌄ arrow next to the button. On Apple Watch, scroll to see the other sizes.",
+              "If a question is pending, the drink counts as a “Yes” answer."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Settings → Glasses with your sizes"
+        ]
+      },
+      {
+        "title": "Today and History",
+        "intro": "How much you drank today and on past days, with every drink listed.",
+        "sections": [
+          {
+            "title": "Today",
+            "text": [
+              "The drop shows how much you've drunk today (in litres above one litre) and how much is left to your goal. Below it you'll find the reminder status, any pending question, with a “Yes” for each size, and the day's log."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "History",
+            "text": [
+              "History shows your days month by month, with the millilitres and a ✓ when you reached that day's goal. Tap a day to see the details.",
+              "On iPad, Today and History share one screen, with a calendar and the last 7 days. On Mac, History is a window: open it from the drop's panel."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Adding or correcting a drink",
+            "text": [],
+            "steps": [
+              "In History, tap ＋.",
+              "Choose the day, time and size (or “Other…” for any amount).",
+              "Save. If there's already an entry in the same minute, PausAqua tells you first."
+            ],
+            "after": [
+              "To edit or delete an entry: on iPhone and iPad tap it; on Mac click to edit it, right-click for “Edit” or “Delete”."
+            ]
+          }
+        ],
+        "shots": [
+          "Today with the drop and the log",
+          "Today and History on one screen"
+        ]
+      },
+      {
+        "title": "Daily goal",
+        "intro": "How much you want to drink each day, and how it changes over time.",
+        "sections": [
+          {
+            "title": "Setting the goal",
+            "text": [
+              "In Settings → General choose 1.5, 2 or 2.5 litres, a custom amount with − and +, or “None”. With “Stop reminders when goal is reached”, reminders stop until the next day."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Goal History",
+            "text": [
+              "Each day in History is judged against the goal that applied on that day: if you raise your goal, days you already reached stay reached. The new value applies from today.",
+              "“Goal History” shows each period with its value. If you used to have a different goal, tap “Add an Earlier Period” and enter the value and the date it applied until."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Goal settings",
+          "Goal History with two periods"
+        ]
+      },
+      {
+        "title": "Exporting and importing (CSV)",
+        "intro": "A copy of your log in a file you can open in a spreadsheet.",
+        "sections": [
+          {
+            "title": "Exporting",
+            "text": [
+              "In History, tap “Export” and choose one or more days, one month or several months. On iPhone and iPad, share the file (AirDrop, Files, Mail); on Mac, save it wherever you like."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Importing",
+            "text": [
+              "Tap “Import” and choose a CSV file. Before saving you see a preview: how many entries, how many millilitres, the duplicates (same date and time to the minute) that will be skipped and any new sizes that will be added. On Mac you can also drag the file onto the History window."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "The format",
+            "text": [
+              "Columns Data, Ora, Esito, Origine, Millilitri and Misura (date, time, result, source, millilitres, size), separated by semicolons. The file stays in Italian in every language, so it can be imported on any device."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Import preview"
+        ]
+      },
+      {
+        "title": "iCloud sync",
+        "intro": "The same log on Mac, iPhone and iPad.",
+        "sections": [
+          {
+            "title": "Turning it on",
+            "text": [
+              "Turn on “Sync with iCloud” in Settings → General on each device, with the same Apple Account. A drink logged on one device usually shows up on the others within seconds; on Mac it can take a few minutes. Apple Watch goes through your iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "The first connection",
+            "text": [
+              "Before connecting, PausAqua saves a copy of your log: on iPhone and iPad in Files → On My iPhone (or iPad) → PausAqua, on Mac in the Downloads folder. Then it merges the logs and removes duplicates."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Turning it off",
+            "text": [
+              "If you turn sync off you lose nothing: your log and settings stay on the device."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "If it doesn't work",
+            "text": [
+              "Check that you're signed in to iCloud and that iCloud is on for PausAqua: on iPhone and iPad, Settings → your name → iCloud; on Mac, System Settings → Apple Account → iCloud."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "“Sync with iCloud” in General"
+        ]
+      },
+      {
+        "title": "Apple Watch",
+        "intro": "Answer and log from your wrist, even with your iPhone in your pocket.",
+        "sections": [
+          {
+            "title": "The app on your watch",
+            "text": [
+              "The screen shows the drop with today's millilitres, any pending question with “Yes”, “Not yet” and “Skip”, and the button for your default size; scroll to find the other sizes. What you log reaches your iPhone even with the app closed."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Notifications and complications",
+            "text": [
+              "With your iPhone locked, questions arrive on your watch with buttons to answer. Add the PausAqua complication to your watch face to see today's millilitres and the next reminder. The look can be dark or light."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "The drop and the question on the watch"
+        ]
+      },
+      {
+        "title": "PausAqua on Mac",
+        "intro": "A drop in the menu bar, always one click away.",
+        "sections": [
+          {
+            "title": "Menu bar and panel",
+            "text": [
+              "The drop in the menu bar shows today's millilitres (with your goal too, if you choose that in Appearance). A “!” means a question is pending. Click the drop to open the panel with “+ Glass”, the question, today's log and the History and Settings buttons."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Windows, Dock and login",
+            "text": [
+              "History and Settings (⌘,) are regular windows. In Settings → General choose whether the Dock icon appears only with History open, always or never, and whether PausAqua opens at login. The PausAqua menu has “About PausAqua”."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "The drop's panel in the menu bar"
+        ]
+      },
+      {
+        "title": "Widgets",
+        "intro": "How much you've drunk, without opening the app.",
+        "sections": [
+          {
+            "title": "The widgets",
+            "text": [
+              "“Today” (medium and large) shows millilitres, goal, next reminder and today's drinks; the large one has “+ Glass”. “Drop” and “Summary” are small. On iPhone there are also Lock Screen widgets."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Adding them",
+            "text": [
+              "On iPhone and iPad, touch and hold an empty area of the Home Screen → Edit → Add Widget → PausAqua. On Mac, right-click the desktop → Edit Widgets → PausAqua.",
+              "A drink logged on another device while your iPhone is locked may only show up in the widgets when you open the app: iOS decides when to refresh them."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "“Today” widget on the Home Screen"
+        ]
+      },
+      {
+        "title": "More settings",
+        "intro": "Appearance, language, units and your data.",
+        "sections": [
+          {
+            "title": "Appearance, language and units",
+            "text": [
+              "In Settings → Appearance choose a light or dark theme or the same as your system, one of the 10 languages (or “Automatic”) and the unit: millilitres or fluid ounces."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Restoring and deleting",
+            "text": [
+              "“Restore Defaults” brings back the 09:00–19:00 window, every day, a reminder every 25 minutes, the question after 1 minute, at most 3 “Not yet” answers and the system appearance; your sizes and log stay.",
+              "“Delete All My Data” deletes your log and goal history once you type DELETE: export a copy first if you need one."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "About PausAqua",
+            "text": [
+              "In Settings → General → “About PausAqua” you'll find the version, the website, the privacy page and “Contact Support”."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": []
+      },
+      {
+        "title": "Need help?",
+        "intro": "Frequently asked questions, what's new and support.",
+        "sections": [
+          {
+            "title": "Where to find answers",
+            "text": [
+              "Read the FAQ and the What's New page to see what changes in each version. If something's wrong, write to {email} from the app (“Contact Support”): your version, device and system are already in the subject line."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": []
+      }
+    ]
   },
   "footer": {
     "tagline": "A reminder to drink water and take breaks, on iPhone, iPad, Mac and Apple Watch.",
