@@ -617,7 +617,12 @@
           "După un minut vine întrebarea „Ai băut?”",
           "Notificarea „Ai băut?” cu butoanele",
           "Configurări → Notificări: zile active, interval orar și ciclul mementourilor",
-          "Balonul întrebării sub picătură"
+          "Alerta „Pauză!” apare sus pe iPad, chiar și cu aplicația deschisă",
+          "Azi arată ora următorului memento și butonul „Pauză”",
+          "Configurări → Notificări: atinge ora de început ca s-o schimbi",
+          "Ora de sfârșit: după ea, niciun memento până a doua zi",
+          "Balonul întrebării sub picătură",
+          "Configurări → Notificări: zile, interval orar, ciclu și unde apare întrebarea"
         ]
       },
       {
@@ -636,7 +641,7 @@
           {
             "title": "+ Pahar",
             "text": [
-              "„+ Pahar” înregistrează o băutură oricând. Pe iPhone și iPad o atingere folosește mărimea implicită, o atingere lungă te lasă să alegi. Pe Mac e săgeata ⌄ de lângă buton. Pe Apple Watch derulează ca să vezi celelalte mărimi.",
+              "„+ Pahar” înregistrează o băutură oricând. Pe iPhone o atingere folosește mărimea implicită, o atingere lungă te lasă să alegi. Pe iPad, Azi are câte un buton pentru fiecare mărime, iar cea implicită e evidențiată. Pe Mac e săgeata ⌄ de lângă buton. Pe Apple Watch derulează ca să vezi celelalte mărimi.",
               "Dacă există o întrebare în așteptare, băutura contează ca răspuns „Da”."
             ],
             "steps": [],
@@ -647,7 +652,14 @@
           "Configurări → Pahare cu mărimile",
           "„Adaugă mărime”: nume, mililitri și pictogramă",
           "Mărimea nouă la sfârșitul listei",
-          "Apple Watch: derulând găsești toate mărimile"
+          "Configurări → Pahare cu mărimile",
+          "„Adaugă mărime”: nume, mililitri și pictogramă",
+          "Mărimea nouă la sfârșitul listei",
+          "Azi: mărimea nouă are propriul buton",
+          "Atinge ★ ca să faci implicită altă mărime",
+          "Azi: butonul evidențiat este noua mărime implicită",
+          "Apple Watch: derulând găsești toate mărimile",
+          "Configurări → Pahare: mărimile, cu ★ la cea implicită"
         ]
       },
       {
@@ -695,7 +707,9 @@
           "Alegerea orei",
           "„Editează băutura”, cu „Șterge băutura”",
           "Orizontal: Azi în stânga, Istoric în dreapta",
-          "Vertical: Azi sus, Istoric dedesubt"
+          "Vertical: Azi sus, Istoric dedesubt",
+          "Panoul picăturii: azi, întrebarea și jurnalul",
+          "Fereastra Istoric: zilele în stânga, jurnalul în dreapta"
         ]
       },
       {
@@ -727,7 +741,17 @@
           "Alegerea zilei în care se încheie perioada",
           "Perioada anterioară gata, cu rezultatul",
           "Istoricul obiectivului cu două perioade",
-          "„Modifică perioada”, cu „Șterge perioada”"
+          "„Modifică perioada”, cu „Șterge perioada”",
+          "Setările obiectivului",
+          "Istoricul obiectivului cu o singură perioadă",
+          "„Adaugă o perioadă anterioară”: obiectivul de atunci și data de sfârșit",
+          "Alegerea zilei în care se încheie perioada",
+          "Perioada anterioară gata, cu rezultatul",
+          "Istoricul obiectivului cu două perioade",
+          "„Modifică perioada”, cu „Șterge perioada”",
+          "Înainte: 10 decembrie (1,5 L) nu atinge obiectivul de 2 L, 11 din 13 zile",
+          "După perioada de 1,5 L până la 11 decembrie: 12 din 13 zile",
+          "Configurări → Generale: obiectivul și „Istoricul obiectivului”"
         ]
       },
       {
@@ -770,6 +794,21 @@
           "Alegerea fișierului în aplicația Fișiere",
           "Previzualizare înainte de import",
           "Import finalizat",
+          "„Exportă CSV” pe zile: atinge zilele în calendar",
+          "Exportul unei luni",
+          "Exportul mai multor luni",
+          "„Perioadă neîncheiată”: „Exportă oricum” sau „Anulează”",
+          "Fișierul gata de partajat",
+          "„Salvează în Fișiere”: alege dosarul",
+          "Import CSV din Istoric",
+          "Alegerea fișierului în aplicația Fișiere",
+          "Previzualizare înainte de import",
+          "Import finalizat",
+          "După import: Istoricul cu zilele și mărimile noi în Azi",
+          "„Exportă CSV” pe zile: fă clic pe zilele din calendar",
+          "Exportul unei luni",
+          "Exportul mai multor luni",
+          "„Importă CSV”: trage fișierul aici sau alege-l",
           "Previzualizarea importului"
         ]
       },
@@ -811,7 +850,9 @@
           }
         ],
         "shots": [
-          "„Sincronizează cu iCloud” în Generale"
+          "„Sincronizează cu iCloud” în Generale",
+          "iPad: „Sincronizează cu iCloud” activă, cu dispozitivele conectate și ultima actualizare",
+          "Configurări → Generale: secțiunea „Sincronizare iCloud”"
         ]
       },
       {
@@ -870,7 +911,10 @@
           }
         ],
         "shots": [
-          "Panoul picăturii în bara de meniu"
+          "Panoul picăturii în bara de meniu",
+          "Fereastra Istoric: zilele în stânga, jurnalul în dreapta",
+          "Configurări → Generale: „Deschide la pornirea Mac-ului”",
+          "Configurări → Aspect: „Afișează pictograma în Dock și meniuri”"
         ]
       },
       {
@@ -903,6 +947,12 @@
           "Widgetul „Azi”: cel mare are „+ Pahar”",
           "Widgetul „Picătură”",
           "Widgetul „Rezumat”",
+          "Widgeturile pe ecranul principal: „Picătură”, „Rezumat” și „Azi”",
+          "Ține apăsat pe un spațiu gol → Editează → Adaugă widget",
+          "Widgetul „Azi” mediu, cu băuturile de azi",
+          "Widgetul „Azi”: cel mare are „+ Pahar”",
+          "Widgetul „Picătură”",
+          "Widgetul „Rezumat”",
           "Apple Watch: ține apăsat pe cadran și atinge „Editează”",
           "Apple Watch: atinge un loc de complicație și alege PausAqua",
           "Apple Watch: complicația cu mililitrii de azi",
@@ -910,7 +960,8 @@
           "Apple Watch: pe un cadran cu un loc mare, atinge „Editează”",
           "Apple Watch: complicația dreptunghiulară mare, cu mililitrii de azi și următorul memento",
           "Apple Watch: complicația mare în locul de pe cadran",
-          "Apple Watch: cadranul cu bara spre obiectiv și următorul memento"
+          "Apple Watch: cadranul cu bara spre obiectiv și următorul memento",
+          "Widgeturile de pe desktopul Mac-ului"
         ]
       },
       {
@@ -951,13 +1002,20 @@
           "Engleza aleasă: fila Aspect se schimbă imediat, fără repornire",
           "Ecranul Azi în engleză",
           "Temă întunecată",
+          "Configurări → Generale: obiectiv, mementouri și notificări",
+          "Generale, jos: informații, configurarea inițială, resetarea și ștergerea datelor",
+          "Configurări → Aspect: limbă, temă și unitate de măsură",
+          "Temă întunecată",
           "Apple Watch: „Aspect” și „Diagnosticare” în partea de jos a aplicației, după mărimi",
           "Apple Watch: „Aspect” cu tema întunecată, cea implicită",
           "Apple Watch: același meniu cu tema luminoasă",
           "Apple Watch: pe un cadran cu un loc mare, atinge „Editează”",
           "Apple Watch: complicația dreptunghiulară mare, cu mililitrii de azi și următorul memento",
           "Apple Watch: complicația mare în locul de pe cadran",
-          "Apple Watch: cadranul cu bara spre obiectiv și următorul memento"
+          "Apple Watch: cadranul cu bara spre obiectiv și următorul memento",
+          "Configurări → Generale: obiectiv, mementouri, iCloud și notificări",
+          "Configurări → Aspect: limba, tema, pictograma din Dock și unitățile",
+          "„Despre PausAqua”: versiune, site, confidențialitate și asistență"
         ]
       },
       {

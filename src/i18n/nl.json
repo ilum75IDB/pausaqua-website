@@ -617,7 +617,12 @@
           "Een minuut later komt de vraag ‘Heb je gedronken?’",
           "Melding ‘Heb je gedronken?’ met de knoppen",
           "Instellingen → Meldingen: actieve dagen, tijdvenster en herinneringscyclus",
-          "Ballon met de vraag onder de druppel"
+          "De melding ‘Pauze!’ verschijnt boven op de iPad, ook als de app open is",
+          "Vandaag toont het tijdstip van de volgende herinnering en de knop ‘Pauze’",
+          "Instellingen → Meldingen: tik op de begintijd om die te wijzigen",
+          "De eindtijd: daarna geen herinneringen tot de volgende dag",
+          "Ballon met de vraag onder de druppel",
+          "Instellingen → Meldingen: dagen, tijdvak, cyclus en waar de vraag verschijnt"
         ]
       },
       {
@@ -636,7 +641,7 @@
           {
             "title": "+ Glas",
             "text": [
-              "‘+ Glas’ legt op elk moment een drankje vast. Op iPhone en iPad gebruikt een tik de standaardmaat en laat lang drukken je kiezen. Op de Mac staat de pijl ⌄ naast de knop. Op de Apple Watch scrol je naar de andere maten.",
+              "‘+ Glas’ legt op elk moment een drankje vast. Op de iPhone gebruikt een tik de standaardmaat en laat lang drukken je kiezen. Op de iPad heeft Vandaag een knop voor elke maat, met de standaardmaat gemarkeerd. Op de Mac staat de pijl ⌄ naast de knop. Op de Apple Watch scrol je naar de andere maten.",
               "Staat er een vraag open, dan telt het drankje als antwoord ‘Ja’."
             ],
             "steps": [],
@@ -647,7 +652,14 @@
           "Instellingen → Glazen met de maten",
           "‘Voeg maat toe’: naam, milliliters en pictogram",
           "De nieuwe maat onderaan de lijst",
-          "Apple Watch: scrollend vind je al je maten"
+          "Instellingen → Glazen met de maten",
+          "‘Voeg maat toe’: naam, milliliters en pictogram",
+          "De nieuwe maat onderaan de lijst",
+          "Vandaag: de nieuwe maat krijgt een eigen knop",
+          "Tik op ★ om een andere maat standaard te maken",
+          "Vandaag: de gemarkeerde knop is de nieuwe standaardmaat",
+          "Apple Watch: scrollend vind je al je maten",
+          "Instellingen → Glazen: de maten, met ★ bij de standaardmaat"
         ]
       },
       {
@@ -695,7 +707,9 @@
           "De tijd kiezen",
           "“Wijzig drankje”, met “Verwijder drankje”",
           "Liggend: Vandaag links, Geschiedenis rechts",
-          "Staand: Vandaag boven, Geschiedenis eronder"
+          "Staand: Vandaag boven, Geschiedenis eronder",
+          "Het druppelpaneel: vandaag, de vraag en het logboek",
+          "Het venster Geschiedenis: links de dagen, rechts het logboek"
         ]
       },
       {
@@ -727,7 +741,17 @@
           "De laatste dag van de periode kiezen",
           "Eerdere periode klaar, met het resultaat",
           "Doelgeschiedenis met twee periodes",
-          "‘Periode bewerken’, met ‘Verwijder periode’"
+          "‘Periode bewerken’, met ‘Verwijder periode’",
+          "Instellingen van het doel",
+          "Doelgeschiedenis met één periode",
+          "‘Eerdere periode toevoegen’: het doel van toen en de einddatum",
+          "De laatste dag van de periode kiezen",
+          "Eerdere periode klaar, met het resultaat",
+          "Doelgeschiedenis met twee periodes",
+          "‘Periode bewerken’, met ‘Verwijder periode’",
+          "Eerst: 10 december (1,5 L) haalt het doel van 2 L niet, 11 van 13 dagen",
+          "Na de periode van 1,5 L tot 11 december: 12 van 13 dagen",
+          "Instellingen → Algemeen: doel en ‘Doelgeschiedenis’"
         ]
       },
       {
@@ -770,6 +794,21 @@
           "Het bestand kiezen in de app Bestanden",
           "Voorbeeld vóór het importeren",
           "Importeren voltooid",
+          "‘Exporteer CSV’ per dag: tik op de dagen in de kalender",
+          "Een maand exporteren",
+          "Meerdere maanden exporteren",
+          "‘Periode niet voorbij’: ‘Exporteer toch’ of ‘Annuleer’",
+          "Het bestand klaar om te delen",
+          "‘Bewaar in Bestanden’: kies de map",
+          "CSV importeren vanuit Geschiedenis",
+          "Het bestand kiezen in de app Bestanden",
+          "Voorbeeld vóór het importeren",
+          "Importeren voltooid",
+          "Na het importeren: de Geschiedenis met je dagen en de nieuwe maten in Vandaag",
+          "‘Exporteer CSV’ per dag: klik op de dagen in de kalender",
+          "Een maand exporteren",
+          "Meerdere maanden exporteren",
+          "‘Importeer CSV’: sleep het bestand hierheen of kies het",
           "Voorbeeld van de import"
         ]
       },
@@ -811,7 +850,9 @@
           }
         ],
         "shots": [
-          "‘Synchroniseer met iCloud’ in Algemeen"
+          "‘Synchroniseer met iCloud’ in Algemeen",
+          "iPad: ‘Synchroniseer met iCloud’ aan, met de verbonden apparaten en de laatste update",
+          "Instellingen → Algemeen: het onderdeel ‘iCloud-synchronisatie’"
         ]
       },
       {
@@ -870,7 +911,10 @@
           }
         ],
         "shots": [
-          "Paneel van de druppel in de menubalk"
+          "Paneel van de druppel in de menubalk",
+          "Het venster Geschiedenis: links de dagen, rechts het logboek",
+          "Instellingen → Algemeen: ‘Open bij opstarten van Mac’",
+          "Instellingen → Weergave: ‘Toon symbool in Dock en menu's’"
         ]
       },
       {
@@ -903,6 +947,12 @@
           "Widget ‘Vandaag’: de grote heeft ‘+ Glas’",
           "Widget ‘Druppel’",
           "Widget ‘Overzicht’",
+          "De widgets op het beginscherm: ‘Druppel’, ‘Overzicht’ en ‘Vandaag’",
+          "Houd een lege plek ingedrukt → Wijzig → Voeg widget toe",
+          "Middelgrote widget ‘Vandaag’, met de drankjes van vandaag",
+          "Widget ‘Vandaag’: de grote heeft ‘+ Glas’",
+          "Widget ‘Druppel’",
+          "Widget ‘Overzicht’",
           "Apple Watch: houd je vinger op de wijzerplaat en tik op ‘Wijzig’",
           "Apple Watch: tik op een plek voor een complicatie en kies PausAqua",
           "Apple Watch: de complicatie met de milliliters van vandaag",
@@ -910,7 +960,8 @@
           "Apple Watch: tik op een wijzerplaat met een grote plek op ‘Wijzig’",
           "Apple Watch: de grote rechthoekige complicatie, met de milliliters van vandaag en de volgende herinnering",
           "Apple Watch: de grote complicatie op de plek van de wijzerplaat",
-          "Apple Watch: de wijzerplaat met de balk naar je doel en de volgende herinnering"
+          "Apple Watch: de wijzerplaat met de balk naar je doel en de volgende herinnering",
+          "De widgets op het bureaublad van de Mac"
         ]
       },
       {
@@ -951,13 +1002,20 @@
           "Engels gekozen: het tabblad Weergave verandert meteen, zonder herstart",
           "Het scherm Vandaag in het Engels",
           "Donker thema",
+          "Instellingen → Algemeen: doel, herinneringen en meldingen",
+          "Algemeen, onderaan: informatie, eerste instelling, herstellen en gegevens verwijderen",
+          "Instellingen → Weergave: taal, thema en eenheden",
+          "Donker thema",
           "Apple Watch: ‘Weergave’ en ‘Diagnose’ onderaan de app, na de maten",
           "Apple Watch: ‘Weergave’ met het donkere thema, de standaard",
           "Apple Watch: hetzelfde menu met het lichte thema",
           "Apple Watch: tik op een wijzerplaat met een grote plek op ‘Wijzig’",
           "Apple Watch: de grote rechthoekige complicatie, met de milliliters van vandaag en de volgende herinnering",
           "Apple Watch: de grote complicatie op de plek van de wijzerplaat",
-          "Apple Watch: de wijzerplaat met de balk naar je doel en de volgende herinnering"
+          "Apple Watch: de wijzerplaat met de balk naar je doel en de volgende herinnering",
+          "Instellingen → Algemeen: doel, herinneringen, iCloud en meldingen",
+          "Instellingen → Weergave: taal, thema, Dock-symbool en eenheden",
+          "‘Over PausAqua’: versie, website, privacy en ondersteuning"
         ]
       },
       {

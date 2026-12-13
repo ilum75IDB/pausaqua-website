@@ -125,8 +125,28 @@
         "name": "iphone-notifiche"
       },
       {
+        "device": "D",
+        "name": "ipad-avviso"
+      },
+      {
+        "device": "D",
+        "name": "ipad-prossimo-promemoria"
+      },
+      {
+        "device": "D",
+        "name": "ipad-notifiche-inizio"
+      },
+      {
+        "device": "D",
+        "name": "ipad-notifiche-fine"
+      },
+      {
         "device": "M",
         "name": "mac-fumetto-domanda"
+      },
+      {
+        "device": "M",
+        "name": "mac-notifiche"
       }
     ]
   },
@@ -151,8 +171,36 @@
         "name": "iphone-bicchieri-aggiunto"
       },
       {
+        "device": "D",
+        "name": "ipad-bicchieri"
+      },
+      {
+        "device": "D",
+        "name": "ipad-bicchiere-nuovo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-bicchieri-aggiunto"
+      },
+      {
+        "device": "D",
+        "name": "ipad-bicchieri-oggi"
+      },
+      {
+        "device": "D",
+        "name": "ipad-bicchiere-predefinito"
+      },
+      {
+        "device": "D",
+        "name": "ipad-bicchiere-predefinito-oggi"
+      },
+      {
         "device": "W",
         "name": "watch-misure"
+      },
+      {
+        "device": "M",
+        "name": "mac-bicchieri"
       }
     ]
   },
@@ -200,6 +248,14 @@
       {
         "device": "D",
         "name": "ipad-oggi-storico-verticale"
+      },
+      {
+        "device": "M",
+        "name": "mac-pannello"
+      },
+      {
+        "device": "M",
+        "name": "mac-storico"
       }
     ]
   },
@@ -238,6 +294,46 @@
       {
         "device": "P",
         "name": "iphone-modifica-periodo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-obiettivo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-storico-obiettivo-uno"
+      },
+      {
+        "device": "D",
+        "name": "ipad-periodo-precedente"
+      },
+      {
+        "device": "D",
+        "name": "ipad-periodo-precedente-data"
+      },
+      {
+        "device": "D",
+        "name": "ipad-periodo-precedente-pronto"
+      },
+      {
+        "device": "D",
+        "name": "ipad-storico-obiettivo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-modifica-periodo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-obiettivo-prima"
+      },
+      {
+        "device": "D",
+        "name": "ipad-obiettivo-dopo"
+      },
+      {
+        "device": "M",
+        "name": "mac-generali"
       }
     ]
   },
@@ -291,6 +387,66 @@
         "name": "iphone-importa-completata"
       },
       {
+        "device": "D",
+        "name": "ipad-esporta-giorni"
+      },
+      {
+        "device": "D",
+        "name": "ipad-esporta-mese"
+      },
+      {
+        "device": "D",
+        "name": "ipad-esporta-piu-mesi"
+      },
+      {
+        "device": "D",
+        "name": "ipad-esporta-non-terminato"
+      },
+      {
+        "device": "D",
+        "name": "ipad-esporta-condividi"
+      },
+      {
+        "device": "D",
+        "name": "ipad-esporta-salva"
+      },
+      {
+        "device": "D",
+        "name": "ipad-importa"
+      },
+      {
+        "device": "D",
+        "name": "ipad-importa-file"
+      },
+      {
+        "device": "D",
+        "name": "ipad-importa-anteprima"
+      },
+      {
+        "device": "D",
+        "name": "ipad-importa-completata"
+      },
+      {
+        "device": "D",
+        "name": "ipad-importa-risultato"
+      },
+      {
+        "device": "M",
+        "name": "mac-esporta-giorni"
+      },
+      {
+        "device": "M",
+        "name": "mac-esporta-mese"
+      },
+      {
+        "device": "M",
+        "name": "mac-esporta-piu-mesi"
+      },
+      {
+        "device": "M",
+        "name": "mac-importa-scegli"
+      },
+      {
         "device": "M",
         "name": "mac-importa"
       }
@@ -309,6 +465,14 @@
       {
         "device": "P",
         "name": "iphone-icloud"
+      },
+      {
+        "device": "D",
+        "name": "ipad-icloud"
+      },
+      {
+        "device": "M",
+        "name": "mac-generali"
       }
     ]
   },
@@ -365,6 +529,18 @@
       {
         "device": "M",
         "name": "mac-pannello"
+      },
+      {
+        "device": "M",
+        "name": "mac-storico"
+      },
+      {
+        "device": "M",
+        "name": "mac-generali"
+      },
+      {
+        "device": "M",
+        "name": "mac-aspetto"
       }
     ]
   },
@@ -401,6 +577,30 @@
         "name": "iphone-widget-scelta-riepilogo"
       },
       {
+        "device": "D",
+        "name": "ipad-widget"
+      },
+      {
+        "device": "D",
+        "name": "ipad-widget-menu"
+      },
+      {
+        "device": "D",
+        "name": "ipad-widget-scelta-oggi-medio"
+      },
+      {
+        "device": "D",
+        "name": "ipad-widget-scelta-oggi"
+      },
+      {
+        "device": "D",
+        "name": "ipad-widget-scelta-goccia"
+      },
+      {
+        "device": "D",
+        "name": "ipad-widget-scelta-riepilogo"
+      },
+      {
         "device": "W",
         "name": "watch-quadrante-modifica"
       },
@@ -431,6 +631,10 @@
       {
         "device": "W",
         "name": "watch-grande-quadrante"
+      },
+      {
+        "device": "M",
+        "name": "mac-widget"
       }
     ]
   },
@@ -468,6 +672,22 @@
         "name": "iphone-tema-scuro"
       },
       {
+        "device": "D",
+        "name": "ipad-generali"
+      },
+      {
+        "device": "D",
+        "name": "ipad-generali-fondo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-aspetto"
+      },
+      {
+        "device": "D",
+        "name": "ipad-tema-scuro"
+      },
+      {
         "device": "W",
         "name": "watch-aspetto-voce"
       },
@@ -494,6 +714,18 @@
       {
         "device": "W",
         "name": "watch-grande-quadrante"
+      },
+      {
+        "device": "M",
+        "name": "mac-generali"
+      },
+      {
+        "device": "M",
+        "name": "mac-aspetto"
+      },
+      {
+        "device": "M",
+        "name": "mac-informazioni"
       }
     ]
   },

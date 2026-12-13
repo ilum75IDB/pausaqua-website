@@ -617,7 +617,12 @@
           "Dopo un minuto arriva la domanda «Hai bevuto?»",
           "Notifica «Hai bevuto?» con i pulsanti",
           "Impostazioni → Notifiche: giorni attivi, fascia oraria e ciclo promemoria",
-          "Fumetto della domanda sotto la goccia"
+          "L'avviso «Pausa!» arriva in alto sull'iPad, anche con l'app aperta",
+          "Oggi mostra l'ora del prossimo promemoria e il pulsante «Pausa»",
+          "Impostazioni → Notifiche: tocca l'ora di inizio per cambiarla",
+          "L'ora di fine: dopo, nessun promemoria fino al giorno dopo",
+          "Fumetto della domanda sotto la goccia",
+          "Impostazioni → Notifiche: giorni, fascia oraria, ciclo e dove compare la domanda"
         ]
       },
       {
@@ -636,7 +641,7 @@
           {
             "title": "+ Bicchiere",
             "text": [
-              "«+ Bicchiere» registra una bevuta in qualsiasi momento. Su iPhone e iPad un tocco usa la misura predefinita, un tocco lungo ti fa scegliere. Sul Mac c'è la freccia ⌄ accanto al pulsante. Sull'Apple Watch scorri per vedere le altre misure.",
+              "«+ Bicchiere» registra una bevuta in qualsiasi momento. Su iPhone un tocco usa la misura predefinita, un tocco lungo ti fa scegliere. Su iPad, in Oggi, ogni misura ha il suo pulsante e quella predefinita è evidenziata. Sul Mac c'è la freccia ⌄ accanto al pulsante. Sull'Apple Watch scorri per vedere le altre misure.",
               "Se c'è una domanda in sospeso, la bevuta vale come risposta «Sì»."
             ],
             "steps": [],
@@ -647,7 +652,14 @@
           "Impostazioni → Bicchieri con le misure",
           "«Aggiungi misura»: nome, millilitri e icona",
           "La misura nuova in fondo all'elenco",
-          "Apple Watch: scorrendo trovi tutte le misure"
+          "Impostazioni → Bicchieri con le misure",
+          "«Aggiungi misura»: nome, millilitri e icona",
+          "La misura nuova in fondo all'elenco",
+          "Oggi: la misura nuova ha il suo pulsante",
+          "Tocca ★ per rendere predefinita un'altra misura",
+          "Oggi: il pulsante evidenziato è la nuova misura predefinita",
+          "Apple Watch: scorrendo trovi tutte le misure",
+          "Impostazioni → Bicchieri: le misure, con ★ sulla predefinita"
         ]
       },
       {
@@ -695,7 +707,9 @@
           "Scelta dell'ora",
           "«Modifica bevuta», con «Elimina bevuta»",
           "In orizzontale: Oggi a sinistra, Storico a destra",
-          "In verticale: Oggi in alto, Storico sotto"
+          "In verticale: Oggi in alto, Storico sotto",
+          "Il pannello della goccia: oggi, la domanda e il registro",
+          "La finestra Storico: i giorni a sinistra, il registro a destra"
         ]
       },
       {
@@ -727,7 +741,17 @@
           "Scelta del giorno in cui finisce il periodo",
           "Periodo precedente pronto, con il risultato",
           "Storico dell'obiettivo con due periodi",
-          "«Modifica periodo», con «Elimina periodo»"
+          "«Modifica periodo», con «Elimina periodo»",
+          "Scheda dell'obiettivo",
+          "Storico dell'obiettivo con un solo periodo",
+          "«Aggiungi un periodo precedente»: obiettivo di allora e data di fine",
+          "Scelta del giorno in cui finisce il periodo",
+          "Periodo precedente pronto, con il risultato",
+          "Storico dell'obiettivo con due periodi",
+          "«Modifica periodo», con «Elimina periodo»",
+          "Prima: il 10 dicembre (1,5 L) non raggiunge l'obiettivo di 2 L, 11 giorni su 13",
+          "Dopo il periodo da 1,5 L fino all'11 dicembre: 12 giorni su 13",
+          "Impostazioni → Generali: obiettivo e «Storico dell'obiettivo»"
         ]
       },
       {
@@ -770,6 +794,21 @@
           "Scelta del file nell'app File",
           "Anteprima prima di importare",
           "Importazione completata",
+          "«Esporta CSV» per giorni: tocca i giorni nel calendario",
+          "Esportazione di un mese",
+          "Esportazione di più mesi",
+          "«Periodo non terminato»: «Esporta comunque» o «Annulla»",
+          "Il file pronto da condividere",
+          "«Salva su File»: scegli la cartella",
+          "Importa CSV dallo Storico",
+          "Scelta del file nell'app File",
+          "Anteprima prima di importare",
+          "Importazione completata",
+          "Dopo l'importazione: lo Storico con i giorni e le nuove misure in Oggi",
+          "«Esporta CSV» per giorni: clic sui giorni nel calendario",
+          "Esportazione di un mese",
+          "Esportazione di più mesi",
+          "«Importa CSV»: trascina qui il file o sceglilo",
           "Anteprima dell'importazione"
         ]
       },
@@ -811,7 +850,9 @@
           }
         ],
         "shots": [
-          "Sezione «Sincronizza con iCloud» in Generali"
+          "Sezione «Sincronizza con iCloud» in Generali",
+          "iPad: «Sincronizza con iCloud» attiva, con i dispositivi collegati e l'ultimo aggiornamento",
+          "Impostazioni → Generali: la sezione «Sincronizzazione iCloud»"
         ]
       },
       {
@@ -870,7 +911,10 @@
           }
         ],
         "shots": [
-          "Pannello della goccia nella barra dei menu"
+          "Pannello della goccia nella barra dei menu",
+          "La finestra Storico: i giorni a sinistra, il registro a destra",
+          "Impostazioni → Generali: «Apri all'avvio del Mac»",
+          "Impostazioni → Aspetto: «Mostra icona nel Dock e menu»"
         ]
       },
       {
@@ -903,6 +947,12 @@
           "Widget «Oggi»: il grande ha «+ Bicchiere»",
           "Widget «Goccia»",
           "Widget «Riepilogo»",
+          "I widget nella schermata Home: «Goccia», «Riepilogo» e «Oggi»",
+          "Tieni premuto su uno spazio vuoto → Modifica → Aggiungi widget",
+          "Widget «Oggi» medio, con le bevute di oggi",
+          "Widget «Oggi»: il grande ha «+ Bicchiere»",
+          "Widget «Goccia»",
+          "Widget «Riepilogo»",
           "Apple Watch: tieni premuto il quadrante e tocca «Modifica»",
           "Apple Watch: tocca uno spazio delle complicazioni e scegli PausAqua",
           "Apple Watch: la complicazione con i millilitri di oggi",
@@ -910,7 +960,8 @@
           "Apple Watch: su un quadrante con uno spazio grande tocca «Modifica»",
           "Apple Watch: la complicazione rettangolare grande, con i millilitri di oggi e il prossimo avviso",
           "Apple Watch: la complicazione grande nello spazio del quadrante",
-          "Apple Watch: il quadrante con la barra verso l'obiettivo e il prossimo avviso"
+          "Apple Watch: il quadrante con la barra verso l'obiettivo e il prossimo avviso",
+          "I widget sulla scrivania del Mac"
         ]
       },
       {
@@ -951,13 +1002,20 @@
           "Lingua inglese: la scheda Aspetto cambia subito, senza riavviare",
           "La schermata Oggi in inglese",
           "Tema scuro",
+          "Impostazioni → Generali: obiettivo, promemoria e notifiche",
+          "Generali, in fondo: informazioni, configurazione iniziale, ripristino ed eliminazione dei dati",
+          "Impostazioni → Aspetto: lingua, tema e unità di misura",
+          "Tema scuro",
           "Apple Watch: «Aspetto» e «Diagnostica» in fondo all'app, dopo le misure",
           "Apple Watch: «Aspetto» con il tema scuro, il predefinito",
           "Apple Watch: lo stesso menu con il tema chiaro",
           "Apple Watch: su un quadrante con uno spazio grande tocca «Modifica»",
           "Apple Watch: la complicazione rettangolare grande, con i millilitri di oggi e il prossimo avviso",
           "Apple Watch: la complicazione grande nello spazio del quadrante",
-          "Apple Watch: il quadrante con la barra verso l'obiettivo e il prossimo avviso"
+          "Apple Watch: il quadrante con la barra verso l'obiettivo e il prossimo avviso",
+          "Impostazioni → Generali: obiettivo, promemoria, iCloud e notifiche",
+          "Impostazioni → Aspetto: lingua, tema, icona nel Dock e unità di misura",
+          "«Informazioni su PausAqua»: versione, sito, privacy e supporto"
         ]
       },
       {

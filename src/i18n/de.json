@@ -617,7 +617,12 @@
           "Eine Minute später kommt die Frage „Hast du getrunken?“",
           "Mitteilung „Hast du getrunken?“ mit den Tasten",
           "Einstellungen → Mitteilungen: aktive Tage, Zeitfenster und Erinnerungszyklus",
-          "Sprechblase der Frage unter dem Tropfen"
+          "Der Hinweis „Pause!“ erscheint oben auf dem iPad, auch bei geöffneter App",
+          "Heute zeigt die Uhrzeit der nächsten Erinnerung und die Taste „Pause“",
+          "Einstellungen → Mitteilungen: Tippe auf die Startzeit, um sie zu ändern",
+          "Die Endzeit: danach keine Erinnerungen bis zum nächsten Tag",
+          "Sprechblase der Frage unter dem Tropfen",
+          "Einstellungen → Mitteilungen: Tage, Zeitfenster, Zyklus und wo die Frage erscheint"
         ]
       },
       {
@@ -636,7 +641,7 @@
           {
             "title": "+ Glas",
             "text": [
-              "„+ Glas“ trägt jederzeit ein Getränk ein. Auf iPhone und iPad nimmt ein Tipp die Standardgröße, langes Drücken lässt dich wählen. Auf dem Mac gibt es den Pfeil ⌄ neben der Taste. Auf der Apple Watch scrollst du zu den anderen Größen.",
+              "„+ Glas“ trägt jederzeit ein Getränk ein. Auf dem iPhone nimmt ein Tipp die Standardgröße, langes Drücken lässt dich wählen. Auf dem iPad hat in „Heute“ jede Größe ihre eigene Taste, die Standardgröße ist hervorgehoben. Auf dem Mac gibt es den Pfeil ⌄ neben der Taste. Auf der Apple Watch scrollst du zu den anderen Größen.",
               "Ist eine Frage offen, zählt das Getränk als Antwort „Ja“."
             ],
             "steps": [],
@@ -647,7 +652,14 @@
           "Einstellungen → Gläser mit den Größen",
           "„Größe hinzufügen“: Name, Milliliter und Symbol",
           "Die neue Größe am Ende der Liste",
-          "Apple Watch: beim Scrollen findest du alle Größen"
+          "Einstellungen → Gläser mit den Größen",
+          "„Größe hinzufügen“: Name, Milliliter und Symbol",
+          "Die neue Größe am Ende der Liste",
+          "Heute: Die neue Größe hat eine eigene Taste",
+          "Tippe auf ★, um eine andere Größe zum Standard zu machen",
+          "Heute: Die hervorgehobene Taste ist die neue Standardgröße",
+          "Apple Watch: beim Scrollen findest du alle Größen",
+          "Einstellungen → Gläser: die Größen, mit ★ bei der Standardgröße"
         ]
       },
       {
@@ -695,7 +707,9 @@
           "Uhrzeit wählen",
           "„Getränk bearbeiten“ mit „Getränk löschen“",
           "Querformat: Heute links, Verlauf rechts",
-          "Hochformat: Heute oben, Verlauf darunter"
+          "Hochformat: Heute oben, Verlauf darunter",
+          "Das Tropfen-Panel: heute, die Frage und das Protokoll",
+          "Das Fenster Verlauf: links die Tage, rechts das Protokoll"
         ]
       },
       {
@@ -727,7 +741,17 @@
           "Den letzten Tag des Zeitraums wählen",
           "Früherer Zeitraum fertig, mit dem Ergebnis",
           "Zielverlauf mit zwei Zeiträumen",
-          "„Zeitraum bearbeiten“ mit „Zeitraum löschen“"
+          "„Zeitraum bearbeiten“ mit „Zeitraum löschen“",
+          "Zieleinstellungen",
+          "Zielverlauf mit nur einem Zeitraum",
+          "„Früheren Zeitraum hinzufügen“: damaliges Ziel und Enddatum",
+          "Den letzten Tag des Zeitraums wählen",
+          "Früherer Zeitraum fertig, mit dem Ergebnis",
+          "Zielverlauf mit zwei Zeiträumen",
+          "„Zeitraum bearbeiten“ mit „Zeitraum löschen“",
+          "Vorher: Der 10. Dezember (1,5 L) verfehlt das Ziel von 2 L, 11 von 13 Tagen",
+          "Nach dem Zeitraum mit 1,5 L bis 11. Dezember: 12 von 13 Tagen",
+          "Einstellungen → Allgemein: Ziel und „Zielverlauf“"
         ]
       },
       {
@@ -770,6 +794,21 @@
           "Datei in der App „Dateien“ wählen",
           "Vorschau vor dem Import",
           "Import abgeschlossen",
+          "„CSV exportieren“ nach Tagen: tippe die Tage im Kalender an",
+          "Einen Monat exportieren",
+          "Mehrere Monate exportieren",
+          "„Zeitraum nicht beendet“: „Trotzdem exportieren“ oder „Abbrechen“",
+          "Die Datei, bereit zum Teilen",
+          "„In Dateien sichern“: Ordner wählen",
+          "CSV-Import aus dem Verlauf",
+          "Datei in der App „Dateien“ wählen",
+          "Vorschau vor dem Import",
+          "Import abgeschlossen",
+          "Nach dem Import: der Verlauf mit den Tagen und die neuen Größen in Heute",
+          "„CSV exportieren“ nach Tagen: Klicke auf die Tage im Kalender",
+          "Einen Monat exportieren",
+          "Mehrere Monate exportieren",
+          "„CSV importieren“: Datei hierher ziehen oder auswählen",
           "Vorschau des Imports"
         ]
       },
@@ -811,7 +850,9 @@
           }
         ],
         "shots": [
-          "„Mit iCloud synchronisieren“ in Allgemein"
+          "„Mit iCloud synchronisieren“ in Allgemein",
+          "iPad: „Mit iCloud synchronisieren“ aktiv, mit den verbundenen Geräten und der letzten Aktualisierung",
+          "Einstellungen → Allgemein: der Bereich „iCloud-Synchronisierung“"
         ]
       },
       {
@@ -870,7 +911,10 @@
           }
         ],
         "shots": [
-          "Feld des Tropfens in der Menüleiste"
+          "Feld des Tropfens in der Menüleiste",
+          "Das Fenster Verlauf: links die Tage, rechts das Protokoll",
+          "Einstellungen → Allgemein: „Bei der Anmeldung öffnen“",
+          "Einstellungen → Darstellung: „Symbol im Dock und Menü zeigen“"
         ]
       },
       {
@@ -903,6 +947,12 @@
           "Widget „Heute“: Das große hat „+ Glas“",
           "Widget „Tropfen“",
           "Widget „Übersicht“",
+          "Die Widgets auf dem Home-Bildschirm: „Tropfen“, „Übersicht“ und „Heute“",
+          "Leere Stelle gedrückt halten → Bearbeiten → Widget hinzufügen",
+          "Mittleres Widget „Heute“ mit den heutigen Getränken",
+          "Widget „Heute“: Das große hat „+ Glas“",
+          "Widget „Tropfen“",
+          "Widget „Übersicht“",
           "Apple Watch: Finger auf das Zifferblatt legen und „Bearbeiten“ tippen",
           "Apple Watch: auf einen Komplikationsplatz tippen und PausAqua wählen",
           "Apple Watch: die Komplikation mit den Millilitern von heute",
@@ -910,7 +960,8 @@
           "Apple Watch: Auf einem Zifferblatt mit großem Platz „Bearbeiten“ tippen",
           "Apple Watch: die große rechteckige Komplikation mit den Millilitern von heute und der nächsten Erinnerung",
           "Apple Watch: die große Komplikation im Platz des Zifferblatts",
-          "Apple Watch: das Zifferblatt mit dem Balken zum Ziel und der nächsten Erinnerung"
+          "Apple Watch: das Zifferblatt mit dem Balken zum Ziel und der nächsten Erinnerung",
+          "Die Widgets auf dem Mac-Schreibtisch"
         ]
       },
       {
@@ -951,13 +1002,20 @@
           "Englisch gewählt: Der Tab Darstellung wechselt sofort, ohne Neustart",
           "Der Bildschirm Heute auf Englisch",
           "Dunkles Design",
+          "Einstellungen → Allgemein: Ziel, Erinnerungen und Mitteilungen",
+          "Allgemein, ganz unten: Informationen, Ersteinrichtung, Zurücksetzen und Löschen der Daten",
+          "Einstellungen → Darstellung: Sprache, Design und Maßeinheit",
+          "Dunkles Design",
           "Apple Watch: „Darstellung“ und „Diagnose“ unten in der App, nach den Größen",
           "Apple Watch: „Darstellung“ mit dem dunklen Design, dem Standard",
           "Apple Watch: dasselbe Menü mit hellem Design",
           "Apple Watch: Auf einem Zifferblatt mit großem Platz „Bearbeiten“ tippen",
           "Apple Watch: die große rechteckige Komplikation mit den Millilitern von heute und der nächsten Erinnerung",
           "Apple Watch: die große Komplikation im Platz des Zifferblatts",
-          "Apple Watch: das Zifferblatt mit dem Balken zum Ziel und der nächsten Erinnerung"
+          "Apple Watch: das Zifferblatt mit dem Balken zum Ziel und der nächsten Erinnerung",
+          "Einstellungen → Allgemein: Ziel, Erinnerungen, iCloud und Mitteilungen",
+          "Einstellungen → Darstellung: Sprache, Design, Dock-Symbol und Einheiten",
+          "„Über PausAqua“: Version, Website, Datenschutz und Support"
         ]
       },
       {

@@ -617,7 +617,12 @@
           "A minute later, the “Did you drink?” question arrives",
           "“Did you drink?” notification with its buttons",
           "Settings → Notifications: active days, active hours and reminder cycle",
-          "Question bubble under the drop"
+          "The “Break time!” alert appears at the top of the iPad, even with the app open",
+          "Today shows the time of the next reminder and the “Pause” button",
+          "Settings → Notifications: tap the start time to change it",
+          "The end time: after it, no reminders until the next day",
+          "Question bubble under the drop",
+          "Settings → Notifications: days, time range, cycle and where the question appears"
         ]
       },
       {
@@ -636,7 +641,7 @@
           {
             "title": "+ Glass",
             "text": [
-              "“+ Glass” logs a drink at any time. On iPhone and iPad a tap uses the default size and a long press lets you choose. On Mac there's the ⌄ arrow next to the button. On Apple Watch, scroll to see the other sizes.",
+              "“+ Glass” logs a drink at any time. On iPhone a tap uses the default size and a long press lets you choose. On iPad, Today shows a button for each size, with the default one highlighted. On Mac there's the ⌄ arrow next to the button. On Apple Watch, scroll to see the other sizes.",
               "If a question is pending, the drink counts as a “Yes” answer."
             ],
             "steps": [],
@@ -647,7 +652,14 @@
           "Settings → Glasses with your sizes",
           "“Add Size”: name, milliliters and icon",
           "The new size at the end of the list",
-          "Apple Watch: scroll to see all your sizes"
+          "Settings → Glasses with your sizes",
+          "“Add Size”: name, milliliters and icon",
+          "The new size at the end of the list",
+          "Today: the new size gets its own button",
+          "Tap ★ to make another size the default",
+          "Today: the highlighted button is the new default size",
+          "Apple Watch: scroll to see all your sizes",
+          "Settings → Glasses: your sizes, with ★ on the default one"
         ]
       },
       {
@@ -695,7 +707,9 @@
           "Choosing the time",
           "“Edit Drink”, with “Delete Drink”",
           "Landscape: Today on the left, History on the right",
-          "Portrait: Today at the top, History below"
+          "Portrait: Today at the top, History below",
+          "The drop panel: today, the question and the log",
+          "The History window: days on the left, the log on the right"
         ]
       },
       {
@@ -727,7 +741,17 @@
           "Choosing the day the period ends",
           "Earlier period ready, with the result",
           "Goal History with two periods",
-          "“Edit Period”, with “Delete Period”"
+          "“Edit Period”, with “Delete Period”",
+          "Goal settings",
+          "Goal History with a single period",
+          "“Add an Earlier Period”: the goal back then and the end date",
+          "Choosing the day the period ends",
+          "Earlier period ready, with the result",
+          "Goal History with two periods",
+          "“Edit Period”, with “Delete Period”",
+          "Before: 10 December (1.5 L) misses the 2 L goal, 11 of 13 days",
+          "After the 1.5 L period up to 11 December: 12 of 13 days",
+          "Settings → General: goal and “Goal History”"
         ]
       },
       {
@@ -770,6 +794,21 @@
           "Choosing the file in the Files app",
           "Preview before importing",
           "Import complete",
+          "“Export CSV” by days: tap the days in the calendar",
+          "Exporting a month",
+          "Exporting multiple months",
+          "“Period Not Over”: “Export Anyway” or “Cancel”",
+          "The file ready to share",
+          "“Save to Files”: choose the folder",
+          "Import CSV from History",
+          "Choosing the file in the Files app",
+          "Preview before importing",
+          "Import complete",
+          "After importing: History with your days and the new sizes in Today",
+          "“Export CSV” by days: click the days in the calendar",
+          "Exporting a month",
+          "Exporting multiple months",
+          "“Import CSV”: drag the file here or choose it",
           "Import preview"
         ]
       },
@@ -811,7 +850,9 @@
           }
         ],
         "shots": [
-          "“Sync with iCloud” in General"
+          "“Sync with iCloud” in General",
+          "iPad: “Sync with iCloud” on, with the connected devices and the last update",
+          "Settings → General: the “iCloud Sync” section"
         ]
       },
       {
@@ -870,7 +911,10 @@
           }
         ],
         "shots": [
-          "The drop's panel in the menu bar"
+          "The drop's panel in the menu bar",
+          "The History window: days on the left, the log on the right",
+          "Settings → General: “Open at Login”",
+          "Settings → Appearance: “Show Icon in Dock and Menu”"
         ]
       },
       {
@@ -903,6 +947,12 @@
           "“Today” widget: the large one has “+ Glass”",
           "“Drop” widget",
           "“Summary” widget",
+          "The widgets on the Home Screen: “Drop”, “Summary” and “Today”",
+          "Touch and hold an empty area → Edit → Add Widget",
+          "Medium “Today” widget, with today's drinks",
+          "“Today” widget: the large one has “+ Glass”",
+          "“Drop” widget",
+          "“Summary” widget",
           "Apple Watch: touch and hold the watch face and tap “Edit”",
           "Apple Watch: tap a complication slot and choose PausAqua",
           "Apple Watch: the complication with today's milliliters",
@@ -910,7 +960,8 @@
           "Apple Watch: on a watch face with a large slot, tap “Edit”",
           "Apple Watch: the large rectangular complication, with today's milliliters and the next reminder",
           "Apple Watch: the large complication in the watch face slot",
-          "Apple Watch: the watch face with the bar towards your goal and the next reminder"
+          "Apple Watch: the watch face with the bar towards your goal and the next reminder",
+          "The widgets on the Mac desktop"
         ]
       },
       {
@@ -951,13 +1002,20 @@
           "English selected: the Appearance tab changes right away, with no restart",
           "The Today screen in English",
           "Dark theme",
+          "Settings → General: goal, reminders and notifications",
+          "General, at the bottom: information, first setup, reset and data deletion",
+          "Settings → Appearance: language, theme and units",
+          "Dark theme",
           "Apple Watch: “Appearance” and “Diagnostics” at the bottom of the app, after the sizes",
           "Apple Watch: “Appearance” with the dark theme, the default",
           "Apple Watch: the same menu with the light theme",
           "Apple Watch: on a watch face with a large slot, tap “Edit”",
           "Apple Watch: the large rectangular complication, with today's milliliters and the next reminder",
           "Apple Watch: the large complication in the watch face slot",
-          "Apple Watch: the watch face with the bar towards your goal and the next reminder"
+          "Apple Watch: the watch face with the bar towards your goal and the next reminder",
+          "Settings → General: goal, reminders, iCloud and notifications",
+          "Settings → Appearance: language, theme, Dock icon and units",
+          "“About PausAqua”: version, website, privacy and support"
         ]
       },
       {
