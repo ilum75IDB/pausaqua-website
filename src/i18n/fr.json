@@ -561,6 +561,12 @@
           "Configuration initiale : fin de la journée",
           "Configuration initiale : résumé",
           "Configuration initiale : rappels activés",
+          "Configuration initiale : langue (à la verticale)",
+          "Touche une langue : le guide change tout de suite (à la verticale)",
+          "Configuration initiale : choix de l'objectif (à la verticale)",
+          "Configuration initiale : début de la journée (à la verticale)",
+          "Configuration initiale : fin de la journée (à la verticale)",
+          "Configuration initiale : résumé (à la verticale)",
           "Configuration initiale dans la bulle sous la goutte"
         ]
       },

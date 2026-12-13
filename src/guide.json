@@ -69,6 +69,30 @@
         "name": "ipad-guida-attivi"
       },
       {
+        "device": "D",
+        "name": "ipad-guida-v-lingua"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-v-lingua-inglese"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-v-obiettivo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-v-inizio"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-v-fine"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-v-riepilogo"
+      },
+      {
         "device": "M",
         "name": "mac-guida-fumetto"
       }

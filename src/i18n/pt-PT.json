@@ -561,6 +561,12 @@
           "Guia inicial: fim do dia",
           "Guia inicial: resumo",
           "Guia inicial: lembretes ativos",
+          "Guia inicial: idioma (na vertical)",
+          "Toque num idioma: o guia muda logo (na vertical)",
+          "Guia inicial: escolha do objetivo (na vertical)",
+          "Guia inicial: início do dia (na vertical)",
+          "Guia inicial: fim do dia (na vertical)",
+          "Guia inicial: resumo (na vertical)",
           "Guia inicial no balão sob a gota"
         ]
       },
