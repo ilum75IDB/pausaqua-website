@@ -553,6 +553,14 @@
           "First setup: summary",
           "First setup: notification permission",
           "First setup: reminders on",
+          "The iPad Home Screen with the PausAqua icon",
+          "First setup: language",
+          "Tap a language: the guide switches right away",
+          "First setup: choosing the goal",
+          "First setup: start of the day",
+          "First setup: end of the day",
+          "First setup: summary",
+          "First setup: reminders on",
           "First setup in the bubble under the drop"
         ]
       },
@@ -653,7 +661,8 @@
             "title": "History",
             "text": [
               "History shows your days month by month, with the milliliters and a ✓ when you reached that day's goal. Tap a day to see the details.",
-              "On iPad, Today and History share one screen, with a calendar and the last 7 days. On Mac, History is a window: open it from the drop's panel."
+              "On iPad, Today and History share one screen, with a calendar and the last 7 days. On Mac, History is a window: open it from the drop's panel.",
+              "On iPad the layout follows the orientation: in landscape Today is on the left and History on the right, in portrait Today is at the top and History below."
             ],
             "steps": [],
             "after": []
@@ -679,7 +688,8 @@
           "Choosing the day",
           "Choosing the time",
           "“Edit Drink”, with “Delete Drink”",
-          "Today and History on one screen"
+          "Landscape: Today on the left, History on the right",
+          "Portrait: Today at the top, History below"
         ]
       },
       {

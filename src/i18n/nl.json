@@ -553,6 +553,14 @@
           "Eerste instelling: overzicht",
           "Eerste instelling: toestemming voor meldingen",
           "Eerste instelling: herinneringen aan",
+          "Het beginscherm van de iPad met het PausAqua-icoon",
+          "Eerste instelling: taal",
+          "Tik op een taal: de gids wisselt meteen",
+          "Eerste instelling: het doel kiezen",
+          "Eerste instelling: begin van de dag",
+          "Eerste instelling: einde van de dag",
+          "Eerste instelling: overzicht",
+          "Eerste instelling: herinneringen aan",
           "Eerste instelling in de ballon onder de druppel"
         ]
       },
@@ -653,7 +661,8 @@
             "title": "Geschiedenis",
             "text": [
               "De Geschiedenis toont de dagen per maand, met de milliliters en een ✓ als je het doel van die dag hebt gehaald. Tik op een dag voor de details.",
-              "Op de iPad staan Vandaag en Geschiedenis op één scherm, met kalender en de laatste 7 dagen. Op de Mac is de Geschiedenis een venster: open het via het paneel van de druppel."
+              "Op de iPad staan Vandaag en Geschiedenis op één scherm, met kalender en de laatste 7 dagen. Op de Mac is de Geschiedenis een venster: open het via het paneel van de druppel.",
+              "Op de iPad volgt de indeling de stand: liggend staat Vandaag links en de Geschiedenis rechts, staand staat Vandaag boven en de Geschiedenis eronder."
             ],
             "steps": [],
             "after": []
@@ -679,7 +688,8 @@
           "De dag kiezen",
           "De tijd kiezen",
           "“Wijzig drankje”, met “Verwijder drankje”",
-          "Vandaag en Geschiedenis op één scherm"
+          "Liggend: Vandaag links, Geschiedenis rechts",
+          "Staand: Vandaag boven, Geschiedenis eronder"
         ]
       },
       {

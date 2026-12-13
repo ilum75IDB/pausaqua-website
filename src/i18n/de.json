@@ -553,6 +553,14 @@
           "Ersteinrichtung: Zusammenfassung",
           "Ersteinrichtung: Erlaubnis für Mitteilungen",
           "Ersteinrichtung: Erinnerungen aktiv",
+          "Der Home-Bildschirm des iPad mit dem PausAqua-Symbol",
+          "Ersteinrichtung: Sprache",
+          "Tippe auf eine Sprache: Die Anleitung wechselt sofort",
+          "Ersteinrichtung: Wahl des Ziels",
+          "Ersteinrichtung: Beginn des Tages",
+          "Ersteinrichtung: Ende des Tages",
+          "Ersteinrichtung: Zusammenfassung",
+          "Ersteinrichtung: Erinnerungen aktiv",
           "Ersteinrichtung in der Sprechblase unter dem Tropfen"
         ]
       },
@@ -653,7 +661,8 @@
             "title": "Verlauf",
             "text": [
               "Der Verlauf zeigt die Tage Monat für Monat, mit den Millilitern und einem ✓, wenn du das Ziel dieses Tages erreicht hast. Tippe auf einen Tag, um die Details zu sehen.",
-              "Auf dem iPad stehen Heute und Verlauf auf demselben Bildschirm, mit Kalender und den letzten 7 Tagen. Auf dem Mac ist der Verlauf ein Fenster: Öffne es über das Feld des Tropfens."
+              "Auf dem iPad stehen Heute und Verlauf auf demselben Bildschirm, mit Kalender und den letzten 7 Tagen. Auf dem Mac ist der Verlauf ein Fenster: Öffne es über das Feld des Tropfens.",
+              "Auf dem iPad richtet sich die Anordnung nach der Ausrichtung: im Querformat ist Heute links und der Verlauf rechts, im Hochformat ist Heute oben und der Verlauf darunter."
             ],
             "steps": [],
             "after": []
@@ -679,7 +688,8 @@
           "Tag wählen",
           "Uhrzeit wählen",
           "„Getränk bearbeiten“ mit „Getränk löschen“",
-          "Heute und Verlauf auf einem Bildschirm"
+          "Querformat: Heute links, Verlauf rechts",
+          "Hochformat: Heute oben, Verlauf darunter"
         ]
       },
       {

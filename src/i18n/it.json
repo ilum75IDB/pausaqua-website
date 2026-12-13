@@ -553,6 +553,14 @@
           "Guida iniziale: riepilogo",
           "Guida iniziale: permesso per le notifiche",
           "Guida iniziale: promemoria attivi",
+          "La schermata Home dell'iPad con l'icona di PausAqua",
+          "Guida iniziale: lingua",
+          "Tocca una lingua: la guida cambia subito",
+          "Guida iniziale: scelta dell'obiettivo",
+          "Guida iniziale: inizio della giornata",
+          "Guida iniziale: fine della giornata",
+          "Guida iniziale: riepilogo",
+          "Guida iniziale: promemoria attivi",
           "Guida iniziale nel fumetto sotto la goccia"
         ]
       },
@@ -653,7 +661,8 @@
             "title": "Storico",
             "text": [
               "Lo Storico mostra i giorni mese per mese, con i millilitri e la spunta ✓ quando hai raggiunto l'obiettivo di quel giorno. Tocca un giorno per vederne il dettaglio.",
-              "Su iPad Oggi e Storico stanno nella stessa schermata, con calendario e ultimi 7 giorni. Sul Mac lo Storico è una finestra: aprila dal pannello della goccia."
+              "Su iPad Oggi e Storico stanno nella stessa schermata, con calendario e ultimi 7 giorni. Sul Mac lo Storico è una finestra: aprila dal pannello della goccia.",
+              "Sull'iPad la disposizione segue l'orientamento: in orizzontale Oggi è a sinistra e lo Storico a destra, in verticale Oggi è in alto e lo Storico sotto."
             ],
             "steps": [],
             "after": []
@@ -679,7 +688,8 @@
           "Scelta del giorno",
           "Scelta dell'ora",
           "«Modifica bevuta», con «Elimina bevuta»",
-          "Oggi e Storico nella stessa schermata"
+          "In orizzontale: Oggi a sinistra, Storico a destra",
+          "In verticale: Oggi in alto, Storico sotto"
         ]
       },
       {

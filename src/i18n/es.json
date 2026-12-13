@@ -553,6 +553,14 @@
           "Guía inicial: resumen",
           "Guía inicial: permiso para las notificaciones",
           "Guía inicial: recordatorios activos",
+          "La pantalla de inicio del iPad con el icono de PausAqua",
+          "Guía inicial: idioma",
+          "Toca un idioma: la guía cambia al momento",
+          "Guía inicial: elección del objetivo",
+          "Guía inicial: inicio del día",
+          "Guía inicial: fin del día",
+          "Guía inicial: resumen",
+          "Guía inicial: recordatorios activos",
           "Guía inicial en el globo bajo la gota"
         ]
       },
@@ -653,7 +661,8 @@
             "title": "Historial",
             "text": [
               "El Historial muestra los días mes a mes, con los mililitros y una ✓ cuando alcanzaste el objetivo de ese día. Toca un día para ver el detalle.",
-              "En el iPad, Hoy e Historial están en la misma pantalla, con calendario y últimos 7 días. En el Mac el Historial es una ventana: ábrela desde el panel de la gota."
+              "En el iPad, Hoy e Historial están en la misma pantalla, con calendario y últimos 7 días. En el Mac el Historial es una ventana: ábrela desde el panel de la gota.",
+              "En el iPad la disposición sigue la orientación: en horizontal Hoy está a la izquierda y el Historial a la derecha; en vertical Hoy está arriba y el Historial debajo."
             ],
             "steps": [],
             "after": []
@@ -679,7 +688,8 @@
           "Elección del día",
           "Elección de la hora",
           "«Editar bebida», con «Eliminar bebida»",
-          "Hoy e Historial en la misma pantalla"
+          "En horizontal: Hoy a la izquierda, Historial a la derecha",
+          "En vertical: Hoy arriba, Historial debajo"
         ]
       },
       {

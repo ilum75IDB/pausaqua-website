@@ -553,6 +553,14 @@
           "Configuration initiale : résumé",
           "Configuration initiale : autorisation des notifications",
           "Configuration initiale : rappels activés",
+          "L'écran d'accueil de l'iPad avec l'icône de PausAqua",
+          "Configuration initiale : langue",
+          "Touche une langue : le guide change tout de suite",
+          "Configuration initiale : choix de l'objectif",
+          "Configuration initiale : début de la journée",
+          "Configuration initiale : fin de la journée",
+          "Configuration initiale : résumé",
+          "Configuration initiale : rappels activés",
           "Configuration initiale dans la bulle sous la goutte"
         ]
       },
@@ -653,7 +661,8 @@
             "title": "Historique",
             "text": [
               "L'Historique montre les jours mois par mois, avec les millilitres et une ✓ quand tu as atteint l'objectif de ce jour-là. Touche un jour pour voir le détail.",
-              "Sur iPad, Aujourd'hui et Historique sont sur le même écran, avec un calendrier et les 7 derniers jours. Sur Mac, l'Historique est une fenêtre : ouvre-la depuis le panneau de la goutte."
+              "Sur iPad, Aujourd'hui et Historique sont sur le même écran, avec un calendrier et les 7 derniers jours. Sur Mac, l'Historique est une fenêtre : ouvre-la depuis le panneau de la goutte.",
+              "Sur l'iPad, la disposition suit l'orientation : à l'horizontale, Aujourd'hui est à gauche et l'Historique à droite ; à la verticale, Aujourd'hui est en haut et l'Historique en dessous."
             ],
             "steps": [],
             "after": []
@@ -679,7 +688,8 @@
           "Choix du jour",
           "Choix de l’heure",
           "« Modifier la boisson », avec « Supprimer la boisson »",
-          "Aujourd'hui et Historique sur le même écran"
+          "À l'horizontale : Aujourd'hui à gauche, Historique à droite",
+          "À la verticale : Aujourd'hui en haut, Historique en dessous"
         ]
       },
       {

@@ -553,6 +553,14 @@
           "Configurarea inițială: rezumat",
           "Configurarea inițială: permisiunea pentru notificări",
           "Configurarea inițială: mementouri active",
+          "Ecranul principal al iPad-ului cu pictograma PausAqua",
+          "Configurarea inițială: limba",
+          "Atinge o limbă: ghidul se schimbă imediat",
+          "Configurarea inițială: alegerea obiectivului",
+          "Configurarea inițială: începutul zilei",
+          "Configurarea inițială: sfârșitul zilei",
+          "Configurarea inițială: rezumat",
+          "Configurarea inițială: mementouri active",
           "Configurarea inițială în balonul de sub picătură"
         ]
       },
@@ -653,7 +661,8 @@
             "title": "Istoric",
             "text": [
               "Istoricul arată zilele lună de lună, cu mililitrii și o bifă ✓ când ai atins obiectivul acelei zile. Atinge o zi ca să vezi detaliile.",
-              "Pe iPad, Azi și Istoric sunt pe același ecran, cu calendar și ultimele 7 zile. Pe Mac Istoricul este o fereastră: deschide-o din panoul picăturii."
+              "Pe iPad, Azi și Istoric sunt pe același ecran, cu calendar și ultimele 7 zile. Pe Mac Istoricul este o fereastră: deschide-o din panoul picăturii.",
+              "Pe iPad, aranjarea urmează orientarea: orizontal, Azi e în stânga și Istoricul în dreapta; vertical, Azi e sus și Istoricul dedesubt."
             ],
             "steps": [],
             "after": []
@@ -679,7 +688,8 @@
           "Alegerea zilei",
           "Alegerea orei",
           "„Editează băutura”, cu „Șterge băutura”",
-          "Azi și Istoric pe același ecran"
+          "Orizontal: Azi în stânga, Istoric în dreapta",
+          "Vertical: Azi sus, Istoric dedesubt"
         ]
       },
       {

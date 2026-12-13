@@ -37,6 +37,38 @@
         "name": "iphone-guida-attivi"
       },
       {
+        "device": "D",
+        "name": "ipad-home"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-lingua"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-lingua-inglese"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-obiettivo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-inizio"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-fine"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-riepilogo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-attivi"
+      },
+      {
         "device": "M",
         "name": "mac-guida-fumetto"
       }
@@ -140,6 +172,10 @@
       {
         "device": "D",
         "name": "ipad-oggi-storico"
+      },
+      {
+        "device": "D",
+        "name": "ipad-oggi-storico-verticale"
       }
     ]
   },
