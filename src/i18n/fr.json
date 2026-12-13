@@ -567,7 +567,12 @@
           "Configuration initiale : début de la journée (à la verticale)",
           "Configuration initiale : fin de la journée (à la verticale)",
           "Configuration initiale : résumé (à la verticale)",
-          "Configuration initiale dans la bulle sous la goutte"
+          "Configuration initiale dans la bulle sous la goutte",
+          "Configuration initiale : choix de l'objectif",
+          "Configuration initiale : début de la journée",
+          "Configuration initiale : fin de la journée",
+          "Configuration initiale : résumé",
+          "Configuration initiale : rappels activés"
         ]
       },
       {
@@ -621,7 +626,6 @@
           "Aujourd'hui affiche l'heure du prochain rappel et le bouton « Pause »",
           "Réglages → Notifications : touche l'heure de début pour la changer",
           "L'heure de fin : ensuite, aucun rappel jusqu'au lendemain",
-          "Bulle de la question sous la goutte",
           "Réglages → Notifications : jours, plage horaire, cycle et où apparaît la question"
         ]
       },
@@ -808,8 +812,7 @@
           "« Exporter en CSV » par jours : clique sur les jours du calendrier",
           "Exporter un mois",
           "Exporter plusieurs mois",
-          "« Importer un CSV » : fais glisser le fichier ici ou choisis-le",
-          "Aperçu de l'importation"
+          "« Importer un CSV » : fais glisser le fichier ici ou choisis-le"
         ]
       },
       {

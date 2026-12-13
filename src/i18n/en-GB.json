@@ -567,7 +567,12 @@
           "First setup: start of the day (portrait)",
           "First setup: end of the day (portrait)",
           "First setup: summary (portrait)",
-          "First setup in the bubble under the drop"
+          "First setup in the bubble under the drop",
+          "First setup: choosing the goal",
+          "First setup: start of the day",
+          "First setup: end of the day",
+          "First setup: summary",
+          "First setup: reminders on"
         ]
       },
       {
@@ -621,7 +626,6 @@
           "Today shows the time of the next reminder and the “Pause” button",
           "Settings → Notifications: tap the start time to change it",
           "The end time: after it, no reminders until the next day",
-          "Question bubble under the drop",
           "Settings → Notifications: days, time range, cycle and where the question appears"
         ]
       },
@@ -808,8 +812,7 @@
           "“Export CSV” by days: click the days in the calendar",
           "Exporting a month",
           "Exporting multiple months",
-          "“Import CSV”: drag the file here or choose it",
-          "Import preview"
+          "“Import CSV”: drag the file here or choose it"
         ]
       },
       {
