@@ -93,6 +93,10 @@
       {
         "device": "P",
         "name": "iphone-bicchieri-aggiunto"
+      },
+      {
+        "device": "W",
+        "name": "watch-misure"
       }
     ]
   },
@@ -257,8 +261,36 @@
     ],
     "shots": [
       {
+        "device": "P",
+        "name": "iphone-watch-installa"
+      },
+      {
         "device": "W",
         "name": "watch-oggi"
+      },
+      {
+        "device": "W",
+        "name": "watch-domanda"
+      },
+      {
+        "device": "W",
+        "name": "watch-quadrante-modifica"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-scegli"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-pausaqua"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazioni"
+      },
+      {
+        "device": "W",
+        "name": "watch-aspetto"
       }
     ]
   },
@@ -281,7 +313,7 @@
     "icon": "🧩",
     "sections": [
       "PDM",
-      "PDM"
+      "PDMW"
     ],
     "shots": [
       {
@@ -307,6 +339,38 @@
       {
         "device": "P",
         "name": "iphone-widget-scelta-riepilogo"
+      },
+      {
+        "device": "W",
+        "name": "watch-quadrante-modifica"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-scegli"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-pausaqua"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazioni"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-modifica"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-grande"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-complicazioni"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-quadrante"
       }
     ]
   },
@@ -314,7 +378,7 @@
     "id": "impostazioni",
     "icon": "⚙️",
     "sections": [
-      "PDM",
+      "PDMW",
       "PDM",
       "PDM"
     ],
@@ -342,6 +406,34 @@
       {
         "device": "P",
         "name": "iphone-tema-scuro"
+      },
+      {
+        "device": "W",
+        "name": "watch-aspetto-voce"
+      },
+      {
+        "device": "W",
+        "name": "watch-aspetto"
+      },
+      {
+        "device": "W",
+        "name": "watch-tema-chiaro"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-modifica"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-grande"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-complicazioni"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-quadrante"
       }
     ]
   },

@@ -632,7 +632,8 @@
         "shots": [
           "Instellingen → Glazen met de maten",
           "‘Voeg maat toe’: naam, milliliters en pictogram",
-          "De nieuwe maat onderaan de lijst"
+          "De nieuwe maat onderaan de lijst",
+          "Apple Watch: scrollend vind je al je maten"
         ]
       },
       {
@@ -804,7 +805,8 @@
           {
             "title": "De app op het horloge",
             "text": [
-              "Het scherm toont de druppel met de milliliters van vandaag, een openstaande vraag met ‘Ja’, ‘Nog niet’ en ‘Sla over’ en de knop van de standaardmaat; scrollend vind je de andere maten. Wat je vastlegt, komt op de iPhone aan, ook als de app gesloten is."
+              "Het scherm toont de druppel met de milliliters van vandaag, een openstaande vraag met ‘Ja’, ‘Nog niet’ en ‘Sla over’ en de knop van de standaardmaat; scrollend vind je de andere maten. Wat je vastlegt, komt op de iPhone aan, ook als de app gesloten is.",
+              "Staat de app nog niet op je horloge, open dan de Watch-app op je iPhone: tik bij ‘Beschikbare apps’ op ‘Installeer’ naast PausAqua."
             ],
             "steps": [],
             "after": []
@@ -812,14 +814,22 @@
           {
             "title": "Meldingen en complicaties",
             "text": [
-              "Met een vergrendelde iPhone komen de vragen op het horloge, met knoppen om te antwoorden. Voeg de PausAqua-complicatie toe aan je wijzerplaat om de milliliters van vandaag en de volgende herinnering te zien. De weergave kan donker of licht zijn."
+              "Met een vergrendelde iPhone komen de vragen op het horloge, met knoppen om te antwoorden. Voeg de PausAqua-complicatie toe aan je wijzerplaat om de milliliters van vandaag en de volgende herinnering te zien. De weergave kan donker of licht zijn.",
+              "Om de complicatie toe te voegen houd je je vinger op de wijzerplaat, tik je op ‘Wijzig’, veeg je naar ‘Complicaties’, tik je op een plek en kies je PausAqua."
             ],
             "steps": [],
             "after": []
           }
         ],
         "shots": [
-          "De druppel en de vraag op het horloge"
+          "Watch-app op de iPhone: PausAqua bij ‘Beschikbare apps’ wordt geïnstalleerd",
+          "De app op het horloge: de druppel met de milliliters van vandaag, het doel en de volgende herinnering",
+          "‘Heb je gedronken?’ met je eerste twee maten, ‘Nog niet’ en ‘Sla over’",
+          "Houd je vinger op de wijzerplaat en tik op ‘Wijzig’",
+          "Tik op een plek voor een complicatie en kies PausAqua",
+          "De PausAqua-complicatie met de milliliters van vandaag",
+          "De wijzerplaat met de complicatie in het midden",
+          "‘Weergave’ op het horloge: donker of licht"
         ]
       },
       {
@@ -863,6 +873,7 @@
             "title": "Toevoegen",
             "text": [
               "Op iPhone en iPad houd je een lege plek op het beginscherm ingedrukt → Wijzig → Voeg widget toe → PausAqua. Op de Mac klik je met de rechtermuisknop op het bureaublad → Wijzig widgets → PausAqua.",
+              "Op de Apple Watch is PausAqua een complicatie: houd je vinger op de wijzerplaat → Wijzig → Complicaties, tik op een plek en kies PausAqua.",
               "Een drankje dat met een vergrendelde iPhone op een ander apparaat wordt vastgelegd, verschijnt soms pas in de widgets als je de app opent: iOS bepaalt wanneer ze worden bijgewerkt."
             ],
             "steps": [],
@@ -875,7 +886,15 @@
           "Zoek PausAqua tussen de widgets",
           "Widget ‘Vandaag’: de grote heeft ‘+ Glas’",
           "Widget ‘Druppel’",
-          "Widget ‘Overzicht’"
+          "Widget ‘Overzicht’",
+          "Apple Watch: houd je vinger op de wijzerplaat en tik op ‘Wijzig’",
+          "Apple Watch: tik op een plek voor een complicatie en kies PausAqua",
+          "Apple Watch: de complicatie met de milliliters van vandaag",
+          "Apple Watch: de wijzerplaat met de complicatie",
+          "Apple Watch: tik op een wijzerplaat met een grote plek op ‘Wijzig’",
+          "Apple Watch: de grote rechthoekige complicatie, met de milliliters van vandaag en de volgende herinnering",
+          "Apple Watch: de grote complicatie op de plek van de wijzerplaat",
+          "Apple Watch: de wijzerplaat met de balk naar je doel en de volgende herinnering"
         ]
       },
       {
@@ -885,7 +904,8 @@
           {
             "title": "Weergave, taal en eenheden",
             "text": [
-              "In Instellingen → Weergave kies je een licht of donker thema of zoals het systeem, een van de 10 talen (of ‘Automatisch’) en de eenheid: milliliter of vloeibare ounces."
+              "In Instellingen → Weergave kies je een licht of donker thema of zoals het systeem, een van de 10 talen (of ‘Automatisch’) en de eenheid: milliliter of vloeibare ounces.",
+              "Op de Apple Watch staat ‘Weergave’ onderaan het app-scherm: kies donker (standaard) of licht."
             ],
             "steps": [],
             "after": []
@@ -914,7 +934,14 @@
           "Instellingen → Weergave: taal, thema en eenheden",
           "Engels gekozen: het tabblad Weergave verandert meteen, zonder herstart",
           "Het scherm Vandaag in het Engels",
-          "Donker thema"
+          "Donker thema",
+          "Apple Watch: ‘Weergave’ en ‘Diagnose’ onderaan de app, na de maten",
+          "Apple Watch: ‘Weergave’ met het donkere thema, de standaard",
+          "Apple Watch: hetzelfde menu met het lichte thema",
+          "Apple Watch: tik op een wijzerplaat met een grote plek op ‘Wijzig’",
+          "Apple Watch: de grote rechthoekige complicatie, met de milliliters van vandaag en de volgende herinnering",
+          "Apple Watch: de grote complicatie op de plek van de wijzerplaat",
+          "Apple Watch: de wijzerplaat met de balk naar je doel en de volgende herinnering"
         ]
       },
       {

@@ -632,7 +632,8 @@
         "shots": [
           "Configurări → Pahare cu mărimile",
           "„Adaugă mărime”: nume, mililitri și pictogramă",
-          "Mărimea nouă la sfârșitul listei"
+          "Mărimea nouă la sfârșitul listei",
+          "Apple Watch: derulând găsești toate mărimile"
         ]
       },
       {
@@ -804,7 +805,8 @@
           {
             "title": "Aplicația de pe ceas",
             "text": [
-              "Ecranul arată picătura cu mililitrii de azi, întrebarea în așteptare cu „Da”, „Încă nu” și „Omite” și butonul mărimii implicite; derulând găsești celelalte mărimi. Ce notezi ajunge pe iPhone chiar și cu aplicația închisă."
+              "Ecranul arată picătura cu mililitrii de azi, întrebarea în așteptare cu „Da”, „Încă nu” și „Omite” și butonul mărimii implicite; derulând găsești celelalte mărimi. Ce notezi ajunge pe iPhone chiar și cu aplicația închisă.",
+              "Dacă aplicația nu e încă pe ceas, deschide aplicația Watch de pe iPhone: la „Aplicații disponibile”, atinge „Instalează” lângă PausAqua."
             ],
             "steps": [],
             "after": []
@@ -812,14 +814,22 @@
           {
             "title": "Notificări și complicații",
             "text": [
-              "Cu iPhone-ul blocat, întrebările ajung pe ceas, cu butoane pentru răspuns. Adaugă complicația PausAqua pe cadran ca să vezi mililitrii de azi și următorul memento. Aspectul poate fi întunecat sau deschis."
+              "Cu iPhone-ul blocat, întrebările ajung pe ceas, cu butoane pentru răspuns. Adaugă complicația PausAqua pe cadran ca să vezi mililitrii de azi și următorul memento. Aspectul poate fi întunecat sau deschis.",
+              "Ca să adaugi complicația, ține apăsat pe cadran, atinge „Editează”, glisează până la „Complicații”, atinge un loc și alege PausAqua."
             ],
             "steps": [],
             "after": []
           }
         ],
         "shots": [
-          "Picătura și întrebarea pe ceas"
+          "Aplicația Watch de pe iPhone: PausAqua la „Aplicații disponibile”, în curs de instalare",
+          "Aplicația de pe ceas: picătura cu mililitrii de azi, obiectivul și următorul memento",
+          "„Ai băut?” cu primele două mărimi, „Încă nu” și „Omite”",
+          "Ține apăsat pe cadran și atinge „Editează”",
+          "Atinge un loc de complicație și alege PausAqua",
+          "Complicația PausAqua cu mililitrii de azi",
+          "Cadranul cu complicația în mijloc",
+          "„Aspect” pe ceas: întunecat sau luminos"
         ]
       },
       {
@@ -863,6 +873,7 @@
             "title": "Adăugarea lor",
             "text": [
               "Pe iPhone și iPad ține apăsat pe un spațiu gol al ecranului principal → Editează → Adaugă widget → PausAqua. Pe Mac, clic dreapta pe birou → Editează widgeturile → PausAqua.",
+              "Pe Apple Watch, PausAqua este o complicație: ține apăsat pe cadran → Editează → Complicații, atinge un loc și alege PausAqua.",
               "O băutură înregistrată pe alt dispozitiv cu iPhone-ul blocat poate apărea în widgeturi doar când deschizi aplicația: iOS decide când le actualizează."
             ],
             "steps": [],
@@ -875,7 +886,15 @@
           "Caută PausAqua printre widgeturi",
           "Widgetul „Azi”: cel mare are „+ Pahar”",
           "Widgetul „Picătură”",
-          "Widgetul „Rezumat”"
+          "Widgetul „Rezumat”",
+          "Apple Watch: ține apăsat pe cadran și atinge „Editează”",
+          "Apple Watch: atinge un loc de complicație și alege PausAqua",
+          "Apple Watch: complicația cu mililitrii de azi",
+          "Apple Watch: cadranul cu complicația",
+          "Apple Watch: pe un cadran cu un loc mare, atinge „Editează”",
+          "Apple Watch: complicația dreptunghiulară mare, cu mililitrii de azi și următorul memento",
+          "Apple Watch: complicația mare în locul de pe cadran",
+          "Apple Watch: cadranul cu bara spre obiectiv și următorul memento"
         ]
       },
       {
@@ -885,7 +904,8 @@
           {
             "title": "Aspect, limbă și unități",
             "text": [
-              "În Configurări → Aspect alegi temă deschisă, întunecată sau ca sistemul, una dintre cele 10 limbi (sau „Automată”) și unitatea: mililitri sau uncii lichide."
+              "În Configurări → Aspect alegi temă deschisă, întunecată sau ca sistemul, una dintre cele 10 limbi (sau „Automată”) și unitatea: mililitri sau uncii lichide.",
+              "Pe Apple Watch, „Aspect” e în partea de jos a ecranului aplicației: alege întunecat (implicit) sau luminos."
             ],
             "steps": [],
             "after": []
@@ -914,7 +934,14 @@
           "Configurări → Aspect: limbă, temă și unitate de măsură",
           "Engleza aleasă: fila Aspect se schimbă imediat, fără repornire",
           "Ecranul Azi în engleză",
-          "Temă întunecată"
+          "Temă întunecată",
+          "Apple Watch: „Aspect” și „Diagnosticare” în partea de jos a aplicației, după mărimi",
+          "Apple Watch: „Aspect” cu tema întunecată, cea implicită",
+          "Apple Watch: același meniu cu tema luminoasă",
+          "Apple Watch: pe un cadran cu un loc mare, atinge „Editează”",
+          "Apple Watch: complicația dreptunghiulară mare, cu mililitrii de azi și următorul memento",
+          "Apple Watch: complicația mare în locul de pe cadran",
+          "Apple Watch: cadranul cu bara spre obiectiv și următorul memento"
         ]
       },
       {

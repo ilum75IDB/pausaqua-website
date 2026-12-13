@@ -632,7 +632,8 @@
         "shots": [
           "Settings → Glasses with your sizes",
           "“Add Size”: name, millilitres and icon",
-          "The new size at the end of the list"
+          "The new size at the end of the list",
+          "Apple Watch: scroll to see all your sizes"
         ]
       },
       {
@@ -804,7 +805,8 @@
           {
             "title": "The app on your watch",
             "text": [
-              "The screen shows the drop with today's millilitres, any pending question with “Yes”, “Not yet” and “Skip”, and the button for your default size; scroll to find the other sizes. What you log reaches your iPhone even with the app closed."
+              "The screen shows the drop with today's millilitres, any pending question with “Yes”, “Not yet” and “Skip”, and the button for your default size; scroll to find the other sizes. What you log reaches your iPhone even with the app closed.",
+              "If the app isn't on your watch yet, open the Watch app on your iPhone: under “Available Apps”, tap “Install” next to PausAqua."
             ],
             "steps": [],
             "after": []
@@ -812,14 +814,22 @@
           {
             "title": "Notifications and complications",
             "text": [
-              "With your iPhone locked, questions arrive on your watch with buttons to answer. Add the PausAqua complication to your watch face to see today's millilitres and the next reminder. The look can be dark or light."
+              "With your iPhone locked, questions arrive on your watch with buttons to answer. Add the PausAqua complication to your watch face to see today's millilitres and the next reminder. The look can be dark or light.",
+              "To add the complication, touch and hold the watch face, tap “Edit”, swipe to “Complications”, tap a slot and choose PausAqua."
             ],
             "steps": [],
             "after": []
           }
         ],
         "shots": [
-          "The drop and the question on the watch"
+          "Watch app on iPhone: PausAqua under “Available Apps”, installing",
+          "The app on your watch: the drop with today's millilitres, the goal and the next reminder",
+          "“Did you drink?” with your first two sizes, “Not yet” and “Skip”",
+          "Touch and hold the watch face and tap “Edit”",
+          "Tap a complication slot and choose PausAqua",
+          "The PausAqua complication with today's millilitres",
+          "The watch face with the complication in the middle",
+          "“Appearance” on the watch: dark or light"
         ]
       },
       {
@@ -863,6 +873,7 @@
             "title": "Adding them",
             "text": [
               "On iPhone and iPad, touch and hold an empty area of the Home Screen → Edit → Add Widget → PausAqua. On Mac, right-click the desktop → Edit Widgets → PausAqua.",
+              "On Apple Watch, PausAqua is a complication: touch and hold the watch face → Edit → Complications, tap a slot and choose PausAqua.",
               "A drink logged on another device while your iPhone is locked may only show up in the widgets when you open the app: iOS decides when to refresh them."
             ],
             "steps": [],
@@ -875,7 +886,15 @@
           "Search for PausAqua among the widgets",
           "“Today” widget: the large one has “+ Glass”",
           "“Drop” widget",
-          "“Summary” widget"
+          "“Summary” widget",
+          "Apple Watch: touch and hold the watch face and tap “Edit”",
+          "Apple Watch: tap a complication slot and choose PausAqua",
+          "Apple Watch: the complication with today's millilitres",
+          "Apple Watch: the watch face with the complication",
+          "Apple Watch: on a watch face with a large slot, tap “Edit”",
+          "Apple Watch: the large rectangular complication, with today's millilitres and the next reminder",
+          "Apple Watch: the large complication in the watch face slot",
+          "Apple Watch: the watch face with the bar towards your goal and the next reminder"
         ]
       },
       {
@@ -885,7 +904,8 @@
           {
             "title": "Appearance, language and units",
             "text": [
-              "In Settings → Appearance choose a light or dark theme or the same as your system, one of the 10 languages (or “Automatic”) and the unit: millilitres or fluid ounces."
+              "In Settings → Appearance choose a light or dark theme or the same as your system, one of the 10 languages (or “Automatic”) and the unit: millilitres or fluid ounces.",
+              "On Apple Watch, “Appearance” is at the bottom of the app screen: choose dark (the default) or light."
             ],
             "steps": [],
             "after": []
@@ -914,7 +934,14 @@
           "Settings → Appearance: language, theme and units",
           "English selected: the Appearance tab changes right away, with no restart",
           "The Today screen in English",
-          "Dark theme"
+          "Dark theme",
+          "Apple Watch: “Appearance” and “Diagnostics” at the bottom of the app, after the sizes",
+          "Apple Watch: “Appearance” with the dark theme, the default",
+          "Apple Watch: the same menu with the light theme",
+          "Apple Watch: on a watch face with a large slot, tap “Edit”",
+          "Apple Watch: the large rectangular complication, with today's millilitres and the next reminder",
+          "Apple Watch: the large complication in the watch face slot",
+          "Apple Watch: the watch face with the bar towards your goal and the next reminder"
         ]
       },
       {

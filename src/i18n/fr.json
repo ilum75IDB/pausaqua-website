@@ -632,7 +632,8 @@
         "shots": [
           "Réglages → Verres avec les tailles",
           "« Ajouter une taille » : nom, millilitres et icône",
-          "La nouvelle taille en bas de la liste"
+          "La nouvelle taille en bas de la liste",
+          "Apple Watch : en faisant défiler, tu trouves toutes les tailles"
         ]
       },
       {
@@ -804,7 +805,8 @@
           {
             "title": "L'app sur la montre",
             "text": [
-              "L'écran montre la goutte avec les millilitres du jour, la question en attente avec « Oui », « Pas encore » et « Passer » et le bouton de la taille par défaut ; en faisant défiler, tu trouves les autres tailles. Ce que tu notes arrive sur l'iPhone même avec l'app fermée."
+              "L'écran montre la goutte avec les millilitres du jour, la question en attente avec « Oui », « Pas encore » et « Passer » et le bouton de la taille par défaut ; en faisant défiler, tu trouves les autres tailles. Ce que tu notes arrive sur l'iPhone même avec l'app fermée.",
+              "Si l'app n'est pas encore sur la montre, ouvre l'app Watch de l'iPhone : dans « Apps disponibles », touche « Installer » à côté de PausAqua."
             ],
             "steps": [],
             "after": []
@@ -812,14 +814,22 @@
           {
             "title": "Notifications et complications",
             "text": [
-              "Avec l'iPhone verrouillé, les questions arrivent sur la montre, avec des boutons pour répondre. Ajoute la complication PausAqua au cadran pour voir les millilitres du jour et le prochain rappel. L'apparence peut être sombre ou claire."
+              "Avec l'iPhone verrouillé, les questions arrivent sur la montre, avec des boutons pour répondre. Ajoute la complication PausAqua au cadran pour voir les millilitres du jour et le prochain rappel. L'apparence peut être sombre ou claire.",
+              "Pour ajouter la complication, maintiens le doigt sur le cadran, touche « Modifier », balaie jusqu'à « Complications », touche un emplacement et choisis PausAqua."
             ],
             "steps": [],
             "after": []
           }
         ],
         "shots": [
-          "La goutte et la question sur la montre"
+          "App Watch de l'iPhone : PausAqua dans « Apps disponibles », en cours d'installation",
+          "L'app sur la montre : la goutte avec les millilitres du jour, l'objectif et le prochain rappel",
+          "« As-tu bu ? » avec les deux premières tailles, « Pas encore » et « Passer »",
+          "Maintiens le doigt sur le cadran et touche « Modifier »",
+          "Touche un emplacement de complication et choisis PausAqua",
+          "La complication PausAqua avec les millilitres du jour",
+          "Le cadran avec la complication au centre",
+          "« Apparence » sur la montre : sombre ou claire"
         ]
       },
       {
@@ -863,6 +873,7 @@
             "title": "Les ajouter",
             "text": [
               "Sur iPhone et iPad, appuie longuement sur un espace vide de l'écran d'accueil → Modifier → Ajouter un widget → PausAqua. Sur Mac, clic droit sur le bureau → Modifier les widgets → PausAqua.",
+              "Sur l'Apple Watch, PausAqua est une complication : maintiens le doigt sur le cadran → Modifier → Complications, touche un emplacement et choisis PausAqua.",
               "Une prise enregistrée sur un autre appareil pendant que l'iPhone est verrouillé peut n'apparaître dans les widgets qu'à l'ouverture de l'app : c'est iOS qui décide quand les mettre à jour."
             ],
             "steps": [],
@@ -875,7 +886,15 @@
           "Cherche PausAqua parmi les widgets",
           "Widget « Aujourd’hui » : le grand a « + Verre »",
           "Widget « Goutte »",
-          "Widget « Résumé »"
+          "Widget « Résumé »",
+          "Apple Watch : maintiens le doigt sur le cadran et touche « Modifier »",
+          "Apple Watch : touche un emplacement de complication et choisis PausAqua",
+          "Apple Watch : la complication avec les millilitres du jour",
+          "Apple Watch : le cadran avec la complication",
+          "Apple Watch : sur un cadran avec un grand emplacement, touche « Modifier »",
+          "Apple Watch : la grande complication rectangulaire, avec les millilitres du jour et le prochain rappel",
+          "Apple Watch : la grande complication dans l'emplacement du cadran",
+          "Apple Watch : le cadran avec la barre vers l'objectif et le prochain rappel"
         ]
       },
       {
@@ -885,7 +904,8 @@
           {
             "title": "Apparence, langue et unités",
             "text": [
-              "Dans Réglages → Apparence, choisis un thème clair, sombre ou comme le système, l'une des 10 langues (ou « Automatique ») et l'unité : millilitres ou onces liquides."
+              "Dans Réglages → Apparence, choisis un thème clair, sombre ou comme le système, l'une des 10 langues (ou « Automatique ») et l'unité : millilitres ou onces liquides.",
+              "Sur l'Apple Watch, « Apparence » se trouve en bas de l'écran de l'app : choisis sombre (par défaut) ou clair."
             ],
             "steps": [],
             "after": []
@@ -914,7 +934,14 @@
           "Réglages → Apparence : langue, thème et unités de mesure",
           "Anglais choisi : l’onglet Apparence change tout de suite, sans redémarrer",
           "L’écran Aujourd’hui en anglais",
-          "Thème sombre"
+          "Thème sombre",
+          "Apple Watch : « Apparence » et « Diagnostic » en bas de l'app, après les tailles",
+          "Apple Watch : « Apparence » avec le thème sombre, par défaut",
+          "Apple Watch : le même menu avec le thème clair",
+          "Apple Watch : sur un cadran avec un grand emplacement, touche « Modifier »",
+          "Apple Watch : la grande complication rectangulaire, avec les millilitres du jour et le prochain rappel",
+          "Apple Watch : la grande complication dans l'emplacement du cadran",
+          "Apple Watch : le cadran avec la barre vers l'objectif et le prochain rappel"
         ]
       },
       {

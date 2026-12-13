@@ -632,7 +632,8 @@
         "shots": [
           "Impostazioni → Bicchieri con le misure",
           "«Aggiungi misura»: nome, millilitri e icona",
-          "La misura nuova in fondo all'elenco"
+          "La misura nuova in fondo all'elenco",
+          "Apple Watch: scorrendo trovi tutte le misure"
         ]
       },
       {
@@ -804,7 +805,8 @@
           {
             "title": "L'app sull'orologio",
             "text": [
-              "La schermata mostra la goccia con i millilitri di oggi, la domanda in sospeso con «Sì», «Non ancora» e «Salta» e il pulsante della misura predefinita; scorrendo trovi le altre misure. Quello che registri arriva all'iPhone anche con l'app chiusa."
+              "La schermata mostra la goccia con i millilitri di oggi, la domanda in sospeso con «Sì», «Non ancora» e «Salta» e il pulsante della misura predefinita; scorrendo trovi le altre misure. Quello che registri arriva all'iPhone anche con l'app chiusa.",
+              "Se l'app non è ancora sull'orologio, apri l'app Watch dell'iPhone: in «App disponibili» tocca «Installa» accanto a PausAqua."
             ],
             "steps": [],
             "after": []
@@ -812,14 +814,22 @@
           {
             "title": "Notifiche e complicazioni",
             "text": [
-              "Con l'iPhone bloccato le domande arrivano sull'orologio, con i pulsanti per rispondere. Aggiungi la complicazione di PausAqua al quadrante per vedere i millilitri di oggi e il prossimo avviso. L'aspetto può essere scuro o chiaro."
+              "Con l'iPhone bloccato le domande arrivano sull'orologio, con i pulsanti per rispondere. Aggiungi la complicazione di PausAqua al quadrante per vedere i millilitri di oggi e il prossimo avviso. L'aspetto può essere scuro o chiaro.",
+              "Per aggiungere la complicazione tieni premuto il quadrante, tocca «Modifica», scorri fino a «Complicazioni», tocca uno spazio e scegli PausAqua."
             ],
             "steps": [],
             "after": []
           }
         ],
         "shots": [
-          "La goccia e la domanda sull'orologio"
+          "App Watch dell'iPhone: PausAqua in «App disponibili», in installazione",
+          "L'app sull'orologio: la goccia con i millilitri di oggi, l'obiettivo e il prossimo avviso",
+          "«Hai bevuto?» con le prime due misure, «Non ancora» e «Salta»",
+          "Tieni premuto il quadrante e tocca «Modifica»",
+          "Tocca uno spazio delle complicazioni e scegli PausAqua",
+          "La complicazione di PausAqua con i millilitri di oggi",
+          "Il quadrante con la complicazione al centro",
+          "«Aspetto» sull'orologio: scuro o chiaro"
         ]
       },
       {
@@ -863,6 +873,7 @@
             "title": "Aggiungerli",
             "text": [
               "Su iPhone e iPad tieni premuto su uno spazio vuoto della schermata Home → Modifica → Aggiungi widget → PausAqua. Sul Mac clic destro sulla scrivania → Modifica widget → PausAqua.",
+              "Sull'Apple Watch PausAqua è una complicazione: tieni premuto il quadrante → Modifica → Complicazioni, tocca uno spazio e scegli PausAqua.",
               "Una bevuta registrata su un altro dispositivo con l'iPhone bloccato può comparire nei widget solo quando apri l'app: è iOS a decidere quando aggiornarli."
             ],
             "steps": [],
@@ -875,7 +886,15 @@
           "Cerca PausAqua tra i widget",
           "Widget «Oggi»: il grande ha «+ Bicchiere»",
           "Widget «Goccia»",
-          "Widget «Riepilogo»"
+          "Widget «Riepilogo»",
+          "Apple Watch: tieni premuto il quadrante e tocca «Modifica»",
+          "Apple Watch: tocca uno spazio delle complicazioni e scegli PausAqua",
+          "Apple Watch: la complicazione con i millilitri di oggi",
+          "Apple Watch: il quadrante con la complicazione",
+          "Apple Watch: su un quadrante con uno spazio grande tocca «Modifica»",
+          "Apple Watch: la complicazione rettangolare grande, con i millilitri di oggi e il prossimo avviso",
+          "Apple Watch: la complicazione grande nello spazio del quadrante",
+          "Apple Watch: il quadrante con la barra verso l'obiettivo e il prossimo avviso"
         ]
       },
       {
@@ -885,7 +904,8 @@
           {
             "title": "Aspetto, lingua e unità",
             "text": [
-              "In Impostazioni → Aspetto scegli tema chiaro, scuro o come il sistema, una delle 10 lingue (o «Automatica») e l'unità: millilitri o once liquide."
+              "In Impostazioni → Aspetto scegli tema chiaro, scuro o come il sistema, una delle 10 lingue (o «Automatica») e l'unità: millilitri o once liquide.",
+              "Sull'Apple Watch «Aspetto» è in fondo alla schermata dell'app: scegli scuro (predefinito) o chiaro."
             ],
             "steps": [],
             "after": []
@@ -914,7 +934,14 @@
           "Impostazioni → Aspetto: lingua, tema e unità di misura",
           "Lingua inglese: la scheda Aspetto cambia subito, senza riavviare",
           "La schermata Oggi in inglese",
-          "Tema scuro"
+          "Tema scuro",
+          "Apple Watch: «Aspetto» e «Diagnostica» in fondo all'app, dopo le misure",
+          "Apple Watch: «Aspetto» con il tema scuro, il predefinito",
+          "Apple Watch: lo stesso menu con il tema chiaro",
+          "Apple Watch: su un quadrante con uno spazio grande tocca «Modifica»",
+          "Apple Watch: la complicazione rettangolare grande, con i millilitri di oggi e il prossimo avviso",
+          "Apple Watch: la complicazione grande nello spazio del quadrante",
+          "Apple Watch: il quadrante con la barra verso l'obiettivo e il prossimo avviso"
         ]
       },
       {

@@ -632,7 +632,8 @@
         "shots": [
           "Ajustes → Copos com as medidas",
           "“Adicionar tamanho”: nome, mililitros e ícone",
-          "A medida nova no fim da lista"
+          "A medida nova no fim da lista",
+          "Apple Watch: rolando você encontra todas as medidas"
         ]
       },
       {
@@ -804,7 +805,8 @@
           {
             "title": "O app no relógio",
             "text": [
-              "A tela mostra a gota com os mililitros de hoje, a pergunta pendente com «Sim», «Ainda não» e «Pular» e o botão da medida padrão; rolando você encontra as outras medidas. O que registrar chega ao iPhone mesmo com o app fechado."
+              "A tela mostra a gota com os mililitros de hoje, a pergunta pendente com «Sim», «Ainda não» e «Pular» e o botão da medida padrão; rolando você encontra as outras medidas. O que registrar chega ao iPhone mesmo com o app fechado.",
+              "Se o app ainda não estiver no relógio, abra o app Watch do iPhone: em «Apps disponíveis», toque em «Instalar» ao lado de PausAqua."
             ],
             "steps": [],
             "after": []
@@ -812,14 +814,22 @@
           {
             "title": "Notificações e complicações",
             "text": [
-              "Com o iPhone bloqueado, as perguntas chegam ao relógio, com botões para responder. Adicione a complicação do PausAqua ao mostrador para ver os mililitros de hoje e o próximo aviso. A aparência pode ser escura ou clara."
+              "Com o iPhone bloqueado, as perguntas chegam ao relógio, com botões para responder. Adicione a complicação do PausAqua ao mostrador para ver os mililitros de hoje e o próximo aviso. A aparência pode ser escura ou clara.",
+              "Para adicionar a complicação, toque e segure o mostrador, toque em «Editar», deslize até «Complicações», toque em um espaço e escolha PausAqua."
             ],
             "steps": [],
             "after": []
           }
         ],
         "shots": [
-          "A gota e a pergunta no relógio"
+          "App Watch do iPhone: PausAqua em «Apps disponíveis», sendo instalado",
+          "O app no relógio: a gota com os mililitros de hoje, a meta e o próximo aviso",
+          "«Já bebeu?» com as duas primeiras medidas, «Ainda não» e «Pular»",
+          "Toque e segure o mostrador e toque em «Editar»",
+          "Toque em um espaço de complicação e escolha PausAqua",
+          "A complicação do PausAqua com os mililitros de hoje",
+          "O mostrador com a complicação no centro",
+          "«Aparência» no relógio: escura ou clara"
         ]
       },
       {
@@ -863,6 +873,7 @@
             "title": "Adicioná-los",
             "text": [
               "No iPhone e iPad toque e segure num espaço vazio da tela de Início → Editar → Adicionar widget → PausAqua. No Mac, clique com o botão direito na mesa → Editar widgets → PausAqua.",
+              "No Apple Watch, o PausAqua é uma complicação: toque e segure o mostrador → Editar → Complicações, toque em um espaço e escolha PausAqua.",
               "Uma bebida registrada em outro dispositivo com o iPhone bloqueado pode aparecer nos widgets só quando abrir o app: é o iOS que decide quando atualizá-los."
             ],
             "steps": [],
@@ -875,7 +886,15 @@
           "Procure PausAqua entre os widgets",
           "Widget “Hoje”: o grande tem “+ Copo”",
           "Widget “Gota”",
-          "Widget “Resumo”"
+          "Widget “Resumo”",
+          "Apple Watch: toque e segure o mostrador e toque em «Editar»",
+          "Apple Watch: toque em um espaço de complicação e escolha PausAqua",
+          "Apple Watch: a complicação com os mililitros de hoje",
+          "Apple Watch: o mostrador com a complicação",
+          "Apple Watch: em um mostrador com um espaço grande, toque em «Editar»",
+          "Apple Watch: a complicação retangular grande, com os mililitros de hoje e o próximo aviso",
+          "Apple Watch: a complicação grande no espaço do mostrador",
+          "Apple Watch: o mostrador com a barra até a meta e o próximo aviso"
         ]
       },
       {
@@ -885,7 +904,8 @@
           {
             "title": "Aparência, idioma e unidades",
             "text": [
-              "Em Ajustes → Aparência escolha tema claro, escuro ou igual ao sistema, um dos 10 idiomas (ou «Automático») e a unidade: mililitros ou onças líquidas."
+              "Em Ajustes → Aparência escolha tema claro, escuro ou igual ao sistema, um dos 10 idiomas (ou «Automático») e a unidade: mililitros ou onças líquidas.",
+              "No Apple Watch, «Aparência» fica no fim da tela do app: escolha escuro (padrão) ou claro."
             ],
             "steps": [],
             "after": []
@@ -914,7 +934,14 @@
           "Ajustes → Aparência: idioma, tema e unidades de medida",
           "Inglês escolhido: a aba Aparência muda na hora, sem reiniciar",
           "A tela Hoje em inglês",
-          "Tema escuro"
+          "Tema escuro",
+          "Apple Watch: «Aparência» e «Diagnóstico» no fim do app, depois das medidas",
+          "Apple Watch: «Aparência» com o tema escuro, o padrão",
+          "Apple Watch: o mesmo menu com o tema claro",
+          "Apple Watch: em um mostrador com um espaço grande, toque em «Editar»",
+          "Apple Watch: a complicação retangular grande, com os mililitros de hoje e o próximo aviso",
+          "Apple Watch: a complicação grande no espaço do mostrador",
+          "Apple Watch: o mostrador com a barra até a meta e o próximo aviso"
         ]
       },
       {

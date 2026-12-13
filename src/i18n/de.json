@@ -632,7 +632,8 @@
         "shots": [
           "Einstellungen → Gläser mit den Größen",
           "„Größe hinzufügen“: Name, Milliliter und Symbol",
-          "Die neue Größe am Ende der Liste"
+          "Die neue Größe am Ende der Liste",
+          "Apple Watch: beim Scrollen findest du alle Größen"
         ]
       },
       {
@@ -804,7 +805,8 @@
           {
             "title": "Die App auf der Uhr",
             "text": [
-              "Der Bildschirm zeigt den Tropfen mit den Millilitern von heute, eine offene Frage mit „Ja“, „Noch nicht“ und „Überspringen“ und die Taste der Standardgröße; beim Scrollen findest du die anderen Größen. Was du einträgst, kommt auch bei geschlossener App auf dem iPhone an."
+              "Der Bildschirm zeigt den Tropfen mit den Millilitern von heute, eine offene Frage mit „Ja“, „Noch nicht“ und „Überspringen“ und die Taste der Standardgröße; beim Scrollen findest du die anderen Größen. Was du einträgst, kommt auch bei geschlossener App auf dem iPhone an.",
+              "Ist die App noch nicht auf der Uhr, öffne die Watch-App auf dem iPhone: Tippe unter „Verfügbare Apps“ neben PausAqua auf „Installieren“."
             ],
             "steps": [],
             "after": []
@@ -812,14 +814,22 @@
           {
             "title": "Mitteilungen und Komplikationen",
             "text": [
-              "Bei gesperrtem iPhone kommen die Fragen auf die Uhr, mit Tasten zum Antworten. Füge die PausAqua-Komplikation zum Zifferblatt hinzu, um die Milliliter von heute und die nächste Erinnerung zu sehen. Die Darstellung kann dunkel oder hell sein."
+              "Bei gesperrtem iPhone kommen die Fragen auf die Uhr, mit Tasten zum Antworten. Füge die PausAqua-Komplikation zum Zifferblatt hinzu, um die Milliliter von heute und die nächste Erinnerung zu sehen. Die Darstellung kann dunkel oder hell sein.",
+              "Um die Komplikation hinzuzufügen, lege den Finger auf das Zifferblatt, tippe auf „Bearbeiten“, wische bis „Komplikationen“, tippe auf einen Platz und wähle PausAqua."
             ],
             "steps": [],
             "after": []
           }
         ],
         "shots": [
-          "Tropfen und Frage auf der Uhr"
+          "Watch-App auf dem iPhone: PausAqua unter „Verfügbare Apps“ wird installiert",
+          "Die App auf der Uhr: der Tropfen mit den Millilitern von heute, das Ziel und die nächste Erinnerung",
+          "„Hast du getrunken?“ mit den ersten beiden Größen, „Noch nicht“ und „Überspringen“",
+          "Finger auf das Zifferblatt legen und „Bearbeiten“ tippen",
+          "Auf einen Komplikationsplatz tippen und PausAqua wählen",
+          "Die PausAqua-Komplikation mit den Millilitern von heute",
+          "Das Zifferblatt mit der Komplikation in der Mitte",
+          "„Darstellung“ auf der Uhr: dunkel oder hell"
         ]
       },
       {
@@ -863,6 +873,7 @@
             "title": "Hinzufügen",
             "text": [
               "Auf iPhone und iPad hältst du eine leere Stelle des Home-Bildschirms gedrückt → Bearbeiten → Widget hinzufügen → PausAqua. Auf dem Mac Rechtsklick auf den Schreibtisch → Widgets bearbeiten → PausAqua.",
+              "Auf der Apple Watch ist PausAqua eine Komplikation: Finger auf das Zifferblatt legen → Bearbeiten → Komplikationen, auf einen Platz tippen und PausAqua wählen.",
               "Ein Getränk, das bei gesperrtem iPhone auf einem anderen Gerät eingetragen wird, erscheint in den Widgets unter Umständen erst beim Öffnen der App: iOS entscheidet, wann sie aktualisiert werden."
             ],
             "steps": [],
@@ -875,7 +886,15 @@
           "PausAqua unter den Widgets suchen",
           "Widget „Heute“: Das große hat „+ Glas“",
           "Widget „Tropfen“",
-          "Widget „Übersicht“"
+          "Widget „Übersicht“",
+          "Apple Watch: Finger auf das Zifferblatt legen und „Bearbeiten“ tippen",
+          "Apple Watch: auf einen Komplikationsplatz tippen und PausAqua wählen",
+          "Apple Watch: die Komplikation mit den Millilitern von heute",
+          "Apple Watch: das Zifferblatt mit der Komplikation",
+          "Apple Watch: Auf einem Zifferblatt mit großem Platz „Bearbeiten“ tippen",
+          "Apple Watch: die große rechteckige Komplikation mit den Millilitern von heute und der nächsten Erinnerung",
+          "Apple Watch: die große Komplikation im Platz des Zifferblatts",
+          "Apple Watch: das Zifferblatt mit dem Balken zum Ziel und der nächsten Erinnerung"
         ]
       },
       {
@@ -885,7 +904,8 @@
           {
             "title": "Darstellung, Sprache und Einheiten",
             "text": [
-              "Unter Einstellungen → Darstellung wählst du ein helles oder dunkles Design oder wie das System, eine der 10 Sprachen (oder „Automatisch“) und die Einheit: Milliliter oder Flüssigunzen."
+              "Unter Einstellungen → Darstellung wählst du ein helles oder dunkles Design oder wie das System, eine der 10 Sprachen (oder „Automatisch“) und die Einheit: Milliliter oder Flüssigunzen.",
+              "Auf der Apple Watch steht „Darstellung“ unten auf dem App-Bildschirm: Wähle dunkel (Standard) oder hell."
             ],
             "steps": [],
             "after": []
@@ -914,7 +934,14 @@
           "Einstellungen → Darstellung: Sprache, Design und Maßeinheit",
           "Englisch gewählt: Der Tab Darstellung wechselt sofort, ohne Neustart",
           "Der Bildschirm Heute auf Englisch",
-          "Dunkles Design"
+          "Dunkles Design",
+          "Apple Watch: „Darstellung“ und „Diagnose“ unten in der App, nach den Größen",
+          "Apple Watch: „Darstellung“ mit dem dunklen Design, dem Standard",
+          "Apple Watch: dasselbe Menü mit hellem Design",
+          "Apple Watch: Auf einem Zifferblatt mit großem Platz „Bearbeiten“ tippen",
+          "Apple Watch: die große rechteckige Komplikation mit den Millilitern von heute und der nächsten Erinnerung",
+          "Apple Watch: die große Komplikation im Platz des Zifferblatts",
+          "Apple Watch: das Zifferblatt mit dem Balken zum Ziel und der nächsten Erinnerung"
         ]
       },
       {
