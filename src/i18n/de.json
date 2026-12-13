@@ -275,6 +275,14 @@
       {
         "q": "Beim Import einer Datei erscheinen einige Zeilen als „Duplikate“. Warum?",
         "a": "Eine Zeile ist ein Duplikat, wenn im Tagebuch schon ein Getränk mit demselben Datum und derselben Uhrzeit steht, auf die Minute genau. Diese Zeilen werden übersprungen, die anderen importiert."
+      },
+      {
+        "q": "Ich habe in der App eine Sprache gewählt: Warum stehen Namen und Beschreibungen in der Widget-Galerie in der Sprache des Geräts?",
+        "a": "Die Widget-Galerie zeigt das System, nicht die App, und es verwendet die Sprache des Geräts. Sobald die Widgets hinzugefügt sind, zeigen sie ihre Inhalte in der Sprache, die du in der App gewählt hast."
+      },
+      {
+        "q": "In der Ersteinrichtung wechselt die Begrüßung die Sprache: Ist das normal?",
+        "a": "Ja. Das „Willkommen“ im ersten Schritt wechselt alle paar Sekunden durch die Sprachen der App, beginnend mit der ausgewählten. Deine gewählte Sprache ist die darunter hervorgehobene."
       }
     ]
   },
@@ -330,6 +338,28 @@
     "short": "{d}. {mon}",
     "shortRange": "{d1}.–{d2}. {mon}",
     "items": {
+      "2026.12.016": {
+        "groups": [
+          {
+            "title": "Sprache der App",
+            "points": [
+              "Wenn du für die App eine andere Sprache als die des Geräts wählst, sind die Widgets jetzt vollständig in dieser Sprache. Vorher blieben einige Wörter („Getrunken“, „von“, „Davor“) in der Systemsprache.",
+              "Die Standardnamen der Größen (Glas, Tasse, Trinkflasche, Flasche) folgen immer der Sprache der App: auf den Tasten, in den Widgets, auf der Watch und in den Einstellungen. Auch bei Größen aus einer importierten Datei oder von einem anderen Gerät mit einer anderen Sprache.",
+              "Namen, die du selbst geschrieben hast, bleiben so, wie du sie geschrieben hast."
+            ]
+          }
+        ]
+      },
+      "2026.12.015": {
+        "groups": [
+          {
+            "title": "iPad",
+            "points": [
+              "Behoben: In den Einstellungen öffnete die Taste „Einrichtung wiederholen“ die geführte Einrichtung nicht."
+            ]
+          }
+        ]
+      },
       "2026.12.014": {
         "groups": [
           {
@@ -975,6 +1005,7 @@
             "title": "Darstellung, Sprache und Einheiten",
             "text": [
               "Unter Einstellungen → Darstellung wählst du ein helles oder dunkles Design oder wie das System, eine der 10 Sprachen (oder „Automatisch“) und die Einheit: Milliliter oder Flüssigunzen.",
+              "Die gewählte Sprache gilt für App, Widgets und Apple Watch. Die Standardnamen der Größen werden automatisch übersetzt, selbst geschriebene Namen nicht. Die Widget-Galerie bleibt in der Sprache des Geräts.",
               "Auf der Apple Watch steht „Darstellung“ unten auf dem App-Bildschirm: Wähle dunkel (Standard) oder hell."
             ],
             "steps": [],
@@ -984,7 +1015,8 @@
             "title": "Zurücksetzen und löschen",
             "text": [
               "„Standardwerte wiederherstellen“ stellt das Zeitfenster 09:00–19:00, alle Tage, eine Erinnerung alle 25 Minuten, die Frage nach 1 Minute, höchstens 3 „Noch nicht“ und die Systemdarstellung wieder her; Größen und Tagebuch bleiben.",
-              "„Alle meine Daten löschen“ löscht Tagebuch und Zielverlauf, nachdem du LÖSCHEN eingegeben hast: Exportiere vorher eine Kopie, wenn du sie brauchst."
+              "„Alle meine Daten löschen“ löscht Tagebuch und Zielverlauf, nachdem du LÖSCHEN eingegeben hast: Exportiere vorher eine Kopie, wenn du sie brauchst.",
+              "Auf dem iPad schließt „Einrichtung wiederholen“ die Einstellungen und öffnet die geführte Einrichtung."
             ],
             "steps": [],
             "after": []

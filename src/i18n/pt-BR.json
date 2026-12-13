@@ -275,6 +275,14 @@
       {
         "q": "Ao importar um arquivo, algumas linhas aparecem como “duplicadas”. Por quê?",
         "a": "Uma linha é duplicada se o diário já tiver uma bebida com a mesma data e o mesmo horário, no minuto. Essas linhas são ignoradas; as outras são importadas."
+      },
+      {
+        "q": "Escolhi um idioma no app: por que na galeria de widgets os nomes e descrições estão no idioma do dispositivo?",
+        "a": "A galeria de widgets é mostrada pelo sistema, não pelo app, e usa o idioma do dispositivo. Depois de adicionados, os widgets mostram o conteúdo no idioma escolhido no app."
+      },
+      {
+        "q": "Na configuração inicial a saudação muda de idioma: é normal?",
+        "a": "Sim. O “Bem-vindo” do primeiro passo vai passando pelos idiomas do app a cada poucos segundos, começando pelo selecionado. O idioma escolhido é o que aparece em destaque logo abaixo."
       }
     ]
   },
@@ -330,6 +338,28 @@
     "short": "{d} {mon}",
     "shortRange": "{d1}–{d2} {mon}",
     "items": {
+      "2026.12.016": {
+        "groups": [
+          {
+            "title": "Idioma do app",
+            "points": [
+              "Se você escolher para o app um idioma diferente do dispositivo, agora os widgets ficam todos nesse idioma. Antes algumas palavras (“Bebido”, “de”, “Antes”) continuavam no idioma do sistema.",
+              "Os nomes padrão das medidas (Copo, Caneca, Cantil, Garrafa) seguem sempre o idioma do app: nos botões, nos widgets, no Watch e nos Ajustes. Também as medidas vindas de um arquivo importado ou de outro dispositivo em outro idioma.",
+              "Os nomes que você escreveu ficam como você escreveu."
+            ]
+          }
+        ]
+      },
+      "2026.12.015": {
+        "groups": [
+          {
+            "title": "iPad",
+            "points": [
+              "Corrigido: nos Ajustes, o botão “Revisar configuração inicial” não abria a configuração guiada."
+            ]
+          }
+        ]
+      },
       "2026.12.014": {
         "groups": [
           {
@@ -975,6 +1005,7 @@
             "title": "Aparência, idioma e unidades",
             "text": [
               "Em Ajustes → Aparência escolha tema claro, escuro ou igual ao sistema, um dos 10 idiomas (ou «Automático») e a unidade: mililitros ou onças líquidas.",
+              "O idioma escolhido vale para o app, os widgets e o Apple Watch. Os nomes padrão das medidas são traduzidos sozinhos; os que você escreveu, não. A galeria de widgets continua no idioma do dispositivo.",
               "No Apple Watch, «Aparência» fica no fim da tela do app: escolha escuro (padrão) ou claro."
             ],
             "steps": [],
@@ -984,7 +1015,8 @@
             "title": "Restaurar e apagar",
             "text": [
               "«Restaurar padrões» volta ao horário 09:00–19:00, todos os dias, aviso a cada 25 minutos, pergunta após 1 minuto, no máximo 3 «Ainda não» e aparência do sistema; as medidas e o diário ficam.",
-              "«Apagar todos os meus dados» apaga o diário e o histórico da meta depois de escrever APAGAR: antes exporte uma cópia, se precisar."
+              "«Apagar todos os meus dados» apaga o diário e o histórico da meta depois de escrever APAGAR: antes exporte uma cópia, se precisar.",
+              "No iPad, “Revisar configuração inicial” fecha os Ajustes e abre a configuração guiada."
             ],
             "steps": [],
             "after": []

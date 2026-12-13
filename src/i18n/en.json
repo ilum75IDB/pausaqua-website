@@ -275,6 +275,14 @@
       {
         "q": "When I import a file, some rows show up as “duplicates”. Why?",
         "a": "A row is a duplicate if your log already has a drink with the same date and time, to the minute. Those rows are skipped and the others are imported."
+      },
+      {
+        "q": "I chose a language in the app: why are names and descriptions in the widget gallery in my device's language?",
+        "a": "The widget gallery is shown by the system, not by the app, and it uses your device's language. Once added, the widgets show their contents in the language you chose in the app."
+      },
+      {
+        "q": "In the initial setup the greeting keeps changing language: is that normal?",
+        "a": "Yes. The “Welcome” on the first step cycles through the app's languages every few seconds, starting from the one selected. Your chosen language is the one highlighted below it."
       }
     ]
   },
@@ -330,6 +338,28 @@
     "short": "{mon} {d}",
     "shortRange": "{mon} {d1}–{d2}",
     "items": {
+      "2026.12.016": {
+        "groups": [
+          {
+            "title": "App language",
+            "points": [
+              "If you choose a language for the app that differs from your device's, the widgets are now entirely in that language. Before, a few words (“Drank”, “of”, “Earlier”) stayed in the system language.",
+              "The default size names (Glass, Cup, Flask, Bottle) always follow the app language: on the buttons, in the widgets, on the Watch and in Settings. This includes sizes that came from an imported file or from another device set to a different language.",
+              "Names you wrote yourself stay exactly as you wrote them."
+            ]
+          }
+        ]
+      },
+      "2026.12.015": {
+        "groups": [
+          {
+            "title": "iPad",
+            "points": [
+              "Fixed: in Settings, the “Review Initial Setup” button didn't open the guided setup."
+            ]
+          }
+        ]
+      },
       "2026.12.014": {
         "groups": [
           {
@@ -975,6 +1005,7 @@
             "title": "Appearance, language and units",
             "text": [
               "In Settings → Appearance choose a light or dark theme or the same as your system, one of the 10 languages (or “Automatic”) and the unit: milliliters or fluid ounces.",
+              "The language you choose applies to the app, the widgets and Apple Watch. Default size names are translated automatically; names you wrote yourself are not. The widget gallery stays in your device's language.",
               "On Apple Watch, “Appearance” is at the bottom of the app screen: choose dark (the default) or light."
             ],
             "steps": [],
@@ -984,7 +1015,8 @@
             "title": "Restoring and deleting",
             "text": [
               "“Restore Defaults” brings back the 9:00 AM–7:00 PM window, every day, a reminder every 25 minutes, the question after 1 minute, at most 3 “Not yet” answers and the system appearance; your sizes and log stay.",
-              "“Delete All My Data” deletes your log and goal history once you type DELETE: export a copy first if you need one."
+              "“Delete All My Data” deletes your log and goal history once you type DELETE: export a copy first if you need one.",
+              "On iPad, “Review Initial Setup” closes Settings and opens the guided setup."
             ],
             "steps": [],
             "after": []

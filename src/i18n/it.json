@@ -275,6 +275,14 @@
       {
         "q": "Importando un file, alcune righe risultano «duplicati». Perché?",
         "a": "Una riga è un duplicato se nel diario c'è già una bevuta con la stessa data e la stessa ora, al minuto. Quelle righe vengono saltate, le altre vengono importate."
+      },
+      {
+        "q": "Ho scelto una lingua nell'app: perché nella galleria dei widget nomi e descrizioni sono nella lingua del dispositivo?",
+        "a": "La galleria dei widget la mostra il sistema, non l'app, e usa la lingua del dispositivo. Una volta aggiunti, i widget mostrano i loro contenuti nella lingua scelta nell'app."
+      },
+      {
+        "q": "Nella configurazione iniziale il saluto cambia lingua: è normale?",
+        "a": "Sì. Il «Benvenuto» del primo passo ruota tra le lingue dell'app ogni pochi secondi, partendo da quella selezionata. La lingua scelta è quella evidenziata sotto."
       }
     ]
   },
@@ -330,6 +338,28 @@
     "short": "{d} {mon}",
     "shortRange": "{d1}–{d2} {mon}",
     "items": {
+      "2026.12.016": {
+        "groups": [
+          {
+            "title": "Lingua dell'app",
+            "points": [
+              "Se scegli per l'app una lingua diversa da quella del dispositivo, ora i widget sono tutti in quella lingua. Prima alcune parole («Bevuto», «di», «Prima») restavano nella lingua del sistema.",
+              "I nomi predefiniti delle misure (Bicchiere, Tazza, Borraccia, Bottiglia) seguono sempre la lingua dell'app: nei pulsanti, nei widget, sul Watch e nelle Impostazioni. Anche le misure arrivate da un file importato o da un altro dispositivo con un'altra lingua.",
+              "I nomi che hai scritto tu restano come li hai scritti."
+            ]
+          }
+        ]
+      },
+      "2026.12.015": {
+        "groups": [
+          {
+            "title": "iPad",
+            "points": [
+              "Corretto: nelle Impostazioni il pulsante «Rivedi configurazione iniziale» non apriva la configurazione guidata."
+            ]
+          }
+        ]
+      },
       "2026.12.014": {
         "groups": [
           {
@@ -975,6 +1005,7 @@
             "title": "Aspetto, lingua e unità",
             "text": [
               "In Impostazioni → Aspetto scegli tema chiaro, scuro o come il sistema, una delle 10 lingue (o «Automatica») e l'unità: millilitri o once liquide.",
+              "La lingua scelta vale per l'app, i widget e l'Apple Watch. I nomi predefiniti delle misure si traducono da soli, quelli scritti da te no. La galleria dei widget resta nella lingua del dispositivo.",
               "Sull'Apple Watch «Aspetto» è in fondo alla schermata dell'app: scegli scuro (predefinito) o chiaro."
             ],
             "steps": [],
@@ -984,7 +1015,8 @@
             "title": "Ripristinare ed eliminare",
             "text": [
               "«Ripristina valori predefiniti» riporta fascia 09:00–19:00, tutti i giorni, avviso ogni 25 minuti, domanda dopo 1 minuto, massimo 3 «Non ancora» e aspetto come il sistema; misure e diario restano.",
-              "«Elimina tutti i miei dati» cancella il diario e lo storico dell'obiettivo dopo che hai scritto ELIMINA: prima esporta una copia, se ti serve."
+              "«Elimina tutti i miei dati» cancella il diario e lo storico dell'obiettivo dopo che hai scritto ELIMINA: prima esporta una copia, se ti serve.",
+              "Sull'iPad «Rivedi configurazione iniziale» chiude le Impostazioni e apre la configurazione guidata."
             ],
             "steps": [],
             "after": []
