@@ -2,8 +2,8 @@
 """Genera il sito di PausAqua in tutte le lingue.
 
 Uso:  python3 build.py [--style foto|illustrazione]
-Legge  site.config.json, src/i18n/<lingua>.json, src/sources.json, src/releases.json
-Scrive public/: per ogni lingua la pagina principale e le pagine privacy/, faq/, sources/ e releases/,
+Legge  site.config.json, src/i18n/<lingua>.json, src/sources.json, src/releases.json, src/guide.json
+Scrive public/: per ogni lingua la pagina principale e le pagine privacy/, faq/, sources/, releases/ e guide/,
 più sitemap.xml, robots.txt, version.json, pagina di scelta della lingua e 404.
 Solo libreria standard di Python: nessuna dipendenza.
 """
@@ -26,6 +26,8 @@ SOURCE_NUM = {s["id"]: i + 1 for i, s in enumerate(SOURCES)}
 SOURCE_BY_ID = {s["id"]: s for s in SOURCES}
 # Versioni dell'app, dalla più recente (pagina «Novità» e version.json, issue #1).
 RELEASES = json.loads((SRC / "releases.json").read_text(encoding="utf-8"))
+# Manuale: capitoli, dispositivi di ogni sezione e screenshot (issue #3).
+GUIDE = json.loads((SRC / "guide.json").read_text(encoding="utf-8"))
 SITE = CONFIG["siteUrl"].rstrip("/")
 TODAY = datetime.date.today().isoformat()
 # Firma del CSS nell'indirizzo: a ogni modifica i browser scaricano subito la versione nuova
@@ -48,7 +50,7 @@ if STYLE not in STYLES:
     raise SystemExit(f"Stile sconosciuto: {STYLE} (usa {' o '.join(STYLES)})")
 SEO_LIMITS = {"title": 65, "description": 160}
 # Pagine di ogni lingua e loro percorso sotto /<lingua>/.
-PAGES = {"home": "", "privacy": "privacy/", "faq": "faq/", "sources": "sources/", "releases": "releases/"}
+PAGES = {"home": "", "privacy": "privacy/", "faq": "faq/", "sources": "sources/", "releases": "releases/", "guide": "guide/"}
 # Dove puntano le citazioni [[id]] dalla pagina in costruzione (impostato da render_page).
 CITE_HREF = "sources/"
 IMG_EXT = (".webp", ".jpg", ".jpeg", ".png")
@@ -256,6 +258,8 @@ def render_page(lang, t, langs, page="home"):
     <p class="note">{esc(t['privacy']['updated'])}</p>""")
     elif page == "releases":
         body = releases_body(t["releases"], lang)
+    elif page == "guide":
+        body = guide_body(t["guide"], ui, prefix)
     elif page == "faq":
         faq = "\n".join(
             f'<details class="qa"><summary>{esc(i["q"])}</summary><p>{cite(i["a"], ui)}</p></details>'
@@ -328,6 +332,7 @@ def render_page(lang, t, langs, page="home"):
       <li><a href="{home_rel}#disclaimer">{esc(t['disclaimer']['title'])}</a></li>
       <li><a href="{home_rel}sources/">{esc(t['sources']['title'])}</a></li>
       <li><a href="{home_rel}releases/"{' aria-current="page"' if page == "releases" else ""}>{esc(t['nav']['releases'])}</a></li>
+      <li><a href="{home_rel}guide/"{' aria-current="page"' if page == "guide" else ""}>{esc(t['nav']['guide'])}</a></li>
       {support}
       <li><a href="#main">{esc(ui['backToTop'])}</a></li>
     </ul>
@@ -462,6 +467,124 @@ def releases_body(rt, lang):
   </div>
 </section>
 {RELEASES_JS}"""
+
+
+GUIDE_JS = """<script>
+/* Manuale: una sola scheda aperta; i riquadri aprono il loro argomento; #id apre l'argomento.
+   Senza script le schede funzionano lo stesso (con l'attributo name restano esclusive). */
+(function(){
+  var all=[].slice.call(document.querySelectorAll('.chb')), top=document.querySelector('.top'), ready=false;
+  function go(d){ scrollTo({top:d.getBoundingClientRect().top+scrollY-((top?top.offsetHeight:60)+12),behavior:'smooth'}); }
+  setTimeout(function(){ ready=true; },400);
+  all.forEach(function(d){ d.addEventListener('toggle',function(){
+    if(d.open&&ready){ all.forEach(function(o){ if(o!==d&&o.open) o.open=false; }); requestAnimationFrame(function(){ go(d); }); }
+  }); });
+  [].slice.call(document.querySelectorAll('.tile')).forEach(function(t){ t.addEventListener('click',function(ev){
+    ev.preventDefault(); var d=document.querySelector(t.getAttribute('href')); if(!d) return;
+    if(!d.open) d.open=true; else go(d); history.replaceState(null,'',t.getAttribute('href'));
+  }); });
+  var h=location.hash&&document.getElementById(location.hash.slice(1));
+  if(h&&h.classList.contains('chb')){ all.forEach(function(o){ o.open=(o===h); }); setTimeout(function(){ go(h); },60); }
+})();
+/* Galleria degli screenshot: un dispositivo alla volta, una schermata alla volta. */
+[].slice.call(document.querySelectorAll('.gal')).forEach(function(g){
+  g.classList.add('js');
+  var dev=g.querySelector('.gal-dev.on').dataset.d, idx=0;
+  var prev=g.querySelector('.gal-prev'), next=g.querySelector('.gal-next'), dots=g.querySelector('.gal-dots'), count=g.querySelector('.gal-count');
+  function figs(){ return [].slice.call(g.querySelectorAll('.gal-set[data-d="'+dev+'"] .shot')); }
+  function draw(){
+    var f=figs(), n=f.length;
+    [].slice.call(g.querySelectorAll('.gal-dev')).forEach(function(b){ var on=b.dataset.d===dev; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); });
+    [].slice.call(g.querySelectorAll('.gal-set')).forEach(function(s){ s.classList.toggle('on', s.dataset.d===dev); });
+    f.forEach(function(x,i){ x.classList.toggle('on', i===idx); });
+    g.querySelector('.gal-nav').hidden = n<2;
+    dots.innerHTML=''; f.forEach(function(_,i){ var d=document.createElement('button'); d.type='button'; d.className='gal-dot'+(i===idx?' on':''); d.setAttribute('aria-label',(i+1)+' / '+n); d.onclick=function(){ idx=i; draw(); }; dots.appendChild(d); });
+    count.textContent=(idx+1)+' / '+n; prev.disabled=idx===0; next.disabled=idx===n-1;
+  }
+  [].slice.call(g.querySelectorAll('.gal-dev')).forEach(function(b){ b.addEventListener('click',function(){ dev=b.dataset.d; idx=0; draw(); }); });
+  prev.addEventListener('click',function(){ if(idx>0){ idx--; draw(); } });
+  next.addEventListener('click',function(){ if(idx<figs().length-1){ idx++; draw(); } });
+  draw();
+});
+</script>"""
+
+
+SHOT_EXT = (".png", ".jpg", ".jpeg", ".webp", ".svg")
+
+
+def shot_file(name):
+    """Screenshot del manuale in src/assets/img/guide/ (None se non c'è ancora)."""
+    for ext in SHOT_EXT:
+        if (SRC / "assets" / "img" / "guide" / f"{name}{ext}").exists():
+            return f"{name}{ext}"
+    return None
+
+
+def guide_gallery(meta, ch, gt, prefix):
+    """Screenshot di un capitolo: selettore del dispositivo sopra, sequenza con ‹ › e pallini sotto.
+    Compaiono solo i dispositivi con almeno un file; senza file nessuna galleria."""
+    devices = gt["devices"]
+    sets = {}
+    for shot, caption in zip(meta["shots"], ch["shots"]):
+        f = shot_file(shot["name"])
+        if f:
+            sets.setdefault(shot["device"], []).append((f, caption))
+    if not sets:
+        return ""
+    order = [d for d in "PDMW" if d in sets]
+    tabs = "".join(f'<button type="button" class="gal-dev{" on" if i == 0 else ""}" data-d="{d}" aria-pressed="{"true" if i == 0 else "false"}">{esc(devices[d])}</button>'
+                   for i, d in enumerate(order))
+    views = ""
+    for i, d in enumerate(order):
+        figs = "".join(
+            f'<figure class="shot{" on" if j == 0 else ""}"><div class="fr {d}"><img src="{prefix}assets/img/guide/{f}" alt="{esc(c)}" loading="lazy"></div>'
+            f'<figcaption>{esc(c)}</figcaption></figure>' for j, (f, c) in enumerate(sets[d]))
+        views += f'<div class="gal-set{" on" if i == 0 else ""}" data-d="{d}">{figs}</div>'
+    return f"""<div class="gal">
+  <div class="gal-devs" role="group" aria-label="{esc(gt['deviceLabel'])}">{tabs}</div>
+  <div class="gal-view">{views}</div>
+  <div class="gal-nav"><button type="button" class="gal-prev" aria-label="{esc(gt['prevShot'])}">‹</button><span class="gal-dots"></span><span class="gal-count"></span><button type="button" class="gal-next" aria-label="{esc(gt['nextShot'])}">›</button></div>
+</div>"""
+
+
+def guide_body(gt, ui, prefix):
+    """Pagina «Manuale»: riquadri degli argomenti e schede che si aprono una alla volta (mockup B, issue #3)."""
+    devices = gt["devices"]
+
+    def tags(code):
+        return '<span class="devs">' + "".join(f"<span>{esc(devices[c])}</span>" for c in code) + "</span>"
+
+    tiles, chapters = [], []
+    for i, (meta, ch) in enumerate(zip(GUIDE, gt["chapters"])):
+        cid = meta["id"]
+        tiles.append(f'<a class="tile" href="#{cid}"><span class="i" aria-hidden="true">{meta["icon"]}</span>'
+                     f'<b>{esc(ch["title"])}</b><span>{esc(ch["intro"])}</span></a>')
+        body = ""
+        for code, sec in zip(meta["sections"], ch["sections"]):
+            body += f'<h3>{esc(sec["title"])}{tags(code)}</h3>'
+            body += "".join(f"<p>{cite(x, ui)}</p>" for x in sec["text"])
+            if sec["steps"]:
+                body += '<ol class="passi">' + "".join(f"<li>{cite(x, ui)}</li>" for x in sec["steps"]) + "</ol>"
+            body += "".join(f"<p>{cite(x, ui)}</p>" for x in sec["after"])
+        shots_html = guide_gallery(meta, ch, gt, prefix)
+        chapters.append(f"""<details class="chb" name="guide" id="{cid}"{' open' if i == 0 else ''}>
+  <summary><span aria-hidden="true">{meta['icon']}</span> {esc(ch['title'])}<small>{esc(ch['intro'])}</small></summary>
+  <div class="chb-body{' has-shots' if shots_html else ''}"><div>{body}</div>{shots_html}</div>
+</details>""")
+    return f"""<section class="page-head">
+  <div class="wrap narrow">
+    <p class="eyebrow"><a href="../">{CONFIG['appName']}</a></p>
+    <h1>{esc(gt['title'])}</h1>
+    <p class="lead guide-lead">{esc(gt['lead'])}</p>
+  </div>
+</section>
+<section class="sec page">
+  <div class="wrap">
+    <div class="tiles">{''.join(tiles)}</div>
+{chr(10).join(chapters)}
+  </div>
+</section>
+{GUIDE_JS}"""
 
 
 def render_version_json(langs):

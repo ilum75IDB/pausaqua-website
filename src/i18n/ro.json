@@ -20,6 +20,10 @@
     "releases": {
       "title": "Noutăți în PausAqua: notele fiecărei versiuni",
       "description": "Ce se schimbă în fiecare versiune PausAqua pentru iPhone, iPad, Apple Watch și Mac: funcții noi și corecturi, de la cea mai recentă."
+    },
+    "guide": {
+      "title": "Manualul PausAqua: cum se folosește pe iPhone, iPad, Mac și Watch",
+      "description": "Cum folosești PausAqua: configurare inițială, mementouri, pahare, Istoric, obiectiv, iCloud, Apple Watch, Mac și widgeturi, pas cu pas."
     }
   },
   "ui": {
@@ -37,7 +41,8 @@
     "weight": "Greutate",
     "privacy": "Confidențialitate",
     "faq": "Întrebări",
-    "releases": "Noutăți"
+    "releases": "Noutăți",
+    "guide": "Manual"
   },
   "hero": {
     "eyebrow": "Memento pentru apă · iPhone, iPad, Mac și Apple Watch",
@@ -490,6 +495,545 @@
         ]
       }
     }
+  },
+  "guide": {
+    "title": "Manual",
+    "lead": "Cum folosești PausAqua pe iPhone, iPad, Mac și Apple Watch, de la prima configurare la sincronizarea cu iCloud. Alege un subiect.",
+    "devices": {
+      "P": "iPhone",
+      "D": "iPad",
+      "M": "Mac",
+      "W": "Apple Watch"
+    },
+    "deviceLabel": "Dispozitiv",
+    "prevShot": "Ecranul anterior",
+    "nextShot": "Ecranul următor",
+    "chapters": [
+      {
+        "title": "Primii pași",
+        "intro": "Instalează PausAqua și răspunde la patru întrebări: într-un minut mementourile sunt gata.",
+        "sections": [
+          {
+            "title": "Instalarea aplicației",
+            "text": [
+              "Descarcă PausAqua din App Store pe iPhone, iPad sau Mac. Pe Apple Watch aplicația vine odată cu cea de pe iPhone: dacă nu apare, deschide-o din aplicația Watch de pe iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Configurarea inițială",
+            "text": [],
+            "steps": [
+              "Alege limba: cea a sistemului este deja selectată.",
+              "Alege obiectivul zilnic, de exemplu 2 litri, sau „Niciunul”.",
+              "Spune când începe ziua ta: atunci vine primul memento.",
+              "Spune când se termină: după acea oră mementourile se opresc.",
+              "Verifică rezumatul și atinge „Începe”. PausAqua cere permisiunea pentru notificări."
+            ],
+            "after": [
+              "Pe Mac configurarea apare în balonul de sub picătură, în bara de meniu, cu opțiunea în plus „Deschide la pornirea Mac-ului”."
+            ]
+          },
+          {
+            "title": "Dacă ai refuzat notificările",
+            "text": [
+              "PausAqua funcționează în continuare ca să notezi de mână ce bei, dar fără mementouri. Ca să le reactivezi: pe iPhone și iPad, Configurări → Notificări → PausAqua; pe Mac, Configurări sistem → Notificări → PausAqua.",
+              "Poți relua configurarea oricând din Configurări → Generale → „Revizuiește configurarea inițială”."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Configurarea inițială: limba",
+          "Configurarea inițială: alegerea obiectivului",
+          "Configurarea inițială: începutul zilei",
+          "Configurarea inițială: sfârșitul zilei",
+          "Configurarea inițială: rezumat",
+          "Configurarea inițială: permisiunea pentru notificări",
+          "Configurarea inițială: mementouri active",
+          "Ecranul principal al iPad-ului cu pictograma PausAqua",
+          "Configurarea inițială: limba",
+          "Atinge o limbă: ghidul se schimbă imediat",
+          "Configurarea inițială: alegerea obiectivului",
+          "Configurarea inițială: începutul zilei",
+          "Configurarea inițială: sfârșitul zilei",
+          "Configurarea inițială: rezumat",
+          "Configurarea inițială: mementouri active",
+          "Configurarea inițială: limba (vertical)",
+          "Atinge o limbă: ghidul se schimbă imediat (vertical)",
+          "Configurarea inițială: alegerea obiectivului (vertical)",
+          "Configurarea inițială: începutul zilei (vertical)",
+          "Configurarea inițială: sfârșitul zilei (vertical)",
+          "Configurarea inițială: rezumat (vertical)",
+          "Configurarea inițială în balonul de sub picătură"
+        ]
+      },
+      {
+        "title": "Cum funcționează mementourile",
+        "intro": "Un memento la intervale regulate, apoi o întrebare: ai băut?",
+        "sections": [
+          {
+            "title": "Memento și întrebare",
+            "text": [],
+            "steps": [
+              "La fiecare 25 de minute vine mementoul „Ridică-te, dezmorțește-ți picioarele și bea un pahar cu apă”.",
+              "După 1 minut vine întrebarea „Ai băut?”.",
+              "Răspunde din notificare: „Da” cu mărimea paharului, „Încă nu” (întrebarea revine după 1 minut) sau „Omite”.",
+              "Următorul memento pornește din momentul în care răspunzi."
+            ],
+            "after": [
+              "Pe iPhone și iPad ține apăsat pe notificare ca să vezi butoanele. Pe Mac întrebarea apare într-un balon sub picătură; dacă preferi, în Configurări poți alege notificarea macOS. Cu iPhone-ul blocat, întrebarea ajunge pe Apple Watch."
+            ]
+          },
+          {
+            "title": "Dacă nu răspunzi",
+            "text": [
+              "La al treilea „Încă nu”, mementoul este omis. Dacă nu răspunzi deloc, în jurnal rămâne „Niciun răspuns”; dacă răspunzi mai târziu, înregistrarea se actualizează."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Pauză",
+            "text": [
+              "Ca să oprești mementourile pentru o vreme, atinge „Pauză” în Azi sau dezactivează „Mementouri active” în Configurări → Generale. „Reia” le pornește din nou."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Ore, zile și interval",
+            "text": [
+              "În Configurări → Notificări alegi zilele active, intervalul orar, cât de des vine mementoul, după cât timp vine întrebarea și câte „Încă nu” accepți. „Trimite o notificare de test” trimite un memento după 5 secunde și întrebarea după 15: răspunsurile la test nu ajung în jurnal."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Alerta „Pauză!”: ridică-te și bea un pahar cu apă",
+          "După un minut vine întrebarea „Ai băut?”",
+          "Notificarea „Ai băut?” cu butoanele",
+          "Configurări → Notificări: zile active, interval orar și ciclul mementourilor",
+          "Alerta „Pauză!” apare sus pe iPad, chiar și cu aplicația deschisă",
+          "Azi arată ora următorului memento și butonul „Pauză”",
+          "Configurări → Notificări: atinge ora de început ca s-o schimbi",
+          "Ora de sfârșit: după ea, niciun memento până a doua zi",
+          "Balonul întrebării sub picătură",
+          "Configurări → Notificări: zile, interval orar, ciclu și unde apare întrebarea"
+        ]
+      },
+      {
+        "title": "Pahare și mărimi",
+        "intro": "Mărimile tale, de la pahar la sticla de apă: o atingere ca să notezi ce bei.",
+        "sections": [
+          {
+            "title": "Mărimile",
+            "text": [
+              "La început există „Pahar 250 ml”, mărimea implicită (★). În Configurări → Pahare poți adăuga altele, cu nume, mililitri (de la 50 la 2000) și pictogramă: pahar, cană, sticlă de apă sau sticlă.",
+              "Trage mărimile ca să schimbi ordinea: primele două devin butoanele notificării (🔔)."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "+ Pahar",
+            "text": [
+              "„+ Pahar” înregistrează o băutură oricând. Pe iPhone o atingere folosește mărimea implicită, o atingere lungă te lasă să alegi. Pe iPad, Azi are câte un buton pentru fiecare mărime, iar cea implicită e evidențiată. Pe Mac e săgeata ⌄ de lângă buton. Pe Apple Watch derulează ca să vezi celelalte mărimi.",
+              "Dacă există o întrebare în așteptare, băutura contează ca răspuns „Da”."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Configurări → Pahare cu mărimile",
+          "„Adaugă mărime”: nume, mililitri și pictogramă",
+          "Mărimea nouă la sfârșitul listei",
+          "Configurări → Pahare cu mărimile",
+          "„Adaugă mărime”: nume, mililitri și pictogramă",
+          "Mărimea nouă la sfârșitul listei",
+          "Azi: mărimea nouă are propriul buton",
+          "Atinge ★ ca să faci implicită altă mărime",
+          "Azi: butonul evidențiat este noua mărime implicită",
+          "Apple Watch: derulând găsești toate mărimile",
+          "Configurări → Pahare: mărimile, cu ★ la cea implicită"
+        ]
+      },
+      {
+        "title": "Azi și Istoric",
+        "intro": "Cât ai băut azi și în zilele trecute, cu fiecare băutură în parte.",
+        "sections": [
+          {
+            "title": "Azi",
+            "text": [
+              "Picătura arată cât ai băut azi (în litri peste un litru) și cât mai lipsește până la obiectiv. Dedesubt găsești starea mementourilor, întrebarea în așteptare, cu un „Da” pentru fiecare mărime, și jurnalul zilei.",
+              "Ca să înregistrezi o băutură, atinge „+ Pahar 250 ml”: se adaugă imediat, cu mărimea implicită, fără să aștepți mementoul. Ține apăsat butonul pentru a alege altă mărime."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Istoric",
+            "text": [
+              "Istoricul arată zilele lună de lună, cu mililitrii și o bifă ✓ când ai atins obiectivul acelei zile. Atinge o zi ca să vezi detaliile.",
+              "Pe iPad, Azi și Istoric sunt pe același ecran, cu calendar și ultimele 7 zile. Pe Mac Istoricul este o fereastră: deschide-o din panoul picăturii.",
+              "Pe iPad, aranjarea urmează orientarea: orizontal, Azi e în stânga și Istoricul în dreapta; vertical, Azi e sus și Istoricul dedesubt."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Adăugarea sau corectarea unei băuturi",
+            "text": [],
+            "steps": [
+              "În Istoric atinge ＋.",
+              "Alege ziua, ora și mărimea (sau „Altă…” pentru o valoare liberă).",
+              "Salvează. Dacă există deja o înregistrare în același minut, PausAqua îți spune înainte."
+            ],
+            "after": [
+              "Ca să modifici sau să ștergi o înregistrare: pe iPhone și iPad atinge-o; pe Mac clic ca s-o modifici, clic dreapta pentru „Modifică” sau „Șterge”."
+            ]
+          }
+        ],
+        "shots": [
+          "Azi cu picătura și jurnalul",
+          "Istoricul lunii, cu ✓ în zilele atinse",
+          "Detaliul unei zile, cu toate băuturile",
+          "„Adaugă o băutură”: ziua, ora și măsura",
+          "Alegerea zilei",
+          "Alegerea orei",
+          "„Editează băutura”, cu „Șterge băutura”",
+          "Orizontal: Azi în stânga, Istoric în dreapta",
+          "Vertical: Azi sus, Istoric dedesubt",
+          "Panoul picăturii: azi, întrebarea și jurnalul",
+          "Fereastra Istoric: zilele în stânga, jurnalul în dreapta"
+        ]
+      },
+      {
+        "title": "Obiectiv zilnic",
+        "intro": "Cât vrei să bei în fiecare zi și cum se schimbă în timp.",
+        "sections": [
+          {
+            "title": "Stabilirea obiectivului",
+            "text": [
+              "În Configurări → Generale alege 1,5, 2 sau 2,5 litri, o valoare personalizată cu − și +, sau „Niciunul”. Cu „Oprește mementourile la atingerea obiectivului”, mementourile se opresc până a doua zi."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Istoricul obiectivului",
+            "text": [
+              "Fiecare zi din Istoric este evaluată cu obiectivul valabil în acea zi: dacă îți mărești obiectivul, zilele atinse rămân atinse. Noua valoare se aplică de azi.",
+              "În „Istoricul obiectivului” vezi perioadele cu valoarea lor. Dacă înainte aveai alt obiectiv, atinge „Adaugă o perioadă anterioară” și indică valoarea și până când a fost valabilă."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Setările obiectivului",
+          "Istoricul obiectivului cu o singură perioadă",
+          "„Adaugă o perioadă anterioară”: obiectivul de atunci și data de sfârșit",
+          "Alegerea zilei în care se încheie perioada",
+          "Perioada anterioară gata, cu rezultatul",
+          "Istoricul obiectivului cu două perioade",
+          "„Modifică perioada”, cu „Șterge perioada”",
+          "Setările obiectivului",
+          "Istoricul obiectivului cu o singură perioadă",
+          "„Adaugă o perioadă anterioară”: obiectivul de atunci și data de sfârșit",
+          "Alegerea zilei în care se încheie perioada",
+          "Perioada anterioară gata, cu rezultatul",
+          "Istoricul obiectivului cu două perioade",
+          "„Modifică perioada”, cu „Șterge perioada”",
+          "Înainte: 10 decembrie (1,5 L) nu atinge obiectivul de 2 L, 11 din 13 zile",
+          "După perioada de 1,5 L până la 11 decembrie: 12 din 13 zile",
+          "Configurări → Generale: obiectivul și „Istoricul obiectivului”"
+        ]
+      },
+      {
+        "title": "Export și import (CSV)",
+        "intro": "O copie a jurnalului într-un fișier pe care îl poți deschide într-un program de calcul tabelar.",
+        "sections": [
+          {
+            "title": "Exportul",
+            "text": [
+              "În Istoric atinge „Exportă” și alege una sau mai multe zile, o lună sau mai multe luni. Pe iPhone și iPad partajează fișierul (AirDrop, Fișiere, Mail); pe Mac îl salvezi unde vrei."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Importul",
+            "text": [
+              "Atinge „Importă” și alege un fișier CSV. Înainte de salvare vezi o previzualizare: câte înregistrări, câți mililitri, dublurile (aceeași dată și oră la minut) care vor fi omise și mărimile noi care vor fi adăugate. Pe Mac poți și să tragi fișierul peste fereastra Istoric."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Formatul",
+            "text": [
+              "Coloane Data, Ora, Esito, Origine, Millilitri și Misura (dată, oră, rezultat, sursă, mililitri, mărime), separate prin punct și virgulă. Fișierul rămâne în italiană în toate limbile, ca să poată fi importat pe orice dispozitiv."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "„Exportă CSV” pe zile: atinge zilele în calendar",
+          "Exportul unei luni",
+          "Exportul mai multor luni",
+          "„Perioadă neîncheiată”: „Exportă oricum” sau „Anulează”",
+          "Fișierul gata de partajat",
+          "„Salvează în Fișiere”: alege dosarul",
+          "Import CSV din Istoric",
+          "Alegerea fișierului în aplicația Fișiere",
+          "Previzualizare înainte de import",
+          "Import finalizat",
+          "„Exportă CSV” pe zile: atinge zilele în calendar",
+          "Exportul unei luni",
+          "Exportul mai multor luni",
+          "„Perioadă neîncheiată”: „Exportă oricum” sau „Anulează”",
+          "Fișierul gata de partajat",
+          "„Salvează în Fișiere”: alege dosarul",
+          "Import CSV din Istoric",
+          "Alegerea fișierului în aplicația Fișiere",
+          "Previzualizare înainte de import",
+          "Import finalizat",
+          "După import: Istoricul cu zilele și mărimile noi în Azi",
+          "„Exportă CSV” pe zile: fă clic pe zilele din calendar",
+          "Exportul unei luni",
+          "Exportul mai multor luni",
+          "„Importă CSV”: trage fișierul aici sau alege-l",
+          "Previzualizarea importului"
+        ]
+      },
+      {
+        "title": "Sincronizare iCloud",
+        "intro": "Același jurnal pe Mac, iPhone și iPad.",
+        "sections": [
+          {
+            "title": "Activarea",
+            "text": [
+              "Activează „Sincronizează cu iCloud” în Configurări → Generale pe fiecare dispozitiv, cu același cont Apple. O băutură înregistrată pe un dispozitiv apare de obicei pe celelalte în câteva secunde; pe Mac poate dura câteva minute. Apple Watch trece prin iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Prima conectare",
+            "text": [
+              "Înainte de conectare, PausAqua salvează o copie a jurnalului: pe iPhone și iPad în Fișiere → Pe iPhone-ul meu (sau iPad) → PausAqua, pe Mac în dosarul Descărcări. Apoi unește jurnalele și elimină dublurile."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Dezactivarea",
+            "text": [
+              "Dacă dezactivezi sincronizarea nu pierzi nimic: jurnalul și configurările rămân pe dispozitiv."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Dacă nu funcționează",
+            "text": [
+              "Verifică dacă ești conectat la iCloud și dacă iCloud este activ pentru PausAqua: pe iPhone și iPad, Configurări → numele tău → iCloud; pe Mac, Configurări sistem → Cont Apple → iCloud."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "„Sincronizează cu iCloud” în Generale",
+          "iPad: „Sincronizează cu iCloud” activă, cu dispozitivele conectate și ultima actualizare",
+          "Configurări → Generale: secțiunea „Sincronizare iCloud”"
+        ]
+      },
+      {
+        "title": "Apple Watch",
+        "intro": "Răspunde și notează de la încheietură, chiar și cu iPhone-ul în buzunar.",
+        "sections": [
+          {
+            "title": "Aplicația de pe ceas",
+            "text": [
+              "Ecranul arată picătura cu mililitrii de azi, întrebarea în așteptare cu „Da”, „Încă nu” și „Omite” și butonul mărimii implicite; derulând găsești celelalte mărimi. Ce notezi ajunge pe iPhone chiar și cu aplicația închisă.",
+              "Dacă aplicația nu e încă pe ceas, deschide aplicația Watch de pe iPhone: la „Aplicații disponibile”, atinge „Instalează” lângă PausAqua."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Notificări și complicații",
+            "text": [
+              "Cu iPhone-ul blocat, întrebările ajung pe ceas, cu butoane pentru răspuns. Adaugă complicația PausAqua pe cadran ca să vezi mililitrii de azi și următorul memento. Aspectul poate fi întunecat sau deschis.",
+              "Ca să adaugi complicația, ține apăsat pe cadran, atinge „Editează”, glisează până la „Complicații”, atinge un loc și alege PausAqua."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Aplicația Watch de pe iPhone: PausAqua la „Aplicații disponibile”, în curs de instalare",
+          "Aplicația de pe ceas: picătura cu mililitrii de azi, obiectivul și următorul memento",
+          "„Ai băut?” cu primele două mărimi, „Încă nu” și „Omite”",
+          "Ține apăsat pe cadran și atinge „Editează”",
+          "Atinge un loc de complicație și alege PausAqua",
+          "Complicația PausAqua cu mililitrii de azi",
+          "Cadranul cu complicația în mijloc",
+          "„Aspect” pe ceas: întunecat sau luminos"
+        ]
+      },
+      {
+        "title": "PausAqua pe Mac",
+        "intro": "O picătură în bara de meniu, mereu la un clic distanță.",
+        "sections": [
+          {
+            "title": "Bara de meniu și panoul",
+            "text": [
+              "Picătura din bara de meniu arată mililitrii de azi (și cu obiectivul, dacă alegi asta în Aspect). Un „!” arată o întrebare în așteptare. Clic pe picătură: se deschide panoul cu „+ Pahar”, întrebarea, jurnalul de azi și butoanele Istoric și Configurări."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Ferestre, Dock și pornire",
+            "text": [
+              "Istoric și Configurări (⌘,) sunt ferestre obișnuite. În Configurări → Generale alegi dacă pictograma din Dock apare doar cu Istoricul deschis, mereu sau niciodată și dacă PausAqua se deschide la pornirea Mac-ului. În meniul PausAqua găsești „Despre PausAqua”."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Panoul picăturii în bara de meniu",
+          "Fereastra Istoric: zilele în stânga, jurnalul în dreapta",
+          "Configurări → Generale: „Deschide la pornirea Mac-ului”",
+          "Configurări → Aspect: „Afișează pictograma în Dock și meniuri”"
+        ]
+      },
+      {
+        "title": "Widgeturi",
+        "intro": "Cât ai băut, fără să deschizi aplicația.",
+        "sections": [
+          {
+            "title": "Widgeturile",
+            "text": [
+              "„Azi” (mediu și mare) arată mililitrii, obiectivul, următorul memento și băuturile de azi; cel mare are „+ Pahar”. „Picătură” și „Rezumat” sunt mici. Pe iPhone există și widgeturi pentru ecranul de blocare."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Adăugarea lor",
+            "text": [
+              "Pe iPhone și iPad ține apăsat pe un spațiu gol al ecranului principal → Editează → Adaugă widget → PausAqua. Pe Mac, clic dreapta pe birou → Editează widgeturile → PausAqua.",
+              "Pe Apple Watch, PausAqua este o complicație: ține apăsat pe cadran → Editează → Complicații, atinge un loc și alege PausAqua.",
+              "O băutură înregistrată pe alt dispozitiv cu iPhone-ul blocat poate apărea în widgeturi doar când deschizi aplicația: iOS decide când le actualizează."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Widgeturile pe ecranul principal: „Picătură”, „Rezumat” și „Azi”",
+          "Ține apăsat pe un spațiu gol → Editează → Adaugă widget",
+          "Caută PausAqua printre widgeturi",
+          "Widgetul „Azi”: cel mare are „+ Pahar”",
+          "Widgetul „Picătură”",
+          "Widgetul „Rezumat”",
+          "Widgeturile pe ecranul principal: „Picătură”, „Rezumat” și „Azi”",
+          "Ține apăsat pe un spațiu gol → Editează → Adaugă widget",
+          "Widgetul „Azi” mediu, cu băuturile de azi",
+          "Widgetul „Azi”: cel mare are „+ Pahar”",
+          "Widgetul „Picătură”",
+          "Widgetul „Rezumat”",
+          "Apple Watch: ține apăsat pe cadran și atinge „Editează”",
+          "Apple Watch: atinge un loc de complicație și alege PausAqua",
+          "Apple Watch: complicația cu mililitrii de azi",
+          "Apple Watch: cadranul cu complicația",
+          "Apple Watch: pe un cadran cu un loc mare, atinge „Editează”",
+          "Apple Watch: complicația dreptunghiulară mare, cu mililitrii de azi și următorul memento",
+          "Apple Watch: complicația mare în locul de pe cadran",
+          "Apple Watch: cadranul cu bara spre obiectiv și următorul memento",
+          "Widgeturile de pe desktopul Mac-ului"
+        ]
+      },
+      {
+        "title": "Alte configurări",
+        "intro": "Aspect, limbă, unități și datele tale.",
+        "sections": [
+          {
+            "title": "Aspect, limbă și unități",
+            "text": [
+              "În Configurări → Aspect alegi temă deschisă, întunecată sau ca sistemul, una dintre cele 10 limbi (sau „Automată”) și unitatea: mililitri sau uncii lichide.",
+              "Pe Apple Watch, „Aspect” e în partea de jos a ecranului aplicației: alege întunecat (implicit) sau luminos."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Restabilire și ștergere",
+            "text": [
+              "„Restabilește valorile implicite” readuce intervalul 09:00–19:00, toate zilele, memento la fiecare 25 de minute, întrebarea după 1 minut, maximum 3 „Încă nu” și aspectul sistemului; mărimile și jurnalul rămân.",
+              "„Șterge toate datele mele” șterge jurnalul și istoricul obiectivului după ce scrii ȘTERGE: înainte exportă o copie, dacă ai nevoie."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Despre PausAqua",
+            "text": [
+              "În Configurări → Generale → „Despre PausAqua” găsești versiunea, site-ul, confidențialitatea și „Scrie la asistență”."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Configurări → Generale: obiectiv, mementouri și notificări",
+          "Generale, jos: informații, configurarea inițială, resetarea și ștergerea datelor",
+          "Configurări → Aspect: limbă, temă și unitate de măsură",
+          "Engleza aleasă: fila Aspect se schimbă imediat, fără repornire",
+          "Ecranul Azi în engleză",
+          "Temă întunecată",
+          "Configurări → Generale: obiectiv, mementouri și notificări",
+          "Generale, jos: informații, configurarea inițială, resetarea și ștergerea datelor",
+          "Configurări → Aspect: limbă, temă și unitate de măsură",
+          "Temă întunecată",
+          "Apple Watch: „Aspect” și „Diagnosticare” în partea de jos a aplicației, după mărimi",
+          "Apple Watch: „Aspect” cu tema întunecată, cea implicită",
+          "Apple Watch: același meniu cu tema luminoasă",
+          "Apple Watch: pe un cadran cu un loc mare, atinge „Editează”",
+          "Apple Watch: complicația dreptunghiulară mare, cu mililitrii de azi și următorul memento",
+          "Apple Watch: complicația mare în locul de pe cadran",
+          "Apple Watch: cadranul cu bara spre obiectiv și următorul memento",
+          "Configurări → Generale: obiectiv, mementouri, iCloud și notificări",
+          "Configurări → Aspect: limba, tema, pictograma din Dock și unitățile",
+          "„Despre PausAqua”: versiune, site, confidențialitate și asistență"
+        ]
+      },
+      {
+        "title": "Ai nevoie de ajutor?",
+        "intro": "Întrebări frecvente, noutăți și asistență.",
+        "sections": [
+          {
+            "title": "Unde găsești răspunsuri",
+            "text": [
+              "Citește Întrebările frecvente și pagina Noutăți ca să afli ce se schimbă în fiecare versiune. Dacă ceva nu merge, scrie la {email} din aplicație („Scrie la asistență”): versiunea, dispozitivul și sistemul sunt deja în subiect."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": []
+      }
+    ]
   },
   "footer": {
     "tagline": "Un memento să bei apă și să faci pauze, pe iPhone, iPad, Mac și Apple Watch.",

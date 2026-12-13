@@ -20,6 +20,10 @@
     "releases": {
       "title": "Neuigkeiten in PausAqua: die Hinweise zu jeder Version",
       "description": "Was sich in jeder Version von PausAqua für iPhone, iPad, Apple Watch und Mac ändert: neue Funktionen und Korrekturen, die neueste zuerst."
+    },
+    "guide": {
+      "title": "PausAqua-Handbuch: so nutzt du es auf iPhone, iPad, Mac und Watch",
+      "description": "So nutzt du PausAqua: Ersteinrichtung, Erinnerungen, Gläser, Verlauf, Tagesziel, iCloud, Apple Watch, Mac und Widgets, Schritt für Schritt."
     }
   },
   "ui": {
@@ -37,7 +41,8 @@
     "weight": "Gewicht",
     "privacy": "Datenschutz",
     "faq": "Fragen",
-    "releases": "Neuigkeiten"
+    "releases": "Neuigkeiten",
+    "guide": "Handbuch"
   },
   "hero": {
     "eyebrow": "Trink-Erinnerung · iPhone, iPad, Mac und Apple Watch",
@@ -490,6 +495,545 @@
         ]
       }
     }
+  },
+  "guide": {
+    "title": "Handbuch",
+    "lead": "So nutzt du PausAqua auf iPhone, iPad, Mac und Apple Watch, von der Ersteinrichtung bis zur iCloud-Synchronisierung. Wähle ein Thema.",
+    "devices": {
+      "P": "iPhone",
+      "D": "iPad",
+      "M": "Mac",
+      "W": "Apple Watch"
+    },
+    "deviceLabel": "Gerät",
+    "prevShot": "Vorheriger Bildschirm",
+    "nextShot": "Nächster Bildschirm",
+    "chapters": [
+      {
+        "title": "Erste Schritte",
+        "intro": "Installiere PausAqua und beantworte vier Fragen: In einer Minute sind die Erinnerungen bereit.",
+        "sections": [
+          {
+            "title": "App installieren",
+            "text": [
+              "Lade PausAqua aus dem App Store auf iPhone, iPad oder Mac. Auf die Apple Watch kommt die App zusammen mit der iPhone-App: Falls sie fehlt, öffne sie über die Watch-App des iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Die Ersteinrichtung",
+            "text": [],
+            "steps": [
+              "Wähle die Sprache: Die Systemsprache ist schon ausgewählt.",
+              "Wähle dein Tagesziel, zum Beispiel 2 Liter, oder „Keins“.",
+              "Gib an, wann dein Tag beginnt: Ab dann kommt die erste Erinnerung.",
+              "Gib an, wann er endet: Danach hören die Erinnerungen auf.",
+              "Prüfe die Zusammenfassung und tippe auf „Los geht's“. PausAqua bittet um die Erlaubnis für Mitteilungen."
+            ],
+            "after": [
+              "Auf dem Mac erscheint die Einrichtung in der Sprechblase unter dem Tropfen in der Menüleiste, mit der zusätzlichen Option „Beim Anmelden öffnen“."
+            ]
+          },
+          {
+            "title": "Wenn du Mitteilungen abgelehnt hast",
+            "text": [
+              "PausAqua funktioniert trotzdem, um deine Getränke von Hand einzutragen, aber ohne Erinnerungen. Zum Einschalten: auf iPhone und iPad Einstellungen → Mitteilungen → PausAqua; auf dem Mac Systemeinstellungen → Mitteilungen → PausAqua.",
+              "Du kannst die Einrichtung jederzeit wiederholen: Einstellungen → Allgemein → „Ersteinrichtung ansehen“."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Ersteinrichtung: Sprache",
+          "Ersteinrichtung: Wahl des Ziels",
+          "Ersteinrichtung: Beginn des Tages",
+          "Ersteinrichtung: Ende des Tages",
+          "Ersteinrichtung: Zusammenfassung",
+          "Ersteinrichtung: Erlaubnis für Mitteilungen",
+          "Ersteinrichtung: Erinnerungen aktiv",
+          "Der Home-Bildschirm des iPad mit dem PausAqua-Symbol",
+          "Ersteinrichtung: Sprache",
+          "Tippe auf eine Sprache: Die Anleitung wechselt sofort",
+          "Ersteinrichtung: Wahl des Ziels",
+          "Ersteinrichtung: Beginn des Tages",
+          "Ersteinrichtung: Ende des Tages",
+          "Ersteinrichtung: Zusammenfassung",
+          "Ersteinrichtung: Erinnerungen aktiv",
+          "Ersteinrichtung: Sprache (Hochformat)",
+          "Tippe auf eine Sprache: Die Anleitung wechselt sofort (Hochformat)",
+          "Ersteinrichtung: Wahl des Ziels (Hochformat)",
+          "Ersteinrichtung: Beginn des Tages (Hochformat)",
+          "Ersteinrichtung: Ende des Tages (Hochformat)",
+          "Ersteinrichtung: Zusammenfassung (Hochformat)",
+          "Ersteinrichtung in der Sprechblase unter dem Tropfen"
+        ]
+      },
+      {
+        "title": "So funktionieren die Erinnerungen",
+        "intro": "Eine Erinnerung in regelmäßigen Abständen, dann eine Frage: Hast du getrunken?",
+        "sections": [
+          {
+            "title": "Erinnerung und Frage",
+            "text": [],
+            "steps": [
+              "Alle 25 Minuten kommt die Erinnerung „Steh auf, streck die Beine und trink ein Glas Wasser“.",
+              "Nach 1 Minute kommt die Frage „Hast du getrunken?“.",
+              "Antworte in der Mitteilung: „Ja“ mit der Glasgröße, „Noch nicht“ (die Frage kommt nach 1 Minute wieder) oder „Überspringen“.",
+              "Die nächste Erinnerung beginnt ab dem Moment deiner Antwort."
+            ],
+            "after": [
+              "Auf iPhone und iPad hältst du die Mitteilung gedrückt, um die Tasten zu sehen. Auf dem Mac erscheint die Frage in einer Sprechblase unter dem Tropfen; wenn du magst, wählst du in den Einstellungen die macOS-Mitteilung. Bei gesperrtem iPhone kommt die Frage auf die Apple Watch."
+            ]
+          },
+          {
+            "title": "Wenn du nicht antwortest",
+            "text": [
+              "Beim dritten „Noch nicht“ wird die Erinnerung übersprungen. Antwortest du gar nicht, steht im Tagebuch „Keine Antwort“; antwortest du später, wird der Eintrag aktualisiert."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Pause",
+            "text": [
+              "Um die Erinnerungen eine Weile anzuhalten, tippe in Heute auf „Pause“ oder schalte „Erinnerungen aktiv“ unter Einstellungen → Allgemein aus. „Fortsetzen“ startet sie wieder."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Zeiten, Tage und Abstand",
+            "text": [
+              "Unter Einstellungen → Mitteilungen wählst du die aktiven Tage, das Zeitfenster, wie oft die Erinnerung kommt, wann die Frage folgt und wie viele „Noch nicht“ erlaubt sind. „Testmitteilung senden“ schickt nach 5 Sekunden eine Erinnerung und nach 15 die Frage: Antworten auf den Test kommen nicht ins Tagebuch."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Hinweis „Pause!“: Steh auf und trink ein Glas Wasser",
+          "Eine Minute später kommt die Frage „Hast du getrunken?“",
+          "Mitteilung „Hast du getrunken?“ mit den Tasten",
+          "Einstellungen → Mitteilungen: aktive Tage, Zeitfenster und Erinnerungszyklus",
+          "Der Hinweis „Pause!“ erscheint oben auf dem iPad, auch bei geöffneter App",
+          "Heute zeigt die Uhrzeit der nächsten Erinnerung und die Taste „Pause“",
+          "Einstellungen → Mitteilungen: Tippe auf die Startzeit, um sie zu ändern",
+          "Die Endzeit: danach keine Erinnerungen bis zum nächsten Tag",
+          "Sprechblase der Frage unter dem Tropfen",
+          "Einstellungen → Mitteilungen: Tage, Zeitfenster, Zyklus und wo die Frage erscheint"
+        ]
+      },
+      {
+        "title": "Gläser und Größen",
+        "intro": "Deine Größen, vom Glas bis zur Trinkflasche: ein Tipp, um einzutragen, was du trinkst.",
+        "sections": [
+          {
+            "title": "Die Größen",
+            "text": [
+              "Am Anfang gibt es „Glas 250 ml“, die Standardgröße (★). Unter Einstellungen → Gläser fügst du weitere hinzu, mit Name, Millilitern (50 bis 2000) und Symbol: Glas, Tasse, Trinkflasche oder Flasche.",
+              "Ziehe die Größen, um die Reihenfolge zu ändern: Die ersten beiden werden zu den Tasten der Mitteilung (🔔)."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "+ Glas",
+            "text": [
+              "„+ Glas“ trägt jederzeit ein Getränk ein. Auf dem iPhone nimmt ein Tipp die Standardgröße, langes Drücken lässt dich wählen. Auf dem iPad hat in „Heute“ jede Größe ihre eigene Taste, die Standardgröße ist hervorgehoben. Auf dem Mac gibt es den Pfeil ⌄ neben der Taste. Auf der Apple Watch scrollst du zu den anderen Größen.",
+              "Ist eine Frage offen, zählt das Getränk als Antwort „Ja“."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Einstellungen → Gläser mit den Größen",
+          "„Größe hinzufügen“: Name, Milliliter und Symbol",
+          "Die neue Größe am Ende der Liste",
+          "Einstellungen → Gläser mit den Größen",
+          "„Größe hinzufügen“: Name, Milliliter und Symbol",
+          "Die neue Größe am Ende der Liste",
+          "Heute: Die neue Größe hat eine eigene Taste",
+          "Tippe auf ★, um eine andere Größe zum Standard zu machen",
+          "Heute: Die hervorgehobene Taste ist die neue Standardgröße",
+          "Apple Watch: beim Scrollen findest du alle Größen",
+          "Einstellungen → Gläser: die Größen, mit ★ bei der Standardgröße"
+        ]
+      },
+      {
+        "title": "Heute und Verlauf",
+        "intro": "Wie viel du heute und an früheren Tagen getrunken hast, mit jedem einzelnen Getränk.",
+        "sections": [
+          {
+            "title": "Heute",
+            "text": [
+              "Der Tropfen zeigt, wie viel du heute getrunken hast (ab einem Liter in Litern) und wie viel bis zum Ziel fehlt. Darunter stehen der Stand der Erinnerungen, eine offene Frage, mit einem „Ja“ für jede Größe, und das Protokoll des Tages.",
+              "Um ein Getränk einzutragen, tippst du einfach auf „+ Glas 250 ml“: Es wird sofort mit deiner Standardgröße hinzugefügt, ohne auf die Erinnerung zu warten. Halte die Taste gedrückt, um eine andere Größe zu wählen."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Verlauf",
+            "text": [
+              "Der Verlauf zeigt die Tage Monat für Monat, mit den Millilitern und einem ✓, wenn du das Ziel dieses Tages erreicht hast. Tippe auf einen Tag, um die Details zu sehen.",
+              "Auf dem iPad stehen Heute und Verlauf auf demselben Bildschirm, mit Kalender und den letzten 7 Tagen. Auf dem Mac ist der Verlauf ein Fenster: Öffne es über das Feld des Tropfens.",
+              "Auf dem iPad richtet sich die Anordnung nach der Ausrichtung: im Querformat ist Heute links und der Verlauf rechts, im Hochformat ist Heute oben und der Verlauf darunter."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Ein Getränk hinzufügen oder korrigieren",
+            "text": [],
+            "steps": [
+              "Tippe im Verlauf auf ＋.",
+              "Wähle Tag, Uhrzeit und Größe (oder „Andere …“ für einen freien Wert).",
+              "Sichere. Gibt es schon einen Eintrag in derselben Minute, sagt PausAqua es dir vorher."
+            ],
+            "after": [
+              "Zum Bearbeiten oder Löschen eines Eintrags: auf iPhone und iPad antippen; auf dem Mac klicken zum Bearbeiten, Rechtsklick für „Bearbeiten“ oder „Löschen“."
+            ]
+          }
+        ],
+        "shots": [
+          "Heute mit dem Tropfen und dem Protokoll",
+          "Verlauf des Monats, mit ✓ an den erreichten Tagen",
+          "Ein Tag im Detail, mit allen Getränken",
+          "„Getränk hinzufügen“: Tag, Uhrzeit und Menge",
+          "Tag wählen",
+          "Uhrzeit wählen",
+          "„Getränk bearbeiten“ mit „Getränk löschen“",
+          "Querformat: Heute links, Verlauf rechts",
+          "Hochformat: Heute oben, Verlauf darunter",
+          "Das Tropfen-Panel: heute, die Frage und das Protokoll",
+          "Das Fenster Verlauf: links die Tage, rechts das Protokoll"
+        ]
+      },
+      {
+        "title": "Tagesziel",
+        "intro": "Wie viel du jeden Tag trinken willst, und wie sich das mit der Zeit ändert.",
+        "sections": [
+          {
+            "title": "Ziel festlegen",
+            "text": [
+              "Unter Einstellungen → Allgemein wählst du 1,5, 2 oder 2,5 Liter, einen eigenen Wert mit − und + oder „Keins“. Mit „Erinnerungen bei erreichtem Ziel stoppen“ pausieren die Erinnerungen bis zum nächsten Tag."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Zielverlauf",
+            "text": [
+              "Jeder Tag im Verlauf wird mit dem Ziel bewertet, das an diesem Tag galt: Erhöhst du dein Ziel, bleiben erreichte Tage erreicht. Der neue Wert gilt ab heute.",
+              "Im „Zielverlauf“ siehst du die Zeiträume mit ihrem Wert. Hattest du früher ein anderes Ziel, tippe auf „Früheren Zeitraum hinzufügen“ und gib den Wert und das Enddatum an."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Zieleinstellungen",
+          "Zielverlauf mit nur einem Zeitraum",
+          "„Früheren Zeitraum hinzufügen“: damaliges Ziel und Enddatum",
+          "Den letzten Tag des Zeitraums wählen",
+          "Früherer Zeitraum fertig, mit dem Ergebnis",
+          "Zielverlauf mit zwei Zeiträumen",
+          "„Zeitraum bearbeiten“ mit „Zeitraum löschen“",
+          "Zieleinstellungen",
+          "Zielverlauf mit nur einem Zeitraum",
+          "„Früheren Zeitraum hinzufügen“: damaliges Ziel und Enddatum",
+          "Den letzten Tag des Zeitraums wählen",
+          "Früherer Zeitraum fertig, mit dem Ergebnis",
+          "Zielverlauf mit zwei Zeiträumen",
+          "„Zeitraum bearbeiten“ mit „Zeitraum löschen“",
+          "Vorher: Der 10. Dezember (1,5 L) verfehlt das Ziel von 2 L, 11 von 13 Tagen",
+          "Nach dem Zeitraum mit 1,5 L bis 11. Dezember: 12 von 13 Tagen",
+          "Einstellungen → Allgemein: Ziel und „Zielverlauf“"
+        ]
+      },
+      {
+        "title": "Exportieren und importieren (CSV)",
+        "intro": "Eine Kopie deines Tagebuchs in einer Datei, die du mit einer Tabellenkalkulation öffnen kannst.",
+        "sections": [
+          {
+            "title": "Exportieren",
+            "text": [
+              "Tippe im Verlauf auf „Exportieren“ und wähle einen oder mehrere Tage, einen Monat oder mehrere Monate. Auf iPhone und iPad teilst du die Datei (AirDrop, Dateien, Mail); auf dem Mac sicherst du sie, wo du willst."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Importieren",
+            "text": [
+              "Tippe auf „Importieren“ und wähle eine CSV-Datei. Vor dem Sichern siehst du eine Vorschau: wie viele Einträge, wie viele Milliliter, die doppelten Einträge (gleiches Datum und gleiche Uhrzeit auf die Minute), die übersprungen werden, und neue Größen, die hinzukommen. Auf dem Mac kannst du die Datei auch auf das Fenster Verlauf ziehen."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Das Format",
+            "text": [
+              "Spalten Data, Ora, Esito, Origine, Millilitri und Misura (Datum, Uhrzeit, Ergebnis, Quelle, Milliliter, Größe), durch Semikolon getrennt. Die Datei bleibt in allen Sprachen auf Italienisch, damit sie sich auf jedem Gerät importieren lässt."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "„CSV exportieren“ nach Tagen: tippe die Tage im Kalender an",
+          "Einen Monat exportieren",
+          "Mehrere Monate exportieren",
+          "„Zeitraum nicht beendet“: „Trotzdem exportieren“ oder „Abbrechen“",
+          "Die Datei, bereit zum Teilen",
+          "„In Dateien sichern“: Ordner wählen",
+          "CSV-Import aus dem Verlauf",
+          "Datei in der App „Dateien“ wählen",
+          "Vorschau vor dem Import",
+          "Import abgeschlossen",
+          "„CSV exportieren“ nach Tagen: tippe die Tage im Kalender an",
+          "Einen Monat exportieren",
+          "Mehrere Monate exportieren",
+          "„Zeitraum nicht beendet“: „Trotzdem exportieren“ oder „Abbrechen“",
+          "Die Datei, bereit zum Teilen",
+          "„In Dateien sichern“: Ordner wählen",
+          "CSV-Import aus dem Verlauf",
+          "Datei in der App „Dateien“ wählen",
+          "Vorschau vor dem Import",
+          "Import abgeschlossen",
+          "Nach dem Import: der Verlauf mit den Tagen und die neuen Größen in Heute",
+          "„CSV exportieren“ nach Tagen: Klicke auf die Tage im Kalender",
+          "Einen Monat exportieren",
+          "Mehrere Monate exportieren",
+          "„CSV importieren“: Datei hierher ziehen oder auswählen",
+          "Vorschau des Imports"
+        ]
+      },
+      {
+        "title": "iCloud-Synchronisierung",
+        "intro": "Dasselbe Tagebuch auf Mac, iPhone und iPad.",
+        "sections": [
+          {
+            "title": "Einschalten",
+            "text": [
+              "Schalte „Mit iCloud synchronisieren“ unter Einstellungen → Allgemein auf jedem Gerät ein, mit demselben Apple Account. Ein auf einem Gerät eingetragenes Getränk erscheint auf den anderen meist in wenigen Sekunden; auf dem Mac kann es einige Minuten dauern. Die Apple Watch läuft über das iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Die erste Verbindung",
+            "text": [
+              "Vor dem Verbinden sichert PausAqua eine Kopie des Tagebuchs: auf iPhone und iPad unter Dateien → Auf meinem iPhone (oder iPad) → PausAqua, auf dem Mac im Ordner Downloads. Dann führt es die Tagebücher zusammen und entfernt doppelte Einträge."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Ausschalten",
+            "text": [
+              "Schaltest du die Synchronisierung aus, verlierst du nichts: Tagebuch und Einstellungen bleiben auf dem Gerät."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Wenn es nicht klappt",
+            "text": [
+              "Prüfe, ob du bei iCloud angemeldet bist und iCloud für PausAqua aktiv ist: auf iPhone und iPad Einstellungen → dein Name → iCloud, auf dem Mac Systemeinstellungen → Apple Account → iCloud."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "„Mit iCloud synchronisieren“ in Allgemein",
+          "iPad: „Mit iCloud synchronisieren“ aktiv, mit den verbundenen Geräten und der letzten Aktualisierung",
+          "Einstellungen → Allgemein: der Bereich „iCloud-Synchronisierung“"
+        ]
+      },
+      {
+        "title": "Apple Watch",
+        "intro": "Antworte und trage ein am Handgelenk, auch mit dem iPhone in der Tasche.",
+        "sections": [
+          {
+            "title": "Die App auf der Uhr",
+            "text": [
+              "Der Bildschirm zeigt den Tropfen mit den Millilitern von heute, eine offene Frage mit „Ja“, „Noch nicht“ und „Überspringen“ und die Taste der Standardgröße; beim Scrollen findest du die anderen Größen. Was du einträgst, kommt auch bei geschlossener App auf dem iPhone an.",
+              "Ist die App noch nicht auf der Uhr, öffne die Watch-App auf dem iPhone: Tippe unter „Verfügbare Apps“ neben PausAqua auf „Installieren“."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Mitteilungen und Komplikationen",
+            "text": [
+              "Bei gesperrtem iPhone kommen die Fragen auf die Uhr, mit Tasten zum Antworten. Füge die PausAqua-Komplikation zum Zifferblatt hinzu, um die Milliliter von heute und die nächste Erinnerung zu sehen. Die Darstellung kann dunkel oder hell sein.",
+              "Um die Komplikation hinzuzufügen, lege den Finger auf das Zifferblatt, tippe auf „Bearbeiten“, wische bis „Komplikationen“, tippe auf einen Platz und wähle PausAqua."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Watch-App auf dem iPhone: PausAqua unter „Verfügbare Apps“ wird installiert",
+          "Die App auf der Uhr: der Tropfen mit den Millilitern von heute, das Ziel und die nächste Erinnerung",
+          "„Hast du getrunken?“ mit den ersten beiden Größen, „Noch nicht“ und „Überspringen“",
+          "Finger auf das Zifferblatt legen und „Bearbeiten“ tippen",
+          "Auf einen Komplikationsplatz tippen und PausAqua wählen",
+          "Die PausAqua-Komplikation mit den Millilitern von heute",
+          "Das Zifferblatt mit der Komplikation in der Mitte",
+          "„Darstellung“ auf der Uhr: dunkel oder hell"
+        ]
+      },
+      {
+        "title": "PausAqua auf dem Mac",
+        "intro": "Ein Tropfen in der Menüleiste, immer nur einen Klick entfernt.",
+        "sections": [
+          {
+            "title": "Menüleiste und Feld",
+            "text": [
+              "Der Tropfen in der Menüleiste zeigt die Milliliter von heute (auch mit dem Ziel, wenn du das unter Darstellung wählst). Ein „!“ steht für eine offene Frage. Klick auf den Tropfen: Es öffnet sich das Feld mit „+ Glas“, der Frage, dem Protokoll von heute und den Tasten Verlauf und Einstellungen."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Fenster, Dock und Anmeldung",
+            "text": [
+              "Verlauf und Einstellungen (⌘,) sind normale Fenster. Unter Einstellungen → Allgemein wählst du, ob das Dock-Symbol nur bei offenem Verlauf, immer oder nie erscheint und ob PausAqua beim Anmelden öffnet. Im Menü PausAqua findest du „Über PausAqua“."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Feld des Tropfens in der Menüleiste",
+          "Das Fenster Verlauf: links die Tage, rechts das Protokoll",
+          "Einstellungen → Allgemein: „Bei der Anmeldung öffnen“",
+          "Einstellungen → Darstellung: „Symbol im Dock und Menü zeigen“"
+        ]
+      },
+      {
+        "title": "Widgets",
+        "intro": "Wie viel du getrunken hast, ohne die App zu öffnen.",
+        "sections": [
+          {
+            "title": "Die Widgets",
+            "text": [
+              "„Heute“ (mittel und groß) zeigt Milliliter, Ziel, nächste Erinnerung und die Getränke von heute; das große hat „+ Glas“. „Tropfen“ und „Übersicht“ sind klein. Auf dem iPhone gibt es auch Widgets für den Sperrbildschirm."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Hinzufügen",
+            "text": [
+              "Auf iPhone und iPad hältst du eine leere Stelle des Home-Bildschirms gedrückt → Bearbeiten → Widget hinzufügen → PausAqua. Auf dem Mac Rechtsklick auf den Schreibtisch → Widgets bearbeiten → PausAqua.",
+              "Auf der Apple Watch ist PausAqua eine Komplikation: Finger auf das Zifferblatt legen → Bearbeiten → Komplikationen, auf einen Platz tippen und PausAqua wählen.",
+              "Ein Getränk, das bei gesperrtem iPhone auf einem anderen Gerät eingetragen wird, erscheint in den Widgets unter Umständen erst beim Öffnen der App: iOS entscheidet, wann sie aktualisiert werden."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Die Widgets auf dem Home-Bildschirm: „Tropfen“, „Übersicht“ und „Heute“",
+          "Leere Stelle gedrückt halten → Bearbeiten → Widget hinzufügen",
+          "PausAqua unter den Widgets suchen",
+          "Widget „Heute“: Das große hat „+ Glas“",
+          "Widget „Tropfen“",
+          "Widget „Übersicht“",
+          "Die Widgets auf dem Home-Bildschirm: „Tropfen“, „Übersicht“ und „Heute“",
+          "Leere Stelle gedrückt halten → Bearbeiten → Widget hinzufügen",
+          "Mittleres Widget „Heute“ mit den heutigen Getränken",
+          "Widget „Heute“: Das große hat „+ Glas“",
+          "Widget „Tropfen“",
+          "Widget „Übersicht“",
+          "Apple Watch: Finger auf das Zifferblatt legen und „Bearbeiten“ tippen",
+          "Apple Watch: auf einen Komplikationsplatz tippen und PausAqua wählen",
+          "Apple Watch: die Komplikation mit den Millilitern von heute",
+          "Apple Watch: das Zifferblatt mit der Komplikation",
+          "Apple Watch: Auf einem Zifferblatt mit großem Platz „Bearbeiten“ tippen",
+          "Apple Watch: die große rechteckige Komplikation mit den Millilitern von heute und der nächsten Erinnerung",
+          "Apple Watch: die große Komplikation im Platz des Zifferblatts",
+          "Apple Watch: das Zifferblatt mit dem Balken zum Ziel und der nächsten Erinnerung",
+          "Die Widgets auf dem Mac-Schreibtisch"
+        ]
+      },
+      {
+        "title": "Weitere Einstellungen",
+        "intro": "Darstellung, Sprache, Einheiten und deine Daten.",
+        "sections": [
+          {
+            "title": "Darstellung, Sprache und Einheiten",
+            "text": [
+              "Unter Einstellungen → Darstellung wählst du ein helles oder dunkles Design oder wie das System, eine der 10 Sprachen (oder „Automatisch“) und die Einheit: Milliliter oder Flüssigunzen.",
+              "Auf der Apple Watch steht „Darstellung“ unten auf dem App-Bildschirm: Wähle dunkel (Standard) oder hell."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Zurücksetzen und löschen",
+            "text": [
+              "„Standardwerte wiederherstellen“ stellt das Zeitfenster 09:00–19:00, alle Tage, eine Erinnerung alle 25 Minuten, die Frage nach 1 Minute, höchstens 3 „Noch nicht“ und die Systemdarstellung wieder her; Größen und Tagebuch bleiben.",
+              "„Alle meine Daten löschen“ löscht Tagebuch und Zielverlauf, nachdem du LÖSCHEN eingegeben hast: Exportiere vorher eine Kopie, wenn du sie brauchst."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Über PausAqua",
+            "text": [
+              "Unter Einstellungen → Allgemein → „Über PausAqua“ findest du die Version, die Website, den Datenschutz und „Support kontaktieren“."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Einstellungen → Allgemein: Ziel, Erinnerungen und Mitteilungen",
+          "Allgemein, ganz unten: Informationen, Ersteinrichtung, Zurücksetzen und Löschen der Daten",
+          "Einstellungen → Darstellung: Sprache, Design und Maßeinheit",
+          "Englisch gewählt: Der Tab Darstellung wechselt sofort, ohne Neustart",
+          "Der Bildschirm Heute auf Englisch",
+          "Dunkles Design",
+          "Einstellungen → Allgemein: Ziel, Erinnerungen und Mitteilungen",
+          "Allgemein, ganz unten: Informationen, Ersteinrichtung, Zurücksetzen und Löschen der Daten",
+          "Einstellungen → Darstellung: Sprache, Design und Maßeinheit",
+          "Dunkles Design",
+          "Apple Watch: „Darstellung“ und „Diagnose“ unten in der App, nach den Größen",
+          "Apple Watch: „Darstellung“ mit dem dunklen Design, dem Standard",
+          "Apple Watch: dasselbe Menü mit hellem Design",
+          "Apple Watch: Auf einem Zifferblatt mit großem Platz „Bearbeiten“ tippen",
+          "Apple Watch: die große rechteckige Komplikation mit den Millilitern von heute und der nächsten Erinnerung",
+          "Apple Watch: die große Komplikation im Platz des Zifferblatts",
+          "Apple Watch: das Zifferblatt mit dem Balken zum Ziel und der nächsten Erinnerung",
+          "Einstellungen → Allgemein: Ziel, Erinnerungen, iCloud und Mitteilungen",
+          "Einstellungen → Darstellung: Sprache, Design, Dock-Symbol und Einheiten",
+          "„Über PausAqua“: Version, Website, Datenschutz und Support"
+        ]
+      },
+      {
+        "title": "Brauchst du Hilfe?",
+        "intro": "Häufige Fragen, Neuigkeiten und Support.",
+        "sections": [
+          {
+            "title": "Wo du Antworten findest",
+            "text": [
+              "Lies die Häufigen Fragen und die Seite Neuigkeiten, um zu sehen, was sich in jeder Version ändert. Wenn etwas nicht stimmt, schreib an {email} aus der App („Support kontaktieren“): Version, Gerät und System stehen schon im Betreff."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": []
+      }
+    ]
   },
   "footer": {
     "tagline": "Eine Erinnerung, Wasser zu trinken und Pausen zu machen, auf iPhone, iPad, Mac und Apple Watch.",

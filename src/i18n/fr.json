@@ -20,6 +20,10 @@
     "releases": {
       "title": "Nouveautés de PausAqua : les notes de chaque version",
       "description": "Ce qui change dans chaque version de PausAqua pour iPhone, iPad, Apple Watch et Mac : nouvelles fonctions et corrections, de la plus récente."
+    },
+    "guide": {
+      "title": "Manuel de PausAqua : l'utiliser sur iPhone, iPad, Mac et Watch",
+      "description": "Comment utiliser PausAqua : configuration initiale, rappels, verres, Historique, objectif, iCloud, Apple Watch, Mac et widgets, pas à pas."
     }
   },
   "ui": {
@@ -37,7 +41,8 @@
     "weight": "Poids",
     "privacy": "Confidentialité",
     "faq": "Questions",
-    "releases": "Nouveautés"
+    "releases": "Nouveautés",
+    "guide": "Manuel"
   },
   "hero": {
     "eyebrow": "Rappel pour boire de l’eau · iPhone, iPad, Mac et Apple Watch",
@@ -490,6 +495,545 @@
         ]
       }
     }
+  },
+  "guide": {
+    "title": "Manuel",
+    "lead": "Comment utiliser PausAqua sur iPhone, iPad, Mac et Apple Watch, de la première configuration à la synchronisation iCloud. Choisis un sujet.",
+    "devices": {
+      "P": "iPhone",
+      "D": "iPad",
+      "M": "Mac",
+      "W": "Apple Watch"
+    },
+    "deviceLabel": "Appareil",
+    "prevShot": "Écran précédent",
+    "nextShot": "Écran suivant",
+    "chapters": [
+      {
+        "title": "Premiers pas",
+        "intro": "Installe PausAqua et réponds à quatre questions : en une minute, les rappels sont prêts.",
+        "sections": [
+          {
+            "title": "Installer l'app",
+            "text": [
+              "Télécharge PausAqua depuis l'App Store sur iPhone, iPad ou Mac. Sur l'Apple Watch, l'app arrive avec celle de l'iPhone : si elle n'apparaît pas, ouvre-la depuis l'app Watch de l'iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "La configuration initiale",
+            "text": [],
+            "steps": [
+              "Choisis la langue : celle du système est déjà sélectionnée.",
+              "Choisis ton objectif quotidien, par exemple 2 litres, ou « Aucun ».",
+              "Indique quand commence ta journée : le premier rappel arrive à cette heure-là.",
+              "Indique quand elle se termine : après cette heure, les rappels s'arrêtent.",
+              "Vérifie le résumé et touche « Commencer ». PausAqua demande l'autorisation pour les notifications."
+            ],
+            "after": [
+              "Sur Mac, la configuration apparaît dans la bulle sous la goutte, dans la barre des menus, avec en plus l'option « Ouvrir au démarrage du Mac »."
+            ]
+          },
+          {
+            "title": "Si tu as refusé les notifications",
+            "text": [
+              "PausAqua fonctionne quand même pour noter à la main ce que tu bois, mais sans rappels. Pour les réactiver : sur iPhone et iPad, Réglages → Notifications → PausAqua ; sur Mac, Réglages Système → Notifications → PausAqua.",
+              "Tu peux refaire la configuration quand tu veux depuis Réglages → Général → « Revoir la configuration initiale »."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Configuration initiale : langue",
+          "Configuration initiale : choix de l'objectif",
+          "Configuration initiale : début de la journée",
+          "Configuration initiale : fin de la journée",
+          "Configuration initiale : résumé",
+          "Configuration initiale : autorisation des notifications",
+          "Configuration initiale : rappels activés",
+          "L'écran d'accueil de l'iPad avec l'icône de PausAqua",
+          "Configuration initiale : langue",
+          "Touche une langue : le guide change tout de suite",
+          "Configuration initiale : choix de l'objectif",
+          "Configuration initiale : début de la journée",
+          "Configuration initiale : fin de la journée",
+          "Configuration initiale : résumé",
+          "Configuration initiale : rappels activés",
+          "Configuration initiale : langue (à la verticale)",
+          "Touche une langue : le guide change tout de suite (à la verticale)",
+          "Configuration initiale : choix de l'objectif (à la verticale)",
+          "Configuration initiale : début de la journée (à la verticale)",
+          "Configuration initiale : fin de la journée (à la verticale)",
+          "Configuration initiale : résumé (à la verticale)",
+          "Configuration initiale dans la bulle sous la goutte"
+        ]
+      },
+      {
+        "title": "Comment fonctionnent les rappels",
+        "intro": "Un rappel à intervalles réguliers, puis une question : as-tu bu ?",
+        "sections": [
+          {
+            "title": "Rappel et question",
+            "text": [],
+            "steps": [
+              "Toutes les 25 minutes arrive le rappel « Lève-toi, dégourdis tes jambes et bois un verre d'eau ».",
+              "1 minute plus tard arrive la question « As-tu bu ? ».",
+              "Réponds depuis la notification : « Oui » avec la taille du verre, « Pas encore » (la question revient après 1 minute) ou « Passer ».",
+              "Le rappel suivant part du moment où tu réponds."
+            ],
+            "after": [
+              "Sur iPhone et iPad, appuie longuement sur la notification pour voir les boutons. Sur Mac, la question apparaît dans une bulle sous la goutte ; si tu préfères, tu peux choisir la notification de macOS dans les Réglages. Avec l'iPhone verrouillé, la question arrive sur l'Apple Watch."
+            ]
+          },
+          {
+            "title": "Si tu ne réponds pas",
+            "text": [
+              "Au troisième « Pas encore », le rappel est passé. Si tu ne réponds pas du tout, le journal indique « Pas de réponse » ; si tu réponds plus tard, l'entrée est mise à jour."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Pause",
+            "text": [
+              "Pour arrêter les rappels un moment, touche « Pause » dans Aujourd'hui ou désactive « Rappels actifs » dans Réglages → Général. « Reprendre » les relance."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Horaires, jours et intervalle",
+            "text": [
+              "Dans Réglages → Notifications, choisis les jours actifs, la plage horaire, la fréquence du rappel, le délai de la question et le nombre de « Pas encore » acceptés. « Envoyer une notification de test » envoie un rappel après 5 secondes et la question après 15 : les réponses au test ne vont pas dans le journal."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Alerte « Pause ! » : lève-toi et bois un verre d’eau",
+          "Une minute plus tard arrive la question « As-tu bu ? »",
+          "Notification « As-tu bu ? » avec ses boutons",
+          "Réglages → Notifications : jours actifs, plage horaire et cycle de rappels",
+          "L'alerte « Pause ! » apparaît en haut de l'iPad, même avec l'app ouverte",
+          "Aujourd'hui affiche l'heure du prochain rappel et le bouton « Pause »",
+          "Réglages → Notifications : touche l'heure de début pour la changer",
+          "L'heure de fin : ensuite, aucun rappel jusqu'au lendemain",
+          "Bulle de la question sous la goutte",
+          "Réglages → Notifications : jours, plage horaire, cycle et où apparaît la question"
+        ]
+      },
+      {
+        "title": "Verres et tailles",
+        "intro": "Tes tailles, du verre à la gourde : un toucher pour noter ce que tu bois.",
+        "sections": [
+          {
+            "title": "Les tailles",
+            "text": [
+              "Au départ il y a « Verre 250 ml », la taille par défaut (★). Dans Réglages → Verres, tu peux en ajouter d'autres avec un nom, des millilitres (de 50 à 2000) et une icône : verre, tasse, gourde ou bouteille.",
+              "Fais glisser les tailles pour changer l'ordre : les deux premières deviennent les boutons de la notification (🔔)."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "+ Verre",
+            "text": [
+              "« + Verre » enregistre une prise à tout moment. Sur iPhone, un toucher utilise la taille par défaut, un appui long te laisse choisir. Sur iPad, Aujourd’hui affiche un bouton par taille, celle par défaut est mise en évidence. Sur Mac, il y a la flèche ⌄ à côté du bouton. Sur l'Apple Watch, fais défiler pour voir les autres tailles.",
+              "Si une question est en attente, la prise compte comme réponse « Oui »."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Réglages → Verres avec les tailles",
+          "« Ajouter une taille » : nom, millilitres et icône",
+          "La nouvelle taille en bas de la liste",
+          "Réglages → Verres avec les tailles",
+          "« Ajouter une taille » : nom, millilitres et icône",
+          "La nouvelle taille en bas de la liste",
+          "Aujourd'hui : la nouvelle taille a son propre bouton",
+          "Touche ★ pour choisir une autre taille par défaut",
+          "Aujourd'hui : le bouton mis en avant est la nouvelle taille par défaut",
+          "Apple Watch : en faisant défiler, tu trouves toutes les tailles",
+          "Réglages → Verres : les tailles, avec ★ sur celle par défaut"
+        ]
+      },
+      {
+        "title": "Aujourd'hui et Historique",
+        "intro": "Ce que tu as bu aujourd'hui et les jours passés, prise par prise.",
+        "sections": [
+          {
+            "title": "Aujourd'hui",
+            "text": [
+              "La goutte montre ce que tu as bu aujourd'hui (en litres au-delà d'un litre) et ce qui manque pour l'objectif. En dessous : l'état des rappels, la question en attente, avec un « Oui » pour chaque taille, et le journal de la journée.",
+              "Pour enregistrer une prise, il suffit de toucher « + Verre 250 ml » : elle est ajoutée tout de suite, avec la taille par défaut, sans attendre le rappel. Maintiens le bouton appuyé pour choisir une autre taille."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Historique",
+            "text": [
+              "L'Historique montre les jours mois par mois, avec les millilitres et une ✓ quand tu as atteint l'objectif de ce jour-là. Touche un jour pour voir le détail.",
+              "Sur iPad, Aujourd'hui et Historique sont sur le même écran, avec un calendrier et les 7 derniers jours. Sur Mac, l'Historique est une fenêtre : ouvre-la depuis le panneau de la goutte.",
+              "Sur l'iPad, la disposition suit l'orientation : à l'horizontale, Aujourd'hui est à gauche et l'Historique à droite ; à la verticale, Aujourd'hui est en haut et l'Historique en dessous."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Ajouter ou corriger une prise",
+            "text": [],
+            "steps": [
+              "Dans l'Historique, touche ＋.",
+              "Choisis le jour, l'heure et la taille (ou « Autre… » pour une valeur libre).",
+              "Enregistre. S'il existe déjà une entrée à la même minute, PausAqua te le signale avant."
+            ],
+            "after": [
+              "Pour modifier ou supprimer une entrée : sur iPhone et iPad, touche-la ; sur Mac, clic pour la modifier, clic droit pour « Modifier » ou « Supprimer »."
+            ]
+          }
+        ],
+        "shots": [
+          "Aujourd'hui avec la goutte et le journal",
+          "Historique du mois, avec ✓ les jours atteints",
+          "Le détail d’une journée, avec toutes les prises",
+          "« Ajouter une boisson » : jour, heure et mesure",
+          "Choix du jour",
+          "Choix de l’heure",
+          "« Modifier la boisson », avec « Supprimer la boisson »",
+          "À l'horizontale : Aujourd'hui à gauche, Historique à droite",
+          "À la verticale : Aujourd'hui en haut, Historique en dessous",
+          "Le panneau de la goutte : aujourd’hui, la question et le journal",
+          "La fenêtre Historique : les jours à gauche, le journal à droite"
+        ]
+      },
+      {
+        "title": "Objectif quotidien",
+        "intro": "Combien tu veux boire chaque jour, et comment cela change avec le temps.",
+        "sections": [
+          {
+            "title": "Régler l'objectif",
+            "text": [
+              "Dans Réglages → Général, choisis 1,5, 2 ou 2,5 litres, une valeur personnalisée avec − et +, ou « Aucun ». Avec « Arrêter les rappels une fois l'objectif atteint », les rappels s'arrêtent jusqu'au lendemain."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Historique de l'objectif",
+            "text": [
+              "Chaque jour de l'Historique est évalué avec l'objectif valable ce jour-là : si tu relèves ton objectif, les journées atteintes restent atteintes. La nouvelle valeur s'applique à partir d'aujourd'hui.",
+              "Dans « Historique de l'objectif », tu vois les périodes avec leur valeur. Si tu avais un autre objectif avant, touche « Ajouter une période précédente » et indique la valeur et jusqu'à quand elle valait."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Réglages de l'objectif",
+          "Historique de l'objectif avec une seule période",
+          "« Ajouter une période précédente » : objectif de l'époque et date de fin",
+          "Choix du dernier jour de la période",
+          "Période précédente prête, avec le résultat",
+          "Historique de l'objectif avec deux périodes",
+          "« Modifier la période », avec « Supprimer la période »",
+          "Réglages de l'objectif",
+          "Historique de l'objectif avec une seule période",
+          "« Ajouter une période précédente » : objectif de l'époque et date de fin",
+          "Choix du dernier jour de la période",
+          "Période précédente prête, avec le résultat",
+          "Historique de l'objectif avec deux périodes",
+          "« Modifier la période », avec « Supprimer la période »",
+          "Avant : le 10 décembre (1,5 L) n'atteint pas l'objectif de 2 L, 11 jours sur 13",
+          "Après la période à 1,5 L jusqu'au 11 décembre : 12 jours sur 13",
+          "Réglages → Général : objectif et « Historique de l'objectif »"
+        ]
+      },
+      {
+        "title": "Exporter et importer (CSV)",
+        "intro": "Une copie du journal dans un fichier que tu peux ouvrir avec un tableur.",
+        "sections": [
+          {
+            "title": "Exporter",
+            "text": [
+              "Dans l'Historique, touche « Exporter » et choisis un ou plusieurs jours, un mois ou plusieurs mois. Sur iPhone et iPad, partage le fichier (AirDrop, Fichiers, Mail) ; sur Mac, enregistre-le où tu veux."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Importer",
+            "text": [
+              "Touche « Importer » et choisis un fichier CSV. Avant d'enregistrer, tu vois un aperçu : combien d'entrées, combien de millilitres, les doublons (même date et même heure à la minute) qui seront ignorés et les nouvelles tailles qui seront ajoutées. Sur Mac, tu peux aussi faire glisser le fichier sur la fenêtre Historique."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Le format",
+            "text": [
+              "Colonnes Data, Ora, Esito, Origine, Millilitri et Misura (date, heure, résultat, origine, millilitres, taille), séparées par des points-virgules. Le fichier reste en italien dans toutes les langues, pour pouvoir l'importer sur n'importe quel appareil."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "« Exporter en CSV » par jours : touche les jours dans le calendrier",
+          "Exporter un mois",
+          "Exporter plusieurs mois",
+          "« Période non terminée » : « Exporter quand même » ou « Annuler »",
+          "Le fichier prêt à partager",
+          "« Enregistrer dans Fichiers » : choisis le dossier",
+          "Importer un CSV depuis l’Historique",
+          "Choix du fichier dans l’app Fichiers",
+          "Aperçu avant l’importation",
+          "Importation terminée",
+          "« Exporter en CSV » par jours : touche les jours dans le calendrier",
+          "Exporter un mois",
+          "Exporter plusieurs mois",
+          "« Période non terminée » : « Exporter quand même » ou « Annuler »",
+          "Le fichier prêt à partager",
+          "« Enregistrer dans Fichiers » : choisis le dossier",
+          "Importer un CSV depuis l’Historique",
+          "Choix du fichier dans l’app Fichiers",
+          "Aperçu avant l’importation",
+          "Importation terminée",
+          "Après l'import : l'Historique avec les jours et les nouvelles tailles dans Aujourd'hui",
+          "« Exporter en CSV » par jours : clique sur les jours du calendrier",
+          "Exporter un mois",
+          "Exporter plusieurs mois",
+          "« Importer un CSV » : fais glisser le fichier ici ou choisis-le",
+          "Aperçu de l'importation"
+        ]
+      },
+      {
+        "title": "Synchronisation iCloud",
+        "intro": "Le même journal sur Mac, iPhone et iPad.",
+        "sections": [
+          {
+            "title": "L'activer",
+            "text": [
+              "Active « Synchroniser avec iCloud » dans Réglages → Général sur chaque appareil, avec le même compte Apple. Une prise enregistrée sur un appareil apparaît en général sur les autres en quelques secondes ; sur Mac, cela peut prendre quelques minutes. L'Apple Watch passe par l'iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "La première connexion",
+            "text": [
+              "Avant de se connecter, PausAqua enregistre une copie du journal : sur iPhone et iPad dans Fichiers → Sur mon iPhone (ou iPad) → PausAqua, sur Mac dans le dossier Téléchargements. Ensuite il fusionne les journaux et supprime les doublons."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "La désactiver",
+            "text": [
+              "Si tu désactives la synchronisation, tu ne perds rien : le journal et les réglages restent sur l'appareil."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Si ça ne marche pas",
+            "text": [
+              "Vérifie que tu es connecté à iCloud et qu'iCloud est activé pour PausAqua : sur iPhone et iPad, Réglages → ton nom → iCloud ; sur Mac, Réglages Système → Compte Apple → iCloud."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "« Synchroniser avec iCloud » dans Général",
+          "iPad : « Synchroniser avec iCloud » activé, avec les appareils connectés et la dernière mise à jour",
+          "Réglages → Général : la section « Synchronisation iCloud »"
+        ]
+      },
+      {
+        "title": "Apple Watch",
+        "intro": "Réponds et note depuis ton poignet, même avec l'iPhone dans la poche.",
+        "sections": [
+          {
+            "title": "L'app sur la montre",
+            "text": [
+              "L'écran montre la goutte avec les millilitres du jour, la question en attente avec « Oui », « Pas encore » et « Passer » et le bouton de la taille par défaut ; en faisant défiler, tu trouves les autres tailles. Ce que tu notes arrive sur l'iPhone même avec l'app fermée.",
+              "Si l'app n'est pas encore sur la montre, ouvre l'app Watch de l'iPhone : dans « Apps disponibles », touche « Installer » à côté de PausAqua."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Notifications et complications",
+            "text": [
+              "Avec l'iPhone verrouillé, les questions arrivent sur la montre, avec des boutons pour répondre. Ajoute la complication PausAqua au cadran pour voir les millilitres du jour et le prochain rappel. L'apparence peut être sombre ou claire.",
+              "Pour ajouter la complication, maintiens le doigt sur le cadran, touche « Modifier », balaie jusqu'à « Complications », touche un emplacement et choisis PausAqua."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "App Watch de l'iPhone : PausAqua dans « Apps disponibles », en cours d'installation",
+          "L'app sur la montre : la goutte avec les millilitres du jour, l'objectif et le prochain rappel",
+          "« As-tu bu ? » avec les deux premières tailles, « Pas encore » et « Passer »",
+          "Maintiens le doigt sur le cadran et touche « Modifier »",
+          "Touche un emplacement de complication et choisis PausAqua",
+          "La complication PausAqua avec les millilitres du jour",
+          "Le cadran avec la complication au centre",
+          "« Apparence » sur la montre : sombre ou claire"
+        ]
+      },
+      {
+        "title": "PausAqua sur Mac",
+        "intro": "Une goutte dans la barre des menus, toujours à portée de clic.",
+        "sections": [
+          {
+            "title": "Barre des menus et panneau",
+            "text": [
+              "La goutte de la barre des menus montre les millilitres du jour (avec l'objectif aussi, si tu le choisis dans Apparence). Un « ! » signale une question en attente. Clic sur la goutte : le panneau s'ouvre avec « + Verre », la question, le journal du jour et les boutons Historique et Réglages."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Fenêtres, Dock et démarrage",
+            "text": [
+              "Historique et Réglages (⌘,) sont des fenêtres normales. Dans Réglages → Général, choisis si l'icône du Dock apparaît seulement avec l'Historique ouvert, toujours ou jamais, et si PausAqua s'ouvre au démarrage du Mac. Le menu PausAqua contient « À propos de PausAqua »."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Panneau de la goutte dans la barre des menus",
+          "La fenêtre Historique : les jours à gauche, le journal à droite",
+          "Réglages → Général : « Ouvrir au démarrage du Mac »",
+          "Réglages → Apparence : « Afficher l’icône dans le Dock et les menus »"
+        ]
+      },
+      {
+        "title": "Widgets",
+        "intro": "Ce que tu as bu, sans ouvrir l'app.",
+        "sections": [
+          {
+            "title": "Les widgets",
+            "text": [
+              "« Aujourd'hui » (moyen et grand) montre millilitres, objectif, prochain rappel et prises du jour ; le grand a « + Verre ». « Goutte » et « Résumé » sont petits. Sur iPhone, il y a aussi des widgets pour l'écran verrouillé."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Les ajouter",
+            "text": [
+              "Sur iPhone et iPad, appuie longuement sur un espace vide de l'écran d'accueil → Modifier → Ajouter un widget → PausAqua. Sur Mac, clic droit sur le bureau → Modifier les widgets → PausAqua.",
+              "Sur l'Apple Watch, PausAqua est une complication : maintiens le doigt sur le cadran → Modifier → Complications, touche un emplacement et choisis PausAqua.",
+              "Une prise enregistrée sur un autre appareil pendant que l'iPhone est verrouillé peut n'apparaître dans les widgets qu'à l'ouverture de l'app : c'est iOS qui décide quand les mettre à jour."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Les widgets sur l'écran d'accueil : « Goutte », « Résumé » et « Aujourd’hui »",
+          "Appuie longuement sur un espace vide → Modifier → Ajouter un widget",
+          "Cherche PausAqua parmi les widgets",
+          "Widget « Aujourd’hui » : le grand a « + Verre »",
+          "Widget « Goutte »",
+          "Widget « Résumé »",
+          "Les widgets sur l'écran d'accueil : « Goutte », « Résumé » et « Aujourd’hui »",
+          "Appuie longuement sur un espace vide → Modifier → Ajouter un widget",
+          "Widget « Aujourd’hui » moyen, avec les prises du jour",
+          "Widget « Aujourd’hui » : le grand a « + Verre »",
+          "Widget « Goutte »",
+          "Widget « Résumé »",
+          "Apple Watch : maintiens le doigt sur le cadran et touche « Modifier »",
+          "Apple Watch : touche un emplacement de complication et choisis PausAqua",
+          "Apple Watch : la complication avec les millilitres du jour",
+          "Apple Watch : le cadran avec la complication",
+          "Apple Watch : sur un cadran avec un grand emplacement, touche « Modifier »",
+          "Apple Watch : la grande complication rectangulaire, avec les millilitres du jour et le prochain rappel",
+          "Apple Watch : la grande complication dans l'emplacement du cadran",
+          "Apple Watch : le cadran avec la barre vers l'objectif et le prochain rappel",
+          "Les widgets sur le bureau du Mac"
+        ]
+      },
+      {
+        "title": "Autres réglages",
+        "intro": "Apparence, langue, unités et tes données.",
+        "sections": [
+          {
+            "title": "Apparence, langue et unités",
+            "text": [
+              "Dans Réglages → Apparence, choisis un thème clair, sombre ou comme le système, l'une des 10 langues (ou « Automatique ») et l'unité : millilitres ou onces liquides.",
+              "Sur l'Apple Watch, « Apparence » se trouve en bas de l'écran de l'app : choisis sombre (par défaut) ou clair."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Rétablir et supprimer",
+            "text": [
+              "« Rétablir les valeurs par défaut » remet la plage 09:00–19:00, tous les jours, un rappel toutes les 25 minutes, la question après 1 minute, au maximum 3 « Pas encore » et l'apparence du système ; les tailles et le journal restent.",
+              "« Supprimer toutes mes données » efface le journal et l'historique de l'objectif une fois que tu as écrit SUPPRIMER : exporte d'abord une copie si tu en as besoin."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "À propos de PausAqua",
+            "text": [
+              "Dans Réglages → Général → « À propos de PausAqua », tu trouves la version, le site, la confidentialité et « Écrire au support »."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Réglages → Général : objectif, rappels et notifications",
+          "Général, en bas : informations, configuration initiale, réinitialisation et suppression des données",
+          "Réglages → Apparence : langue, thème et unités de mesure",
+          "Anglais choisi : l’onglet Apparence change tout de suite, sans redémarrer",
+          "L’écran Aujourd’hui en anglais",
+          "Thème sombre",
+          "Réglages → Général : objectif, rappels et notifications",
+          "Général, en bas : informations, configuration initiale, réinitialisation et suppression des données",
+          "Réglages → Apparence : langue, thème et unités de mesure",
+          "Thème sombre",
+          "Apple Watch : « Apparence » et « Diagnostic » en bas de l'app, après les tailles",
+          "Apple Watch : « Apparence » avec le thème sombre, par défaut",
+          "Apple Watch : le même menu avec le thème clair",
+          "Apple Watch : sur un cadran avec un grand emplacement, touche « Modifier »",
+          "Apple Watch : la grande complication rectangulaire, avec les millilitres du jour et le prochain rappel",
+          "Apple Watch : la grande complication dans l'emplacement du cadran",
+          "Apple Watch : le cadran avec la barre vers l'objectif et le prochain rappel",
+          "Réglages → Général : objectif, rappels, iCloud et notifications",
+          "Réglages → Apparence : langue, thème, icône dans le Dock et unités",
+          "« À propos de PausAqua » : version, site, confidentialité et assistance"
+        ]
+      },
+      {
+        "title": "Besoin d'aide ?",
+        "intro": "Questions fréquentes, nouveautés et support.",
+        "sections": [
+          {
+            "title": "Où trouver des réponses",
+            "text": [
+              "Lis les Questions fréquentes et la page Nouveautés pour savoir ce qui change dans chaque version. Si quelque chose ne va pas, écris à {email} depuis l'app (« Écrire au support ») : la version, l'appareil et le système sont déjà dans l'objet."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": []
+      }
+    ]
   },
   "footer": {
     "tagline": "Un rappel pour boire de l’eau et faire des pauses, sur iPhone, iPad, Mac et Apple Watch.",

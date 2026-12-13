@@ -1,0 +1,740 @@
+[
+  {
+    "id": "primi-passi",
+    "icon": "🚀",
+    "sections": [
+      "PDMW",
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-guida-lingua"
+      },
+      {
+        "device": "P",
+        "name": "iphone-guida-obiettivo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-guida-inizio"
+      },
+      {
+        "device": "P",
+        "name": "iphone-guida-fine"
+      },
+      {
+        "device": "P",
+        "name": "iphone-guida-riepilogo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-guida-permesso"
+      },
+      {
+        "device": "P",
+        "name": "iphone-guida-attivi"
+      },
+      {
+        "device": "D",
+        "name": "ipad-home"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-lingua"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-lingua-inglese"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-obiettivo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-inizio"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-fine"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-riepilogo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-attivi"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-v-lingua"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-v-lingua-inglese"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-v-obiettivo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-v-inizio"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-v-fine"
+      },
+      {
+        "device": "D",
+        "name": "ipad-guida-v-riepilogo"
+      },
+      {
+        "device": "M",
+        "name": "mac-guida-fumetto"
+      }
+    ]
+  },
+  {
+    "id": "promemoria",
+    "icon": "⏰",
+    "sections": [
+      "PDMW",
+      "PDM",
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-avviso"
+      },
+      {
+        "device": "P",
+        "name": "iphone-domanda-arrivo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-domanda"
+      },
+      {
+        "device": "P",
+        "name": "iphone-notifiche"
+      },
+      {
+        "device": "D",
+        "name": "ipad-avviso"
+      },
+      {
+        "device": "D",
+        "name": "ipad-prossimo-promemoria"
+      },
+      {
+        "device": "D",
+        "name": "ipad-notifiche-inizio"
+      },
+      {
+        "device": "D",
+        "name": "ipad-notifiche-fine"
+      },
+      {
+        "device": "M",
+        "name": "mac-fumetto-domanda"
+      },
+      {
+        "device": "M",
+        "name": "mac-notifiche"
+      }
+    ]
+  },
+  {
+    "id": "bicchieri",
+    "icon": "🥛",
+    "sections": [
+      "PDM",
+      "PDMW"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-bicchieri"
+      },
+      {
+        "device": "P",
+        "name": "iphone-bicchiere-nuovo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-bicchieri-aggiunto"
+      },
+      {
+        "device": "D",
+        "name": "ipad-bicchieri"
+      },
+      {
+        "device": "D",
+        "name": "ipad-bicchiere-nuovo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-bicchieri-aggiunto"
+      },
+      {
+        "device": "D",
+        "name": "ipad-bicchieri-oggi"
+      },
+      {
+        "device": "D",
+        "name": "ipad-bicchiere-predefinito"
+      },
+      {
+        "device": "D",
+        "name": "ipad-bicchiere-predefinito-oggi"
+      },
+      {
+        "device": "W",
+        "name": "watch-misure"
+      },
+      {
+        "device": "M",
+        "name": "mac-bicchieri"
+      }
+    ]
+  },
+  {
+    "id": "oggi-storico",
+    "icon": "📅",
+    "sections": [
+      "PDM",
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-oggi"
+      },
+      {
+        "device": "P",
+        "name": "iphone-storico"
+      },
+      {
+        "device": "P",
+        "name": "iphone-storico-giorno"
+      },
+      {
+        "device": "P",
+        "name": "iphone-aggiungi-bevuta"
+      },
+      {
+        "device": "P",
+        "name": "iphone-aggiungi-giorno"
+      },
+      {
+        "device": "P",
+        "name": "iphone-aggiungi-ora"
+      },
+      {
+        "device": "P",
+        "name": "iphone-modifica-bevuta"
+      },
+      {
+        "device": "D",
+        "name": "ipad-oggi-storico"
+      },
+      {
+        "device": "D",
+        "name": "ipad-oggi-storico-verticale"
+      },
+      {
+        "device": "M",
+        "name": "mac-pannello"
+      },
+      {
+        "device": "M",
+        "name": "mac-storico"
+      }
+    ]
+  },
+  {
+    "id": "obiettivo",
+    "icon": "🎯",
+    "sections": [
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-obiettivo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-storico-obiettivo-uno"
+      },
+      {
+        "device": "P",
+        "name": "iphone-periodo-precedente"
+      },
+      {
+        "device": "P",
+        "name": "iphone-periodo-precedente-data"
+      },
+      {
+        "device": "P",
+        "name": "iphone-periodo-precedente-pronto"
+      },
+      {
+        "device": "P",
+        "name": "iphone-storico-obiettivo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-modifica-periodo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-obiettivo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-storico-obiettivo-uno"
+      },
+      {
+        "device": "D",
+        "name": "ipad-periodo-precedente"
+      },
+      {
+        "device": "D",
+        "name": "ipad-periodo-precedente-data"
+      },
+      {
+        "device": "D",
+        "name": "ipad-periodo-precedente-pronto"
+      },
+      {
+        "device": "D",
+        "name": "ipad-storico-obiettivo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-modifica-periodo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-obiettivo-prima"
+      },
+      {
+        "device": "D",
+        "name": "ipad-obiettivo-dopo"
+      },
+      {
+        "device": "M",
+        "name": "mac-generali"
+      }
+    ]
+  },
+  {
+    "id": "esporta",
+    "icon": "📤",
+    "sections": [
+      "PDM",
+      "PDM",
+      "PDMW"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-esporta-giorni"
+      },
+      {
+        "device": "P",
+        "name": "iphone-esporta-mese"
+      },
+      {
+        "device": "P",
+        "name": "iphone-esporta-piu-mesi"
+      },
+      {
+        "device": "P",
+        "name": "iphone-esporta-non-terminato"
+      },
+      {
+        "device": "P",
+        "name": "iphone-esporta-condividi"
+      },
+      {
+        "device": "P",
+        "name": "iphone-esporta-salva"
+      },
+      {
+        "device": "P",
+        "name": "iphone-importa"
+      },
+      {
+        "device": "P",
+        "name": "iphone-importa-file"
+      },
+      {
+        "device": "P",
+        "name": "iphone-importa-anteprima"
+      },
+      {
+        "device": "P",
+        "name": "iphone-importa-completata"
+      },
+      {
+        "device": "D",
+        "name": "ipad-esporta-giorni"
+      },
+      {
+        "device": "D",
+        "name": "ipad-esporta-mese"
+      },
+      {
+        "device": "D",
+        "name": "ipad-esporta-piu-mesi"
+      },
+      {
+        "device": "D",
+        "name": "ipad-esporta-non-terminato"
+      },
+      {
+        "device": "D",
+        "name": "ipad-esporta-condividi"
+      },
+      {
+        "device": "D",
+        "name": "ipad-esporta-salva"
+      },
+      {
+        "device": "D",
+        "name": "ipad-importa"
+      },
+      {
+        "device": "D",
+        "name": "ipad-importa-file"
+      },
+      {
+        "device": "D",
+        "name": "ipad-importa-anteprima"
+      },
+      {
+        "device": "D",
+        "name": "ipad-importa-completata"
+      },
+      {
+        "device": "D",
+        "name": "ipad-importa-risultato"
+      },
+      {
+        "device": "M",
+        "name": "mac-esporta-giorni"
+      },
+      {
+        "device": "M",
+        "name": "mac-esporta-mese"
+      },
+      {
+        "device": "M",
+        "name": "mac-esporta-piu-mesi"
+      },
+      {
+        "device": "M",
+        "name": "mac-importa-scegli"
+      },
+      {
+        "device": "M",
+        "name": "mac-importa"
+      }
+    ]
+  },
+  {
+    "id": "icloud",
+    "icon": "☁️",
+    "sections": [
+      "PDM",
+      "PDM",
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-icloud"
+      },
+      {
+        "device": "D",
+        "name": "ipad-icloud"
+      },
+      {
+        "device": "M",
+        "name": "mac-generali"
+      }
+    ]
+  },
+  {
+    "id": "watch",
+    "icon": "⌚️",
+    "sections": [
+      "W",
+      "W"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-watch-installa"
+      },
+      {
+        "device": "W",
+        "name": "watch-oggi"
+      },
+      {
+        "device": "W",
+        "name": "watch-domanda"
+      },
+      {
+        "device": "W",
+        "name": "watch-quadrante-modifica"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-scegli"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-pausaqua"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazioni"
+      },
+      {
+        "device": "W",
+        "name": "watch-aspetto"
+      }
+    ]
+  },
+  {
+    "id": "mac",
+    "icon": "💻",
+    "sections": [
+      "M",
+      "M"
+    ],
+    "shots": [
+      {
+        "device": "M",
+        "name": "mac-pannello"
+      },
+      {
+        "device": "M",
+        "name": "mac-storico"
+      },
+      {
+        "device": "M",
+        "name": "mac-generali"
+      },
+      {
+        "device": "M",
+        "name": "mac-aspetto"
+      }
+    ]
+  },
+  {
+    "id": "widget",
+    "icon": "🧩",
+    "sections": [
+      "PDM",
+      "PDMW"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-widget"
+      },
+      {
+        "device": "P",
+        "name": "iphone-widget-menu"
+      },
+      {
+        "device": "P",
+        "name": "iphone-widget-cerca"
+      },
+      {
+        "device": "P",
+        "name": "iphone-widget-scelta-oggi"
+      },
+      {
+        "device": "P",
+        "name": "iphone-widget-scelta-goccia"
+      },
+      {
+        "device": "P",
+        "name": "iphone-widget-scelta-riepilogo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-widget"
+      },
+      {
+        "device": "D",
+        "name": "ipad-widget-menu"
+      },
+      {
+        "device": "D",
+        "name": "ipad-widget-scelta-oggi-medio"
+      },
+      {
+        "device": "D",
+        "name": "ipad-widget-scelta-oggi"
+      },
+      {
+        "device": "D",
+        "name": "ipad-widget-scelta-goccia"
+      },
+      {
+        "device": "D",
+        "name": "ipad-widget-scelta-riepilogo"
+      },
+      {
+        "device": "W",
+        "name": "watch-quadrante-modifica"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-scegli"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-pausaqua"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazioni"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-modifica"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-grande"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-complicazioni"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-quadrante"
+      },
+      {
+        "device": "M",
+        "name": "mac-widget"
+      }
+    ]
+  },
+  {
+    "id": "impostazioni",
+    "icon": "⚙️",
+    "sections": [
+      "PDMW",
+      "PDM",
+      "PDM"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-generali"
+      },
+      {
+        "device": "P",
+        "name": "iphone-generali-fondo"
+      },
+      {
+        "device": "P",
+        "name": "iphone-aspetto"
+      },
+      {
+        "device": "P",
+        "name": "iphone-lingua-inglese"
+      },
+      {
+        "device": "P",
+        "name": "iphone-lingua-inglese-oggi"
+      },
+      {
+        "device": "P",
+        "name": "iphone-tema-scuro"
+      },
+      {
+        "device": "D",
+        "name": "ipad-generali"
+      },
+      {
+        "device": "D",
+        "name": "ipad-generali-fondo"
+      },
+      {
+        "device": "D",
+        "name": "ipad-aspetto"
+      },
+      {
+        "device": "D",
+        "name": "ipad-tema-scuro"
+      },
+      {
+        "device": "W",
+        "name": "watch-aspetto-voce"
+      },
+      {
+        "device": "W",
+        "name": "watch-aspetto"
+      },
+      {
+        "device": "W",
+        "name": "watch-tema-chiaro"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-modifica"
+      },
+      {
+        "device": "W",
+        "name": "watch-complicazione-grande"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-complicazioni"
+      },
+      {
+        "device": "W",
+        "name": "watch-grande-quadrante"
+      },
+      {
+        "device": "M",
+        "name": "mac-generali"
+      },
+      {
+        "device": "M",
+        "name": "mac-aspetto"
+      },
+      {
+        "device": "M",
+        "name": "mac-informazioni"
+      }
+    ]
+  },
+  {
+    "id": "aiuto",
+    "icon": "🛟",
+    "sections": [
+      "PDMW"
+    ],
+    "shots": []
+  }
+]

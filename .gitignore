@@ -9,3 +9,6 @@ scripts/
 # Handoff e resume di sessione: solo locali (descrivono configurazioni interne)
 docs/handoff/
 docs/resume-session/
+
+# Screenshot segnaposto del manuale: solo per l'anteprima locale
+src/assets/img/guide/*.svg

@@ -20,6 +20,10 @@
     "releases": {
       "title": "Nieuw in PausAqua: de notities bij elke versie",
       "description": "Wat er verandert in elke versie van PausAqua voor iPhone, iPad, Apple Watch en Mac: nieuwe functies en correcties, de nieuwste eerst."
+    },
+    "guide": {
+      "title": "Handleiding van PausAqua: gebruik op iPhone, iPad, Mac en Watch",
+      "description": "Zo gebruik je PausAqua: eerste instelling, herinneringen, glazen, Geschiedenis, dagdoel, iCloud, Apple Watch, Mac en widgets, stap voor stap."
     }
   },
   "ui": {
@@ -37,7 +41,8 @@
     "weight": "Gewicht",
     "privacy": "Privacy",
     "faq": "Vragen",
-    "releases": "Nieuw"
+    "releases": "Nieuw",
+    "guide": "Handleiding"
   },
   "hero": {
     "eyebrow": "Drinkherinnering · iPhone, iPad, Mac en Apple Watch",
@@ -490,6 +495,545 @@
         ]
       }
     }
+  },
+  "guide": {
+    "title": "Handleiding",
+    "lead": "Zo gebruik je PausAqua op iPhone, iPad, Mac en Apple Watch, van de eerste instelling tot synchronisatie met iCloud. Kies een onderwerp.",
+    "devices": {
+      "P": "iPhone",
+      "D": "iPad",
+      "M": "Mac",
+      "W": "Apple Watch"
+    },
+    "deviceLabel": "Apparaat",
+    "prevShot": "Vorig scherm",
+    "nextShot": "Volgend scherm",
+    "chapters": [
+      {
+        "title": "Aan de slag",
+        "intro": "Installeer PausAqua en beantwoord vier vragen: binnen een minuut staan de herinneringen klaar.",
+        "sections": [
+          {
+            "title": "De app installeren",
+            "text": [
+              "Download PausAqua uit de App Store op iPhone, iPad of Mac. Op de Apple Watch komt de app mee met die van de iPhone: staat hij er niet, open hem dan via de Watch-app op de iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "De eerste instelling",
+            "text": [],
+            "steps": [
+              "Kies de taal: die van het systeem is al geselecteerd.",
+              "Kies je dagdoel, bijvoorbeeld 2 liter, of ‘Geen’.",
+              "Geef aan wanneer je dag begint: dan komt de eerste herinnering.",
+              "Geef aan wanneer hij eindigt: daarna stoppen de herinneringen.",
+              "Controleer het overzicht en tik op ‘Begin’. PausAqua vraagt toestemming voor meldingen."
+            ],
+            "after": [
+              "Op de Mac verschijnt de instelling in de ballon onder de druppel in de menubalk, met de extra optie ‘Open bij inloggen’."
+            ]
+          },
+          {
+            "title": "Als je meldingen hebt geweigerd",
+            "text": [
+              "PausAqua werkt dan nog steeds om met de hand vast te leggen wat je drinkt, maar zonder herinneringen. Om ze weer aan te zetten: op iPhone en iPad Instellingen → Meldingen → PausAqua; op de Mac Systeeminstellingen → Meldingen → PausAqua.",
+              "Je kunt de instelling altijd opnieuw doen via Instellingen → Algemeen → ‘Bekijk eerste instelling opnieuw’."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Eerste instelling: taal",
+          "Eerste instelling: het doel kiezen",
+          "Eerste instelling: begin van de dag",
+          "Eerste instelling: einde van de dag",
+          "Eerste instelling: overzicht",
+          "Eerste instelling: toestemming voor meldingen",
+          "Eerste instelling: herinneringen aan",
+          "Het beginscherm van de iPad met het PausAqua-icoon",
+          "Eerste instelling: taal",
+          "Tik op een taal: de gids wisselt meteen",
+          "Eerste instelling: het doel kiezen",
+          "Eerste instelling: begin van de dag",
+          "Eerste instelling: einde van de dag",
+          "Eerste instelling: overzicht",
+          "Eerste instelling: herinneringen aan",
+          "Eerste instelling: taal (staand)",
+          "Tik op een taal: de gids wisselt meteen (staand)",
+          "Eerste instelling: het doel kiezen (staand)",
+          "Eerste instelling: begin van de dag (staand)",
+          "Eerste instelling: einde van de dag (staand)",
+          "Eerste instelling: overzicht (staand)",
+          "Eerste instelling in de ballon onder de druppel"
+        ]
+      },
+      {
+        "title": "Hoe de herinneringen werken",
+        "intro": "Een herinnering op vaste momenten, dan een vraag: heb je gedronken?",
+        "sections": [
+          {
+            "title": "Herinnering en vraag",
+            "text": [],
+            "steps": [
+              "Elke 25 minuten komt de herinnering ‘Sta op, strek je benen en drink een glas water’.",
+              "Na 1 minuut komt de vraag ‘Heb je gedronken?’.",
+              "Antwoord vanuit de melding: ‘Ja’ met de glasmaat, ‘Nog niet’ (de vraag komt na 1 minuut terug) of ‘Sla over’.",
+              "De volgende herinnering start vanaf het moment dat je antwoordt."
+            ],
+            "after": [
+              "Op iPhone en iPad houd je de melding ingedrukt om de knoppen te zien. Op de Mac verschijnt de vraag in een ballon onder de druppel; wil je dat liever, kies dan in Instellingen de macOS-melding. Met een vergrendelde iPhone komt de vraag op de Apple Watch."
+            ]
+          },
+          {
+            "title": "Als je niet antwoordt",
+            "text": [
+              "Bij de derde ‘Nog niet’ wordt de herinnering overgeslagen. Antwoord je helemaal niet, dan staat er in het logboek ‘Geen antwoord’; antwoord je later, dan wordt de regel bijgewerkt."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Pauze",
+            "text": [
+              "Om de herinneringen even te stoppen, tik je in Vandaag op ‘Pauze’ of zet je ‘Herinneringen aan’ uit in Instellingen → Algemeen. ‘Hervat’ zet ze weer aan."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Tijden, dagen en interval",
+            "text": [
+              "In Instellingen → Meldingen kies je de actieve dagen, het tijdvak, hoe vaak de herinnering komt, wanneer de vraag volgt en hoeveel keer ‘Nog niet’ mag. ‘Stuur testmelding’ stuurt na 5 seconden een herinnering en na 15 de vraag: antwoorden op de test komen niet in het logboek."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Melding ‘Pauze!’: sta op en drink een glas water",
+          "Een minuut later komt de vraag ‘Heb je gedronken?’",
+          "Melding ‘Heb je gedronken?’ met de knoppen",
+          "Instellingen → Meldingen: actieve dagen, tijdvenster en herinneringscyclus",
+          "De melding ‘Pauze!’ verschijnt boven op de iPad, ook als de app open is",
+          "Vandaag toont het tijdstip van de volgende herinnering en de knop ‘Pauze’",
+          "Instellingen → Meldingen: tik op de begintijd om die te wijzigen",
+          "De eindtijd: daarna geen herinneringen tot de volgende dag",
+          "Ballon met de vraag onder de druppel",
+          "Instellingen → Meldingen: dagen, tijdvak, cyclus en waar de vraag verschijnt"
+        ]
+      },
+      {
+        "title": "Glazen en maten",
+        "intro": "Je eigen maten, van glas tot drinkfles: één tik om vast te leggen wat je drinkt.",
+        "sections": [
+          {
+            "title": "De maten",
+            "text": [
+              "In het begin is er ‘Glas 250 ml’, de standaardmaat (★). In Instellingen → Glazen voeg je andere toe, met naam, milliliter (50 tot 2000) en symbool: glas, mok, drinkfles of fles.",
+              "Sleep de maten om de volgorde te wijzigen: de eerste twee worden de knoppen van de melding (🔔)."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "+ Glas",
+            "text": [
+              "‘+ Glas’ legt op elk moment een drankje vast. Op de iPhone gebruikt een tik de standaardmaat en laat lang drukken je kiezen. Op de iPad heeft Vandaag een knop voor elke maat, met de standaardmaat gemarkeerd. Op de Mac staat de pijl ⌄ naast de knop. Op de Apple Watch scrol je naar de andere maten.",
+              "Staat er een vraag open, dan telt het drankje als antwoord ‘Ja’."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Instellingen → Glazen met de maten",
+          "‘Voeg maat toe’: naam, milliliters en pictogram",
+          "De nieuwe maat onderaan de lijst",
+          "Instellingen → Glazen met de maten",
+          "‘Voeg maat toe’: naam, milliliters en pictogram",
+          "De nieuwe maat onderaan de lijst",
+          "Vandaag: de nieuwe maat krijgt een eigen knop",
+          "Tik op ★ om een andere maat standaard te maken",
+          "Vandaag: de gemarkeerde knop is de nieuwe standaardmaat",
+          "Apple Watch: scrollend vind je al je maten",
+          "Instellingen → Glazen: de maten, met ★ bij de standaardmaat"
+        ]
+      },
+      {
+        "title": "Vandaag en Geschiedenis",
+        "intro": "Hoeveel je vandaag en eerder hebt gedronken, met elk drankje apart.",
+        "sections": [
+          {
+            "title": "Vandaag",
+            "text": [
+              "De druppel laat zien hoeveel je vandaag hebt gedronken (boven een liter in liters) en hoeveel er nog ontbreekt tot je doel. Daaronder staan de stand van de herinneringen, een openstaande vraag, met een ‘Ja’ voor elke maat, en het logboek van de dag.",
+              "Om een drankje te registreren, tik je gewoon op ‘+ Glas 250 ml’: het wordt meteen toegevoegd met je standaardmaat, zonder op de herinnering te wachten. Houd de knop ingedrukt om een andere maat te kiezen."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Geschiedenis",
+            "text": [
+              "De Geschiedenis toont de dagen per maand, met de milliliters en een ✓ als je het doel van die dag hebt gehaald. Tik op een dag voor de details.",
+              "Op de iPad staan Vandaag en Geschiedenis op één scherm, met kalender en de laatste 7 dagen. Op de Mac is de Geschiedenis een venster: open het via het paneel van de druppel.",
+              "Op de iPad volgt de indeling de stand: liggend staat Vandaag links en de Geschiedenis rechts, staand staat Vandaag boven en de Geschiedenis eronder."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Een drankje toevoegen of corrigeren",
+            "text": [],
+            "steps": [
+              "Tik in de Geschiedenis op ＋.",
+              "Kies dag, tijd en maat (of ‘Andere…’ voor een vrije waarde).",
+              "Bewaar. Staat er al een regel in dezelfde minuut, dan meldt PausAqua dat eerst."
+            ],
+            "after": [
+              "Om een regel te wijzigen of te verwijderen: op iPhone en iPad tik je erop; op de Mac klik je om te wijzigen en klik je met de rechtermuisknop voor ‘Wijzig’ of ‘Verwijder’."
+            ]
+          }
+        ],
+        "shots": [
+          "Vandaag met de druppel en het logboek",
+          "Geschiedenis van de maand, met ✓ op de gehaalde dagen",
+          "Eén dag in detail, met alle drankjes",
+          "“Voeg drankje toe”: dag, tijd en maat",
+          "De dag kiezen",
+          "De tijd kiezen",
+          "“Wijzig drankje”, met “Verwijder drankje”",
+          "Liggend: Vandaag links, Geschiedenis rechts",
+          "Staand: Vandaag boven, Geschiedenis eronder",
+          "Het druppelpaneel: vandaag, de vraag en het logboek",
+          "Het venster Geschiedenis: links de dagen, rechts het logboek"
+        ]
+      },
+      {
+        "title": "Dagdoel",
+        "intro": "Hoeveel je elke dag wilt drinken, en hoe dat verandert.",
+        "sections": [
+          {
+            "title": "Het doel instellen",
+            "text": [
+              "In Instellingen → Algemeen kies je 1,5, 2 of 2,5 liter, een eigen waarde met − en +, of ‘Geen’. Met ‘Stop herinneringen als doel is bereikt’ stoppen de herinneringen tot de volgende dag."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Doelgeschiedenis",
+            "text": [
+              "Elke dag in de Geschiedenis wordt beoordeeld met het doel dat die dag gold: verhoog je je doel, dan blijven gehaalde dagen gehaald. De nieuwe waarde geldt vanaf vandaag.",
+              "In ‘Doelgeschiedenis’ zie je de periodes met hun waarde. Had je eerder een ander doel, tik dan op ‘Eerdere periode toevoegen’ en geef de waarde en de einddatum op."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Instellingen van het doel",
+          "Doelgeschiedenis met één periode",
+          "‘Eerdere periode toevoegen’: het doel van toen en de einddatum",
+          "De laatste dag van de periode kiezen",
+          "Eerdere periode klaar, met het resultaat",
+          "Doelgeschiedenis met twee periodes",
+          "‘Periode bewerken’, met ‘Verwijder periode’",
+          "Instellingen van het doel",
+          "Doelgeschiedenis met één periode",
+          "‘Eerdere periode toevoegen’: het doel van toen en de einddatum",
+          "De laatste dag van de periode kiezen",
+          "Eerdere periode klaar, met het resultaat",
+          "Doelgeschiedenis met twee periodes",
+          "‘Periode bewerken’, met ‘Verwijder periode’",
+          "Eerst: 10 december (1,5 L) haalt het doel van 2 L niet, 11 van 13 dagen",
+          "Na de periode van 1,5 L tot 11 december: 12 van 13 dagen",
+          "Instellingen → Algemeen: doel en ‘Doelgeschiedenis’"
+        ]
+      },
+      {
+        "title": "Exporteren en importeren (CSV)",
+        "intro": "Een kopie van je logboek in een bestand dat je in een rekenblad kunt openen.",
+        "sections": [
+          {
+            "title": "Exporteren",
+            "text": [
+              "Tik in de Geschiedenis op ‘Exporteer’ en kies een of meer dagen, een maand of meerdere maanden. Op iPhone en iPad deel je het bestand (AirDrop, Bestanden, Mail); op de Mac bewaar je het waar je wilt."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Importeren",
+            "text": [
+              "Tik op ‘Importeer’ en kies een CSV-bestand. Voor het bewaren zie je een voorbeeld: hoeveel regels, hoeveel milliliter, de dubbele regels (zelfde datum en tijd op de minuut) die worden overgeslagen en nieuwe maten die worden toegevoegd. Op de Mac kun je het bestand ook op het venster Geschiedenis slepen."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Het formaat",
+            "text": [
+              "Kolommen Data, Ora, Esito, Origine, Millilitri en Misura (datum, tijd, resultaat, bron, milliliter, maat), gescheiden door puntkomma's. Het bestand blijft in alle talen in het Italiaans, zodat het op elk apparaat kan worden geïmporteerd."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "‘Exporteer CSV’ per dag: tik op de dagen in de kalender",
+          "Een maand exporteren",
+          "Meerdere maanden exporteren",
+          "‘Periode niet voorbij’: ‘Exporteer toch’ of ‘Annuleer’",
+          "Het bestand klaar om te delen",
+          "‘Bewaar in Bestanden’: kies de map",
+          "CSV importeren vanuit Geschiedenis",
+          "Het bestand kiezen in de app Bestanden",
+          "Voorbeeld vóór het importeren",
+          "Importeren voltooid",
+          "‘Exporteer CSV’ per dag: tik op de dagen in de kalender",
+          "Een maand exporteren",
+          "Meerdere maanden exporteren",
+          "‘Periode niet voorbij’: ‘Exporteer toch’ of ‘Annuleer’",
+          "Het bestand klaar om te delen",
+          "‘Bewaar in Bestanden’: kies de map",
+          "CSV importeren vanuit Geschiedenis",
+          "Het bestand kiezen in de app Bestanden",
+          "Voorbeeld vóór het importeren",
+          "Importeren voltooid",
+          "Na het importeren: de Geschiedenis met je dagen en de nieuwe maten in Vandaag",
+          "‘Exporteer CSV’ per dag: klik op de dagen in de kalender",
+          "Een maand exporteren",
+          "Meerdere maanden exporteren",
+          "‘Importeer CSV’: sleep het bestand hierheen of kies het",
+          "Voorbeeld van de import"
+        ]
+      },
+      {
+        "title": "Synchronisatie met iCloud",
+        "intro": "Hetzelfde logboek op Mac, iPhone en iPad.",
+        "sections": [
+          {
+            "title": "Aanzetten",
+            "text": [
+              "Zet ‘Synchroniseer met iCloud’ aan in Instellingen → Algemeen op elk apparaat, met hetzelfde Apple Account. Een drankje dat op één apparaat wordt vastgelegd, verschijnt meestal binnen enkele seconden op de andere; op de Mac kan het een paar minuten duren. De Apple Watch loopt via de iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "De eerste koppeling",
+            "text": [
+              "Voor het koppelen bewaart PausAqua een kopie van het logboek: op iPhone en iPad in Bestanden → Op mijn iPhone (of iPad) → PausAqua, op de Mac in de map Downloads. Daarna voegt het de logboeken samen en verwijdert het dubbele regels."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Uitzetten",
+            "text": [
+              "Zet je de synchronisatie uit, dan verlies je niets: logboek en instellingen blijven op het apparaat."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Als het niet werkt",
+            "text": [
+              "Controleer of je bent ingelogd bij iCloud en of iCloud aanstaat voor PausAqua: op iPhone en iPad Instellingen → je naam → iCloud, op de Mac Systeeminstellingen → Apple Account → iCloud."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "‘Synchroniseer met iCloud’ in Algemeen",
+          "iPad: ‘Synchroniseer met iCloud’ aan, met de verbonden apparaten en de laatste update",
+          "Instellingen → Algemeen: het onderdeel ‘iCloud-synchronisatie’"
+        ]
+      },
+      {
+        "title": "Apple Watch",
+        "intro": "Antwoord en leg vast vanaf je pols, ook met je iPhone in je zak.",
+        "sections": [
+          {
+            "title": "De app op het horloge",
+            "text": [
+              "Het scherm toont de druppel met de milliliters van vandaag, een openstaande vraag met ‘Ja’, ‘Nog niet’ en ‘Sla over’ en de knop van de standaardmaat; scrollend vind je de andere maten. Wat je vastlegt, komt op de iPhone aan, ook als de app gesloten is.",
+              "Staat de app nog niet op je horloge, open dan de Watch-app op je iPhone: tik bij ‘Beschikbare apps’ op ‘Installeer’ naast PausAqua."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Meldingen en complicaties",
+            "text": [
+              "Met een vergrendelde iPhone komen de vragen op het horloge, met knoppen om te antwoorden. Voeg de PausAqua-complicatie toe aan je wijzerplaat om de milliliters van vandaag en de volgende herinnering te zien. De weergave kan donker of licht zijn.",
+              "Om de complicatie toe te voegen houd je je vinger op de wijzerplaat, tik je op ‘Wijzig’, veeg je naar ‘Complicaties’, tik je op een plek en kies je PausAqua."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Watch-app op de iPhone: PausAqua bij ‘Beschikbare apps’ wordt geïnstalleerd",
+          "De app op het horloge: de druppel met de milliliters van vandaag, het doel en de volgende herinnering",
+          "‘Heb je gedronken?’ met je eerste twee maten, ‘Nog niet’ en ‘Sla over’",
+          "Houd je vinger op de wijzerplaat en tik op ‘Wijzig’",
+          "Tik op een plek voor een complicatie en kies PausAqua",
+          "De PausAqua-complicatie met de milliliters van vandaag",
+          "De wijzerplaat met de complicatie in het midden",
+          "‘Weergave’ op het horloge: donker of licht"
+        ]
+      },
+      {
+        "title": "PausAqua op de Mac",
+        "intro": "Een druppel in de menubalk, altijd één klik weg.",
+        "sections": [
+          {
+            "title": "Menubalk en paneel",
+            "text": [
+              "De druppel in de menubalk toont de milliliters van vandaag (ook met je doel, als je dat kiest in Weergave). Een ‘!’ betekent dat er een vraag openstaat. Klik op de druppel: het paneel opent met ‘+ Glas’, de vraag, het logboek van vandaag en de knoppen Geschiedenis en Instellingen."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Vensters, Dock en inloggen",
+            "text": [
+              "Geschiedenis en Instellingen (⌘,) zijn gewone vensters. In Instellingen → Algemeen kies je of het Dock-symbool alleen verschijnt met de Geschiedenis open, altijd of nooit, en of PausAqua opent bij het inloggen. In het menu PausAqua staat ‘Over PausAqua’."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Paneel van de druppel in de menubalk",
+          "Het venster Geschiedenis: links de dagen, rechts het logboek",
+          "Instellingen → Algemeen: ‘Open bij opstarten van Mac’",
+          "Instellingen → Weergave: ‘Toon symbool in Dock en menu's’"
+        ]
+      },
+      {
+        "title": "Widgets",
+        "intro": "Hoeveel je hebt gedronken, zonder de app te openen.",
+        "sections": [
+          {
+            "title": "De widgets",
+            "text": [
+              "‘Vandaag’ (middel en groot) toont milliliters, doel, volgende herinnering en de drankjes van vandaag; de grote heeft ‘+ Glas’. ‘Druppel’ en ‘Overzicht’ zijn klein. Op de iPhone zijn er ook widgets voor het toegangsscherm."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Toevoegen",
+            "text": [
+              "Op iPhone en iPad houd je een lege plek op het beginscherm ingedrukt → Wijzig → Voeg widget toe → PausAqua. Op de Mac klik je met de rechtermuisknop op het bureaublad → Wijzig widgets → PausAqua.",
+              "Op de Apple Watch is PausAqua een complicatie: houd je vinger op de wijzerplaat → Wijzig → Complicaties, tik op een plek en kies PausAqua.",
+              "Een drankje dat met een vergrendelde iPhone op een ander apparaat wordt vastgelegd, verschijnt soms pas in de widgets als je de app opent: iOS bepaalt wanneer ze worden bijgewerkt."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "De widgets op het beginscherm: ‘Druppel’, ‘Overzicht’ en ‘Vandaag’",
+          "Houd een lege plek ingedrukt → Wijzig → Voeg widget toe",
+          "Zoek PausAqua tussen de widgets",
+          "Widget ‘Vandaag’: de grote heeft ‘+ Glas’",
+          "Widget ‘Druppel’",
+          "Widget ‘Overzicht’",
+          "De widgets op het beginscherm: ‘Druppel’, ‘Overzicht’ en ‘Vandaag’",
+          "Houd een lege plek ingedrukt → Wijzig → Voeg widget toe",
+          "Middelgrote widget ‘Vandaag’, met de drankjes van vandaag",
+          "Widget ‘Vandaag’: de grote heeft ‘+ Glas’",
+          "Widget ‘Druppel’",
+          "Widget ‘Overzicht’",
+          "Apple Watch: houd je vinger op de wijzerplaat en tik op ‘Wijzig’",
+          "Apple Watch: tik op een plek voor een complicatie en kies PausAqua",
+          "Apple Watch: de complicatie met de milliliters van vandaag",
+          "Apple Watch: de wijzerplaat met de complicatie",
+          "Apple Watch: tik op een wijzerplaat met een grote plek op ‘Wijzig’",
+          "Apple Watch: de grote rechthoekige complicatie, met de milliliters van vandaag en de volgende herinnering",
+          "Apple Watch: de grote complicatie op de plek van de wijzerplaat",
+          "Apple Watch: de wijzerplaat met de balk naar je doel en de volgende herinnering",
+          "De widgets op het bureaublad van de Mac"
+        ]
+      },
+      {
+        "title": "Overige instellingen",
+        "intro": "Weergave, taal, eenheden en je gegevens.",
+        "sections": [
+          {
+            "title": "Weergave, taal en eenheden",
+            "text": [
+              "In Instellingen → Weergave kies je een licht of donker thema of zoals het systeem, een van de 10 talen (of ‘Automatisch’) en de eenheid: milliliter of vloeibare ounces.",
+              "Op de Apple Watch staat ‘Weergave’ onderaan het app-scherm: kies donker (standaard) of licht."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Herstellen en verwijderen",
+            "text": [
+              "‘Herstel standaardwaarden’ zet het tijdvak 09:00–19:00, alle dagen, een herinnering elke 25 minuten, de vraag na 1 minuut, hoogstens 3 keer ‘Nog niet’ en de systeemweergave terug; je maten en logboek blijven.",
+              "‘Verwijder al mijn gegevens’ wist het logboek en de doelgeschiedenis nadat je VERWIJDER hebt getypt: exporteer eerst een kopie als je die nodig hebt."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Over PausAqua",
+            "text": [
+              "In Instellingen → Algemeen → ‘Over PausAqua’ vind je de versie, de website, de privacypagina en ‘Mail de support’."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Instellingen → Algemeen: doel, herinneringen en meldingen",
+          "Algemeen, onderaan: informatie, eerste instelling, herstellen en gegevens verwijderen",
+          "Instellingen → Weergave: taal, thema en eenheden",
+          "Engels gekozen: het tabblad Weergave verandert meteen, zonder herstart",
+          "Het scherm Vandaag in het Engels",
+          "Donker thema",
+          "Instellingen → Algemeen: doel, herinneringen en meldingen",
+          "Algemeen, onderaan: informatie, eerste instelling, herstellen en gegevens verwijderen",
+          "Instellingen → Weergave: taal, thema en eenheden",
+          "Donker thema",
+          "Apple Watch: ‘Weergave’ en ‘Diagnose’ onderaan de app, na de maten",
+          "Apple Watch: ‘Weergave’ met het donkere thema, de standaard",
+          "Apple Watch: hetzelfde menu met het lichte thema",
+          "Apple Watch: tik op een wijzerplaat met een grote plek op ‘Wijzig’",
+          "Apple Watch: de grote rechthoekige complicatie, met de milliliters van vandaag en de volgende herinnering",
+          "Apple Watch: de grote complicatie op de plek van de wijzerplaat",
+          "Apple Watch: de wijzerplaat met de balk naar je doel en de volgende herinnering",
+          "Instellingen → Algemeen: doel, herinneringen, iCloud en meldingen",
+          "Instellingen → Weergave: taal, thema, Dock-symbool en eenheden",
+          "‘Over PausAqua’: versie, website, privacy en ondersteuning"
+        ]
+      },
+      {
+        "title": "Hulp nodig?",
+        "intro": "Veelgestelde vragen, nieuws en support.",
+        "sections": [
+          {
+            "title": "Waar je antwoorden vindt",
+            "text": [
+              "Lees de Veelgestelde vragen en de pagina Nieuw om te zien wat er in elke versie verandert. Klopt er iets niet, mail dan naar {email} vanuit de app (‘Mail de support’): versie, apparaat en systeem staan al in het onderwerp."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": []
+      }
+    ]
   },
   "footer": {
     "tagline": "Een herinnering om water te drinken en pauzes te nemen, op iPhone, iPad, Mac en Apple Watch.",

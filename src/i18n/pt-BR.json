@@ -20,6 +20,10 @@
     "releases": {
       "title": "Novidades do PausAqua: as notas de cada versão",
       "description": "O que muda em cada versão do PausAqua para iPhone, iPad, Apple Watch e Mac: novas funções e correções, da mais recente para a mais antiga."
+    },
+    "guide": {
+      "title": "Manual do PausAqua: como usar no iPhone, iPad, Mac e Watch",
+      "description": "Como usar o PausAqua: configuração inicial, lembretes, copos, Histórico, meta, iCloud, Apple Watch, Mac e widgets, passo a passo."
     }
   },
   "ui": {
@@ -37,7 +41,8 @@
     "weight": "Peso",
     "privacy": "Privacidade",
     "faq": "Perguntas",
-    "releases": "Novidades"
+    "releases": "Novidades",
+    "guide": "Manual"
   },
   "hero": {
     "eyebrow": "Lembrete para beber água · iPhone, iPad, Mac e Apple Watch",
@@ -490,6 +495,545 @@
         ]
       }
     }
+  },
+  "guide": {
+    "title": "Manual",
+    "lead": "Como usar o PausAqua no iPhone, iPad, Mac e Apple Watch, da primeira configuração à sincronização com o iCloud. Escolha um assunto.",
+    "devices": {
+      "P": "iPhone",
+      "D": "iPad",
+      "M": "Mac",
+      "W": "Apple Watch"
+    },
+    "deviceLabel": "Dispositivo",
+    "prevShot": "Tela anterior",
+    "nextShot": "Próxima tela",
+    "chapters": [
+      {
+        "title": "Primeiros passos",
+        "intro": "Instale o PausAqua e responda a quatro perguntas: em um minuto os lembretes estão prontos.",
+        "sections": [
+          {
+            "title": "Instalar o app",
+            "text": [
+              "Baixe o PausAqua na App Store no iPhone, iPad ou Mac. No Apple Watch o app chega junto com o do iPhone: se não aparecer, abra-o pelo app Watch do iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "A configuração inicial",
+            "text": [],
+            "steps": [
+              "Escolha o idioma: o do sistema já está selecionado.",
+              "Escolha a meta diária, por exemplo 2 litros, ou «Nenhuma».",
+              "Indique quando começa o seu dia: a essa hora chega o primeiro lembrete.",
+              "Indique quando termina: depois dessa hora os lembretes param.",
+              "Confira o resumo e toque em «Começar». O PausAqua pede permissão para as notificações."
+            ],
+            "after": [
+              "No Mac o guia aparece no balão sob a gota, na barra de menus, com a opção extra «Abrir ao iniciar o Mac»."
+            ]
+          },
+          {
+            "title": "Se recusou as notificações",
+            "text": [
+              "O PausAqua continua funcionando para registrar à mão o que você bebe, mas sem lembretes. Para reativá-los: no iPhone e iPad, Ajustes → Notificações → PausAqua; no Mac, Ajustes do Sistema → Notificações → PausAqua.",
+              "Pode repetir o guia quando quiser em Ajustes → Geral → «Rever a configuração inicial»."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Guia inicial: idioma",
+          "Guia inicial: escolha da meta",
+          "Guia inicial: início do dia",
+          "Guia inicial: fim do dia",
+          "Guia inicial: resumo",
+          "Guia inicial: permissão para as notificações",
+          "Guia inicial: lembretes ativos",
+          "A tela de Início do iPad com o ícone do PausAqua",
+          "Guia inicial: idioma",
+          "Toque em um idioma: o guia muda na hora",
+          "Guia inicial: escolha da meta",
+          "Guia inicial: início do dia",
+          "Guia inicial: fim do dia",
+          "Guia inicial: resumo",
+          "Guia inicial: lembretes ativos",
+          "Guia inicial: idioma (na vertical)",
+          "Toque em um idioma: o guia muda na hora (na vertical)",
+          "Guia inicial: escolha da meta (na vertical)",
+          "Guia inicial: início do dia (na vertical)",
+          "Guia inicial: fim do dia (na vertical)",
+          "Guia inicial: resumo (na vertical)",
+          "Guia inicial no balão sob a gota"
+        ]
+      },
+      {
+        "title": "Como funcionam os lembretes",
+        "intro": "Um aviso em intervalos regulares e depois uma pergunta: já bebeu?",
+        "sections": [
+          {
+            "title": "Aviso e pergunta",
+            "text": [],
+            "steps": [
+              "A cada 25 minutos chega o aviso «Levante-se, estique as pernas e beba um copo de água».",
+              "Depois de 1 minuto chega a pergunta «Já bebeu?».",
+              "Responda na notificação: «Sim» com a medida do copo, «Ainda não» (a pergunta volta depois de 1 minuto) ou «Pular».",
+              "O lembrete seguinte começa a partir do momento em que responde."
+            ],
+            "after": [
+              "No iPhone e iPad toque e segure a notificação para ver os botões. No Mac a pergunta aparece num balão sob a gota; se preferir, em Ajustes pode escolher a notificação do macOS. Com o iPhone bloqueado, a pergunta chega ao Apple Watch."
+            ]
+          },
+          {
+            "title": "Se não responder",
+            "text": [
+              "No terceiro «Ainda não» o lembrete é pulado. Se não responder, o diário mostra «Sem resposta»; se responder mais tarde, o registro é atualizado."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Pausa",
+            "text": [
+              "Para parar os lembretes por um tempo, toque em «Pausa» em Hoje ou desative «Lembretes ativos» em Ajustes → Geral. «Retomar» volta a pô-los em marcha."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Horários, dias e intervalo",
+            "text": [
+              "Em Ajustes → Notificações você escolhe os dias ativos, o horário, a frequência do aviso, quando vem a pergunta e quantos «Ainda não» aceitar. «Enviar notificação de teste» manda um aviso após 5 segundos e a pergunta após 15: as respostas ao teste não vão para o diário."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Aviso “Pausa!”: levante-se e beba um copo de água",
+          "Um minuto depois chega a pergunta “Já bebeu?”",
+          "Notificação «Já bebeu?» com os botões",
+          "Ajustes → Notificações: dias ativos, horário e ciclo de lembretes",
+          "O aviso “Pausa!” aparece no topo do iPad, mesmo com o app aberto",
+          "Hoje mostra a hora do próximo lembrete e o botão “Pausa”",
+          "Ajustes → Notificações: toque na hora de início para mudá-la",
+          "A hora de fim: depois, nenhum lembrete até o dia seguinte",
+          "Balão da pergunta sob a gota",
+          "Ajustes → Notificações: dias, horário, ciclo e onde aparece a pergunta"
+        ]
+      },
+      {
+        "title": "Copos e medidas",
+        "intro": "Suas medidas, do copo ao cantil: um toque para registrar o que bebe.",
+        "sections": [
+          {
+            "title": "As medidas",
+            "text": [
+              "No início existe «Copo 250 ml», a medida padrão (★). Em Ajustes → Copos pode adicionar outras com nome, mililitros (de 50 a 2000) e ícone: copo, caneca, cantil ou garrafa.",
+              "Arraste as medidas para mudar a ordem: as duas primeiras passam a ser os botões da notificação (🔔)."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "+ Copo",
+            "text": [
+              "«+ Copo» registra uma bebida a qualquer momento. No iPhone um toque usa a medida padrão, um toque longo deixa escolher. No iPad, Hoje mostra um botão para cada medida, com a padrão em destaque. No Mac há a seta ⌄ ao lado do botão. No Apple Watch role para ver as outras medidas.",
+              "Se houver uma pergunta pendente, a bebida conta como resposta «Sim»."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Ajustes → Copos com as medidas",
+          "“Adicionar tamanho”: nome, mililitros e ícone",
+          "A medida nova no fim da lista",
+          "Ajustes → Copos com as medidas",
+          "“Adicionar tamanho”: nome, mililitros e ícone",
+          "A medida nova no fim da lista",
+          "Hoje: a medida nova ganha seu próprio botão",
+          "Toque em ★ para tornar outra medida a padrão",
+          "Hoje: o botão destacado é a nova medida padrão",
+          "Apple Watch: rolando você encontra todas as medidas",
+          "Ajustes → Copos: as medidas, com ★ na padrão"
+        ]
+      },
+      {
+        "title": "Hoje e Histórico",
+        "intro": "Quanto bebeu hoje e nos dias anteriores, com o detalhe de cada bebida.",
+        "sections": [
+          {
+            "title": "Hoje",
+            "text": [
+              "A gota mostra quanto você bebeu hoje (em litros acima de um litro) e quanto falta para a meta. Abaixo ficam o estado dos lembretes, a pergunta pendente, com um «Sim» para cada medida, e o registro do dia.",
+              "Para registrar uma bebida, basta tocar em «+ Copo 250 ml»: ela é adicionada na hora, com a medida padrão, sem esperar o lembrete. Toque e segure o botão para escolher outra medida."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Histórico",
+            "text": [
+              "O Histórico mostra os dias mês a mês, com os mililitros e um ✓ quando você atingiu a meta daquele dia. Toque num dia para ver o detalhe.",
+              "No iPad, Hoje e Histórico ficam na mesma tela, com calendário e últimos 7 dias. No Mac o Histórico é uma janela: abra-a pelo painel da gota.",
+              "No iPad, o layout segue a orientação: na horizontal, Hoje fica à esquerda e o Histórico à direita; na vertical, Hoje fica em cima e o Histórico embaixo."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Adicionar ou corrigir uma bebida",
+            "text": [],
+            "steps": [
+              "No Histórico toque em ＋.",
+              "Escolha dia, hora e medida (ou «Outro…» para um valor livre).",
+              "Salve. Se já houver um registro no mesmo minuto, o PausAqua avisa antes."
+            ],
+            "after": [
+              "Para editar ou apagar um registro: no iPhone e iPad toque nele; no Mac clique para editar, clique com o botão direito para «Editar» ou «Apagar»."
+            ]
+          }
+        ],
+        "shots": [
+          "Hoje com a gota e o registro",
+          "Histórico do mês, com ✓ nos dias em que você bateu a meta",
+          "Detalhe de um dia, com todas as bebidas",
+          "“Adicionar bebida”: dia, horário e medida",
+          "Escolha do dia",
+          "Escolha do horário",
+          "“Editar bebida”, com “Apagar bebida”",
+          "Na horizontal: Hoje à esquerda, Histórico à direita",
+          "Na vertical: Hoje em cima, Histórico embaixo",
+          "O painel da gota: hoje, a pergunta e o registro",
+          "A janela Histórico: os dias à esquerda, o registro à direita"
+        ]
+      },
+      {
+        "title": "Meta diária",
+        "intro": "Quanto quer beber por dia e como isso muda com o tempo.",
+        "sections": [
+          {
+            "title": "Definir a meta",
+            "text": [
+              "Em Ajustes → Geral escolha 1,5, 2 ou 2,5 litros, um valor personalizado com − e +, ou «Nenhuma». Com «Parar lembretes ao atingir a meta» os avisos param até o dia seguinte."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Histórico da meta",
+            "text": [
+              "Cada dia do Histórico é avaliado com a meta que valia naquele dia: se você aumentar a meta, os dias já atingidos continuam atingidos. O novo valor vale a partir de hoje.",
+              "Em «Histórico da meta» você vê os períodos com o seu valor. Se antes tinha uma meta diferente, toque em «Adicionar um período anterior» e indique o valor e até quando valia."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Ajustes da meta",
+          "Histórico da meta com um só período",
+          "“Adicionar um período anterior”: a meta da época e a data de fim",
+          "Escolha do dia em que o período termina",
+          "Período anterior pronto, com o resultado",
+          "Histórico da meta com dois períodos",
+          "“Editar período”, com “Apagar período”",
+          "Ajustes da meta",
+          "Histórico da meta com um só período",
+          "“Adicionar um período anterior”: a meta da época e a data de fim",
+          "Escolha do dia em que o período termina",
+          "Período anterior pronto, com o resultado",
+          "Histórico da meta com dois períodos",
+          "“Editar período”, com “Apagar período”",
+          "Antes: o dia 10 de dezembro (1,5 L) não atinge a meta de 2 L, 11 de 13 dias",
+          "Depois do período de 1,5 L até 11 de dezembro: 12 de 13 dias",
+          "Ajustes → Geral: meta e “Histórico da meta”"
+        ]
+      },
+      {
+        "title": "Exportar e importar (CSV)",
+        "intro": "Uma cópia do diário num arquivo que pode abrir numa planilha.",
+        "sections": [
+          {
+            "title": "Exportar",
+            "text": [
+              "No Histórico toque em «Exportar» e escolha um ou vários dias, um mês ou vários meses. No iPhone e iPad compartilhe o arquivo (AirDrop, Arquivos, Mail); no Mac salve onde quiser."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Importar",
+            "text": [
+              "Toque em «Importar» e escolha um arquivo CSV. Antes de salvar você vê uma prévia: quantos registros, quantos mililitros, os duplicados (mesma data e hora ao minuto) que serão pulados e as medidas novas que serão adicionadas. No Mac também pode arrastar o arquivo para a janela Histórico."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "O formato",
+            "text": [
+              "Colunas Data, Ora, Esito, Origine, Millilitri e Misura (data, hora, resultado, origem, mililitros, medida), separadas por ponto e vírgula. O arquivo fica em italiano em todos os idiomas, para poder ser importado em qualquer dispositivo."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "“Exportar CSV” por dias: toque nos dias do calendário",
+          "Exportar um mês",
+          "Exportar vários meses",
+          "“Período não terminado”: “Exportar mesmo assim” ou “Cancelar”",
+          "O arquivo pronto para compartilhar",
+          "“Salvar em Arquivos”: escolha a pasta",
+          "Importar CSV pelo Histórico",
+          "Escolha do arquivo no app Arquivos",
+          "Prévia antes de importar",
+          "Importação concluída",
+          "“Exportar CSV” por dias: toque nos dias do calendário",
+          "Exportar um mês",
+          "Exportar vários meses",
+          "“Período não terminado”: “Exportar mesmo assim” ou “Cancelar”",
+          "O arquivo pronto para compartilhar",
+          "“Salvar em Arquivos”: escolha a pasta",
+          "Importar CSV pelo Histórico",
+          "Escolha do arquivo no app Arquivos",
+          "Prévia antes de importar",
+          "Importação concluída",
+          "Depois de importar: o Histórico com os dias e as novas medidas em Hoje",
+          "“Exportar CSV” por dias: clique nos dias do calendário",
+          "Exportar um mês",
+          "Exportar vários meses",
+          "“Importar CSV”: arraste o arquivo para cá ou escolha-o",
+          "Prévia da importação"
+        ]
+      },
+      {
+        "title": "Sincronização com o iCloud",
+        "intro": "O mesmo diário no Mac, iPhone e iPad.",
+        "sections": [
+          {
+            "title": "Ativar",
+            "text": [
+              "Ative «Sincronizar com o iCloud» em Ajustes → Geral em cada dispositivo, com a mesma Conta Apple. Uma bebida registrada num dispositivo costuma aparecer nos outros em poucos segundos; no Mac pode levar alguns minutos. O Apple Watch passa pelo iPhone."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "A primeira conexão",
+            "text": [
+              "Antes de se conectar, o PausAqua salva uma cópia do diário: no iPhone e iPad em Arquivos → No meu iPhone (ou iPad) → PausAqua, no Mac na pasta Downloads. Depois junta os diários e remove os duplicados."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Desativar",
+            "text": [
+              "Se desativar a sincronização, não perde nada: o diário e os ajustes ficam no dispositivo."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Se não funcionar",
+            "text": [
+              "Confira se iniciou sessão no iCloud e se o iCloud está ativo para o PausAqua: no iPhone e iPad, Ajustes → seu nome → iCloud; no Mac, Ajustes do Sistema → Conta Apple → iCloud."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "«Sincronizar com o iCloud» em Geral",
+          "iPad: «Sincronizar com o iCloud» ativada, com os dispositivos conectados e a última atualização",
+          "Ajustes → Geral: a seção “Sincronização com o iCloud”"
+        ]
+      },
+      {
+        "title": "Apple Watch",
+        "intro": "Responda e registre no pulso, mesmo com o iPhone no bolso.",
+        "sections": [
+          {
+            "title": "O app no relógio",
+            "text": [
+              "A tela mostra a gota com os mililitros de hoje, a pergunta pendente com «Sim», «Ainda não» e «Pular» e o botão da medida padrão; rolando você encontra as outras medidas. O que registrar chega ao iPhone mesmo com o app fechado.",
+              "Se o app ainda não estiver no relógio, abra o app Watch do iPhone: em «Apps disponíveis», toque em «Instalar» ao lado de PausAqua."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Notificações e complicações",
+            "text": [
+              "Com o iPhone bloqueado, as perguntas chegam ao relógio, com botões para responder. Adicione a complicação do PausAqua ao mostrador para ver os mililitros de hoje e o próximo aviso. A aparência pode ser escura ou clara.",
+              "Para adicionar a complicação, toque e segure o mostrador, toque em «Editar», deslize até «Complicações», toque em um espaço e escolha PausAqua."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "App Watch do iPhone: PausAqua em «Apps disponíveis», sendo instalado",
+          "O app no relógio: a gota com os mililitros de hoje, a meta e o próximo aviso",
+          "«Já bebeu?» com as duas primeiras medidas, «Ainda não» e «Pular»",
+          "Toque e segure o mostrador e toque em «Editar»",
+          "Toque em um espaço de complicação e escolha PausAqua",
+          "A complicação do PausAqua com os mililitros de hoje",
+          "O mostrador com a complicação no centro",
+          "«Aparência» no relógio: escura ou clara"
+        ]
+      },
+      {
+        "title": "PausAqua no Mac",
+        "intro": "Uma gota na barra de menus, sempre a um clique.",
+        "sections": [
+          {
+            "title": "Barra de menus e painel",
+            "text": [
+              "A gota na barra de menus mostra os mililitros de hoje (com a meta também, se escolher isso em Aparência). Um «!» indica uma pergunta pendente. Clique na gota: abre o painel com «+ Copo», a pergunta, o registro de hoje e os botões Histórico e Ajustes."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Janelas, Dock e inicialização",
+            "text": [
+              "Histórico e Ajustes (⌘,) são janelas normais. Em Ajustes → Geral escolha se o ícone no Dock aparece só com o Histórico aberto, sempre ou nunca, e se o PausAqua abre ao iniciar o Mac. No menu PausAqua está «Sobre o PausAqua»."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Painel da gota na barra de menus",
+          "A janela Histórico: os dias à esquerda, o registro à direita",
+          "Ajustes → Geral: “Abrir ao iniciar o Mac”",
+          "Ajustes → Aparência: “Mostrar ícone no Dock e menus”"
+        ]
+      },
+      {
+        "title": "Widgets",
+        "intro": "Quanto bebeu, sem abrir o app.",
+        "sections": [
+          {
+            "title": "Os widgets",
+            "text": [
+              "«Hoje» (médio e grande) mostra mililitros, meta, próximo aviso e as bebidas de hoje; o grande tem «+ Copo». «Gota» e «Resumo» são pequenos. No iPhone também há widgets para a tela bloqueada."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Adicioná-los",
+            "text": [
+              "No iPhone e iPad toque e segure num espaço vazio da tela de Início → Editar → Adicionar widget → PausAqua. No Mac, clique com o botão direito na mesa → Editar widgets → PausAqua.",
+              "No Apple Watch, o PausAqua é uma complicação: toque e segure o mostrador → Editar → Complicações, toque em um espaço e escolha PausAqua.",
+              "Uma bebida registrada em outro dispositivo com o iPhone bloqueado pode aparecer nos widgets só quando abrir o app: é o iOS que decide quando atualizá-los."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Os widgets na tela de Início: “Gota”, “Resumo” e “Hoje”",
+          "Toque e segure num espaço vazio → Editar → Adicionar widget",
+          "Procure PausAqua entre os widgets",
+          "Widget “Hoje”: o grande tem “+ Copo”",
+          "Widget “Gota”",
+          "Widget “Resumo”",
+          "Os widgets na tela de Início: “Gota”, “Resumo” e “Hoje”",
+          "Toque e segure num espaço vazio → Editar → Adicionar widget",
+          "Widget “Hoje” médio, com as bebidas de hoje",
+          "Widget “Hoje”: o grande tem “+ Copo”",
+          "Widget “Gota”",
+          "Widget “Resumo”",
+          "Apple Watch: toque e segure o mostrador e toque em «Editar»",
+          "Apple Watch: toque em um espaço de complicação e escolha PausAqua",
+          "Apple Watch: a complicação com os mililitros de hoje",
+          "Apple Watch: o mostrador com a complicação",
+          "Apple Watch: em um mostrador com um espaço grande, toque em «Editar»",
+          "Apple Watch: a complicação retangular grande, com os mililitros de hoje e o próximo aviso",
+          "Apple Watch: a complicação grande no espaço do mostrador",
+          "Apple Watch: o mostrador com a barra até a meta e o próximo aviso",
+          "Os widgets na mesa do Mac"
+        ]
+      },
+      {
+        "title": "Outros ajustes",
+        "intro": "Aparência, idioma, unidades e seus dados.",
+        "sections": [
+          {
+            "title": "Aparência, idioma e unidades",
+            "text": [
+              "Em Ajustes → Aparência escolha tema claro, escuro ou igual ao sistema, um dos 10 idiomas (ou «Automático») e a unidade: mililitros ou onças líquidas.",
+              "No Apple Watch, «Aparência» fica no fim da tela do app: escolha escuro (padrão) ou claro."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Restaurar e apagar",
+            "text": [
+              "«Restaurar padrões» volta ao horário 09:00–19:00, todos os dias, aviso a cada 25 minutos, pergunta após 1 minuto, no máximo 3 «Ainda não» e aparência do sistema; as medidas e o diário ficam.",
+              "«Apagar todos os meus dados» apaga o diário e o histórico da meta depois de escrever APAGAR: antes exporte uma cópia, se precisar."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Sobre o PausAqua",
+            "text": [
+              "Em Ajustes → Geral → «Sobre o PausAqua» você encontra a versão, o site, a privacidade e «Falar com o suporte»."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Ajustes → Geral: meta, lembretes e notificações",
+          "Geral, no fim: informações, configuração inicial, redefinir e apagar os dados",
+          "Ajustes → Aparência: idioma, tema e unidades de medida",
+          "Inglês escolhido: a aba Aparência muda na hora, sem reiniciar",
+          "A tela Hoje em inglês",
+          "Tema escuro",
+          "Ajustes → Geral: meta, lembretes e notificações",
+          "Geral, no fim: informações, configuração inicial, redefinir e apagar os dados",
+          "Ajustes → Aparência: idioma, tema e unidades de medida",
+          "Tema escuro",
+          "Apple Watch: «Aparência» e «Diagnóstico» no fim do app, depois das medidas",
+          "Apple Watch: «Aparência» com o tema escuro, o padrão",
+          "Apple Watch: o mesmo menu com o tema claro",
+          "Apple Watch: em um mostrador com um espaço grande, toque em «Editar»",
+          "Apple Watch: a complicação retangular grande, com os mililitros de hoje e o próximo aviso",
+          "Apple Watch: a complicação grande no espaço do mostrador",
+          "Apple Watch: o mostrador com a barra até a meta e o próximo aviso",
+          "Ajustes → Geral: meta, lembretes, iCloud e notificações",
+          "Ajustes → Aparência: idioma, tema, ícone no Dock e unidades",
+          "“Sobre o PausAqua”: versão, site, privacidade e suporte"
+        ]
+      },
+      {
+        "title": "Precisa de ajuda?",
+        "intro": "Perguntas frequentes, novidades e suporte.",
+        "sections": [
+          {
+            "title": "Onde encontrar respostas",
+            "text": [
+              "Leia as Perguntas frequentes e a página Novidades para saber o que muda em cada versão. Se algo não estiver certo, escreva para {email} pelo app («Falar com o suporte»): versão, dispositivo e sistema já estão no assunto."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": []
+      }
+    ]
   },
   "footer": {
     "tagline": "Um lembrete para beber água e fazer pausas, no iPhone, iPad, Mac e Apple Watch.",
