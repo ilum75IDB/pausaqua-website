@@ -94,7 +94,27 @@
       },
       {
         "device": "M",
-        "name": "mac-guida-fumetto"
+        "name": "mac-guida-lingua"
+      },
+      {
+        "device": "M",
+        "name": "mac-guida-obiettivo"
+      },
+      {
+        "device": "M",
+        "name": "mac-guida-inizio"
+      },
+      {
+        "device": "M",
+        "name": "mac-guida-fine"
+      },
+      {
+        "device": "M",
+        "name": "mac-guida-riepilogo"
+      },
+      {
+        "device": "M",
+        "name": "mac-guida-attivi"
       }
     ]
   },
@@ -139,10 +159,6 @@
       {
         "device": "D",
         "name": "ipad-notifiche-fine"
-      },
-      {
-        "device": "M",
-        "name": "mac-fumetto-domanda"
       },
       {
         "device": "M",
@@ -445,10 +461,6 @@
       {
         "device": "M",
         "name": "mac-importa-scegli"
-      },
-      {
-        "device": "M",
-        "name": "mac-importa"
       }
     ]
   },

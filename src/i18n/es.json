@@ -567,7 +567,12 @@
           "Guía inicial: inicio del día (en vertical)",
           "Guía inicial: fin del día (en vertical)",
           "Guía inicial: resumen (en vertical)",
-          "Guía inicial en el globo bajo la gota"
+          "Guía inicial en el globo bajo la gota",
+          "Guía inicial: elección del objetivo",
+          "Guía inicial: inicio del día",
+          "Guía inicial: fin del día",
+          "Guía inicial: resumen",
+          "Guía inicial: recordatorios activos"
         ]
       },
       {
@@ -621,7 +626,6 @@
           "Hoy muestra la hora del próximo recordatorio y el botón «Pausa»",
           "Ajustes → Notificaciones: toca la hora de inicio para cambiarla",
           "La hora de fin: después, ningún recordatorio hasta el día siguiente",
-          "Globo de la pregunta bajo la gota",
           "Ajustes → Notificaciones: días, franja horaria, ciclo y dónde aparece la pregunta"
         ]
       },
@@ -808,8 +812,7 @@
           "«Exportar CSV» por días: haz clic en los días del calendario",
           "Exportar un mes",
           "Exportar varios meses",
-          "«Importar CSV»: arrastra aquí el archivo o elígelo",
-          "Vista previa de la importación"
+          "«Importar CSV»: arrastra aquí el archivo o elígelo"
         ]
       },
       {

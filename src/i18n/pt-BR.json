@@ -567,7 +567,12 @@
           "Guia inicial: início do dia (na vertical)",
           "Guia inicial: fim do dia (na vertical)",
           "Guia inicial: resumo (na vertical)",
-          "Guia inicial no balão sob a gota"
+          "Guia inicial no balão sob a gota",
+          "Guia inicial: escolha da meta",
+          "Guia inicial: início do dia",
+          "Guia inicial: fim do dia",
+          "Guia inicial: resumo",
+          "Guia inicial: lembretes ativos"
         ]
       },
       {
@@ -621,7 +626,6 @@
           "Hoje mostra a hora do próximo lembrete e o botão “Pausa”",
           "Ajustes → Notificações: toque na hora de início para mudá-la",
           "A hora de fim: depois, nenhum lembrete até o dia seguinte",
-          "Balão da pergunta sob a gota",
           "Ajustes → Notificações: dias, horário, ciclo e onde aparece a pergunta"
         ]
       },
@@ -808,8 +812,7 @@
           "“Exportar CSV” por dias: clique nos dias do calendário",
           "Exportar um mês",
           "Exportar vários meses",
-          "“Importar CSV”: arraste o arquivo para cá ou escolha-o",
-          "Prévia da importação"
+          "“Importar CSV”: arraste o arquivo para cá ou escolha-o"
         ]
       },
       {

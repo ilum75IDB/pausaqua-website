@@ -567,7 +567,12 @@
           "Eerste instelling: begin van de dag (staand)",
           "Eerste instelling: einde van de dag (staand)",
           "Eerste instelling: overzicht (staand)",
-          "Eerste instelling in de ballon onder de druppel"
+          "Eerste instelling in de ballon onder de druppel",
+          "Eerste instelling: het doel kiezen",
+          "Eerste instelling: begin van de dag",
+          "Eerste instelling: einde van de dag",
+          "Eerste instelling: overzicht",
+          "Eerste instelling: herinneringen aan"
         ]
       },
       {
@@ -621,7 +626,6 @@
           "Vandaag toont het tijdstip van de volgende herinnering en de knop ‘Pauze’",
           "Instellingen → Meldingen: tik op de begintijd om die te wijzigen",
           "De eindtijd: daarna geen herinneringen tot de volgende dag",
-          "Ballon met de vraag onder de druppel",
           "Instellingen → Meldingen: dagen, tijdvak, cyclus en waar de vraag verschijnt"
         ]
       },
@@ -808,8 +812,7 @@
           "‘Exporteer CSV’ per dag: klik op de dagen in de kalender",
           "Een maand exporteren",
           "Meerdere maanden exporteren",
-          "‘Importeer CSV’: sleep het bestand hierheen of kies het",
-          "Voorbeeld van de import"
+          "‘Importeer CSV’: sleep het bestand hierheen of kies het"
         ]
       },
       {

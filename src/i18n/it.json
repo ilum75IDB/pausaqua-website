@@ -567,7 +567,12 @@
           "Guida iniziale: inizio della giornata (in verticale)",
           "Guida iniziale: fine della giornata (in verticale)",
           "Guida iniziale: riepilogo (in verticale)",
-          "Guida iniziale nel fumetto sotto la goccia"
+          "Guida iniziale nel fumetto sotto la goccia",
+          "Guida iniziale: scelta dell'obiettivo",
+          "Guida iniziale: inizio della giornata",
+          "Guida iniziale: fine della giornata",
+          "Guida iniziale: riepilogo",
+          "Guida iniziale: promemoria attivi"
         ]
       },
       {
@@ -621,7 +626,6 @@
           "Oggi mostra l'ora del prossimo promemoria e il pulsante «Pausa»",
           "Impostazioni → Notifiche: tocca l'ora di inizio per cambiarla",
           "L'ora di fine: dopo, nessun promemoria fino al giorno dopo",
-          "Fumetto della domanda sotto la goccia",
           "Impostazioni → Notifiche: giorni, fascia oraria, ciclo e dove compare la domanda"
         ]
       },
@@ -808,8 +812,7 @@
           "«Esporta CSV» per giorni: clic sui giorni nel calendario",
           "Esportazione di un mese",
           "Esportazione di più mesi",
-          "«Importa CSV»: trascina qui il file o sceglilo",
-          "Anteprima dell'importazione"
+          "«Importa CSV»: trascina qui il file o sceglilo"
         ]
       },
       {

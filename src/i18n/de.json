@@ -567,7 +567,12 @@
           "Ersteinrichtung: Beginn des Tages (Hochformat)",
           "Ersteinrichtung: Ende des Tages (Hochformat)",
           "Ersteinrichtung: Zusammenfassung (Hochformat)",
-          "Ersteinrichtung in der Sprechblase unter dem Tropfen"
+          "Ersteinrichtung in der Sprechblase unter dem Tropfen",
+          "Ersteinrichtung: Wahl des Ziels",
+          "Ersteinrichtung: Beginn des Tages",
+          "Ersteinrichtung: Ende des Tages",
+          "Ersteinrichtung: Zusammenfassung",
+          "Ersteinrichtung: Erinnerungen aktiv"
         ]
       },
       {
@@ -621,7 +626,6 @@
           "Heute zeigt die Uhrzeit der nächsten Erinnerung und die Taste „Pause“",
           "Einstellungen → Mitteilungen: Tippe auf die Startzeit, um sie zu ändern",
           "Die Endzeit: danach keine Erinnerungen bis zum nächsten Tag",
-          "Sprechblase der Frage unter dem Tropfen",
           "Einstellungen → Mitteilungen: Tage, Zeitfenster, Zyklus und wo die Frage erscheint"
         ]
       },
@@ -808,8 +812,7 @@
           "„CSV exportieren“ nach Tagen: Klicke auf die Tage im Kalender",
           "Einen Monat exportieren",
           "Mehrere Monate exportieren",
-          "„CSV importieren“: Datei hierher ziehen oder auswählen",
-          "Vorschau des Imports"
+          "„CSV importieren“: Datei hierher ziehen oder auswählen"
         ]
       },
       {

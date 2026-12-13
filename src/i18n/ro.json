@@ -567,7 +567,12 @@
           "Configurarea inițială: începutul zilei (vertical)",
           "Configurarea inițială: sfârșitul zilei (vertical)",
           "Configurarea inițială: rezumat (vertical)",
-          "Configurarea inițială în balonul de sub picătură"
+          "Configurarea inițială în balonul de sub picătură",
+          "Configurarea inițială: alegerea obiectivului",
+          "Configurarea inițială: începutul zilei",
+          "Configurarea inițială: sfârșitul zilei",
+          "Configurarea inițială: rezumat",
+          "Configurarea inițială: mementouri active"
         ]
       },
       {
@@ -621,7 +626,6 @@
           "Azi arată ora următorului memento și butonul „Pauză”",
           "Configurări → Notificări: atinge ora de început ca s-o schimbi",
           "Ora de sfârșit: după ea, niciun memento până a doua zi",
-          "Balonul întrebării sub picătură",
           "Configurări → Notificări: zile, interval orar, ciclu și unde apare întrebarea"
         ]
       },
@@ -808,8 +812,7 @@
           "„Exportă CSV” pe zile: fă clic pe zilele din calendar",
           "Exportul unei luni",
           "Exportul mai multor luni",
-          "„Importă CSV”: trage fișierul aici sau alege-l",
-          "Previzualizarea importului"
+          "„Importă CSV”: trage fișierul aici sau alege-l"
         ]
       },
       {
