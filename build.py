@@ -552,8 +552,6 @@ def guide_body(gt, ui, prefix):
     devices = gt["devices"]
 
     def tags(code):
-        if code == "PDMW":
-            return ""
         return '<span class="devs">' + "".join(f"<span>{esc(devices[c])}</span>" for c in code) + "</span>"
 
     tiles, chapters = [], []
