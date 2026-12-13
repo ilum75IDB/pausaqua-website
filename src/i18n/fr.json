@@ -275,6 +275,14 @@
       {
         "q": "En important un fichier, certaines lignes apparaissent comme « doublons ». Pourquoi ?",
         "a": "Une ligne est un doublon si le journal contient déjà une prise avec la même date et la même heure, à la minute près. Ces lignes sont ignorées, les autres sont importées."
+      },
+      {
+        "q": "J'ai choisi une langue dans l'app : pourquoi les noms et descriptions de la galerie de widgets sont-ils dans la langue de l'appareil ?",
+        "a": "La galerie de widgets est affichée par le système, pas par l'app, et elle utilise la langue de l'appareil. Une fois ajoutés, les widgets affichent leur contenu dans la langue choisie dans l'app."
+      },
+      {
+        "q": "Dans la configuration initiale, le message d'accueil change de langue : est-ce normal ?",
+        "a": "Oui. Le « Bienvenue » de la première étape passe d'une langue de l'app à l'autre toutes les quelques secondes, en commençant par celle sélectionnée. La langue choisie est celle mise en évidence en dessous."
       }
     ]
   },
@@ -330,6 +338,28 @@
     "short": "{d} {mon}",
     "shortRange": "{d1}–{d2} {mon}",
     "items": {
+      "2026.12.016": {
+        "groups": [
+          {
+            "title": "Langue de l'app",
+            "points": [
+              "Si tu choisis pour l'app une langue différente de celle de l'appareil, les widgets sont maintenant entièrement dans cette langue. Avant, quelques mots (« Bu », « sur », « Avant ») restaient dans la langue du système.",
+              "Les noms par défaut des tailles (Verre, Tasse, Gourde, Bouteille) suivent toujours la langue de l'app : sur les boutons, dans les widgets, sur la Watch et dans les Réglages. Y compris les tailles venues d'un fichier importé ou d'un autre appareil réglé dans une autre langue.",
+              "Les noms que tu as écrits toi-même restent tels que tu les as écrits."
+            ]
+          }
+        ]
+      },
+      "2026.12.015": {
+        "groups": [
+          {
+            "title": "iPad",
+            "points": [
+              "Corrigé : dans les Réglages, le bouton « Revoir la configuration initiale » n'ouvrait pas la configuration guidée."
+            ]
+          }
+        ]
+      },
       "2026.12.014": {
         "groups": [
           {
@@ -975,6 +1005,7 @@
             "title": "Apparence, langue et unités",
             "text": [
               "Dans Réglages → Apparence, choisis un thème clair, sombre ou comme le système, l'une des 10 langues (ou « Automatique ») et l'unité : millilitres ou onces liquides.",
+              "La langue choisie s'applique à l'app, aux widgets et à l'Apple Watch. Les noms par défaut des tailles se traduisent tout seuls, pas ceux que tu as écrits. La galerie de widgets reste dans la langue de l'appareil.",
               "Sur l'Apple Watch, « Apparence » se trouve en bas de l'écran de l'app : choisis sombre (par défaut) ou clair."
             ],
             "steps": [],
@@ -984,7 +1015,8 @@
             "title": "Rétablir et supprimer",
             "text": [
               "« Rétablir les valeurs par défaut » remet la plage 09:00–19:00, tous les jours, un rappel toutes les 25 minutes, la question après 1 minute, au maximum 3 « Pas encore » et l'apparence du système ; les tailles et le journal restent.",
-              "« Supprimer toutes mes données » efface le journal et l'historique de l'objectif une fois que tu as écrit SUPPRIMER : exporte d'abord une copie si tu en as besoin."
+              "« Supprimer toutes mes données » efface le journal et l'historique de l'objectif une fois que tu as écrit SUPPRIMER : exporte d'abord une copie si tu en as besoin.",
+              "Sur iPad, « Revoir la configuration initiale » ferme les Réglages et ouvre la configuration guidée."
             ],
             "steps": [],
             "after": []

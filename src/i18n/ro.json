@@ -275,6 +275,14 @@
       {
         "q": "La importul unui fișier, unele rânduri apar ca „duplicate”. De ce?",
         "a": "Un rând este duplicat dacă în jurnal există deja o băutură cu aceeași dată și aceeași oră, la minut. Acele rânduri sunt omise, celelalte sunt importate."
+      },
+      {
+        "q": "Am ales o limbă în aplicație: de ce în galeria de widgeturi numele și descrierile sunt în limba dispozitivului?",
+        "a": "Galeria de widgeturi o afișează sistemul, nu aplicația, și folosește limba dispozitivului. După ce le adaugi, widgeturile își arată conținutul în limba aleasă în aplicație."
+      },
+      {
+        "q": "În configurarea inițială salutul își schimbă limba: e normal?",
+        "a": "Da. „Bun venit” din primul pas trece prin limbile aplicației la câteva secunde, începând cu cea selectată. Limba aleasă este cea evidențiată dedesubt."
       }
     ]
   },
@@ -330,6 +338,28 @@
     "short": "{d} {mon}",
     "shortRange": "{d1}–{d2} {mon}",
     "items": {
+      "2026.12.016": {
+        "groups": [
+          {
+            "title": "Limba aplicației",
+            "points": [
+              "Dacă alegi pentru aplicație o altă limbă decât cea a dispozitivului, acum widgeturile sunt în întregime în acea limbă. Înainte, câteva cuvinte („Băut”, „din”, „Mai devreme”) rămâneau în limba sistemului.",
+              "Numele implicite ale mărimilor (Pahar, Cană, Bidon, Sticlă) urmează mereu limba aplicației: pe butoane, în widgeturi, pe Watch și în Configurări. Inclusiv mărimile venite dintr-un fișier importat sau de pe alt dispozitiv cu altă limbă.",
+              "Numele scrise de tine rămân așa cum le-ai scris."
+            ]
+          }
+        ]
+      },
+      "2026.12.015": {
+        "groups": [
+          {
+            "title": "iPad",
+            "points": [
+              "Corectat: în Configurări, butonul „Revezi configurarea inițială” nu deschidea configurarea ghidată."
+            ]
+          }
+        ]
+      },
       "2026.12.014": {
         "groups": [
           {
@@ -975,6 +1005,7 @@
             "title": "Aspect, limbă și unități",
             "text": [
               "În Configurări → Aspect alegi temă deschisă, întunecată sau ca sistemul, una dintre cele 10 limbi (sau „Automată”) și unitatea: mililitri sau uncii lichide.",
+              "Limba aleasă se aplică aplicației, widgeturilor și Apple Watch-ului. Numele implicite ale mărimilor se traduc singure, cele scrise de tine nu. Galeria de widgeturi rămâne în limba dispozitivului.",
               "Pe Apple Watch, „Aspect” e în partea de jos a ecranului aplicației: alege întunecat (implicit) sau luminos."
             ],
             "steps": [],
@@ -984,7 +1015,8 @@
             "title": "Restabilire și ștergere",
             "text": [
               "„Restabilește valorile implicite” readuce intervalul 09:00–19:00, toate zilele, memento la fiecare 25 de minute, întrebarea după 1 minut, maximum 3 „Încă nu” și aspectul sistemului; mărimile și jurnalul rămân.",
-              "„Șterge toate datele mele” șterge jurnalul și istoricul obiectivului după ce scrii ȘTERGE: înainte exportă o copie, dacă ai nevoie."
+              "„Șterge toate datele mele” șterge jurnalul și istoricul obiectivului după ce scrii ȘTERGE: înainte exportă o copie, dacă ai nevoie.",
+              "Pe iPad, „Revezi configurarea inițială” închide Configurările și deschide configurarea ghidată."
             ],
             "steps": [],
             "after": []

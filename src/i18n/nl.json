@@ -275,6 +275,14 @@
       {
         "q": "Bij het importeren van een bestand staan sommige regels als “duplicaten”. Waarom?",
         "a": "Een regel is een duplicaat als het logboek al een drankje heeft met dezelfde datum en hetzelfde tijdstip, op de minuut. Die regels worden overgeslagen, de andere geïmporteerd."
+      },
+      {
+        "q": "Ik heb in de app een taal gekozen: waarom staan namen en beschrijvingen in de widgetgalerij in de taal van mijn apparaat?",
+        "a": "De widgetgalerij wordt door het systeem getoond, niet door de app, en gebruikt de taal van het apparaat. Zodra je de widgets hebt toegevoegd, tonen ze hun inhoud in de taal die je in de app hebt gekozen."
+      },
+      {
+        "q": "In de eerste configuratie wisselt de begroeting van taal: is dat normaal?",
+        "a": "Ja. Het ‘Welkom’ in de eerste stap wisselt om de paar seconden tussen de talen van de app, te beginnen met de geselecteerde. De gekozen taal is de taal die eronder gemarkeerd is."
       }
     ]
   },
@@ -330,6 +338,28 @@
     "short": "{d} {mon}",
     "shortRange": "{d1}–{d2} {mon}",
     "items": {
+      "2026.12.016": {
+        "groups": [
+          {
+            "title": "Taal van de app",
+            "points": [
+              "Als je voor de app een andere taal kiest dan die van je apparaat, staan de widgets nu helemaal in die taal. Eerst bleven een paar woorden (‘Gedronken’, ‘van’, ‘Eerder’) in de systeemtaal.",
+              "De standaardnamen van de maten (Glas, Kop, Bidon, Fles) volgen altijd de taal van de app: op de knoppen, in de widgets, op de Watch en in Instellingen. Ook bij maten uit een geïmporteerd bestand of van een ander apparaat in een andere taal.",
+              "Namen die je zelf hebt geschreven, blijven zoals je ze schreef."
+            ]
+          }
+        ]
+      },
+      "2026.12.015": {
+        "groups": [
+          {
+            "title": "iPad",
+            "points": [
+              "Opgelost: in Instellingen opende de knop ‘Doorloop configuratie opnieuw’ de begeleide configuratie niet."
+            ]
+          }
+        ]
+      },
       "2026.12.014": {
         "groups": [
           {
@@ -975,6 +1005,7 @@
             "title": "Weergave, taal en eenheden",
             "text": [
               "In Instellingen → Weergave kies je een licht of donker thema of zoals het systeem, een van de 10 talen (of ‘Automatisch’) en de eenheid: milliliter of vloeibare ounces.",
+              "De gekozen taal geldt voor de app, de widgets en de Apple Watch. De standaardnamen van de maten worden vanzelf vertaald, namen die je zelf schreef niet. De widgetgalerij blijft in de taal van het apparaat.",
               "Op de Apple Watch staat ‘Weergave’ onderaan het app-scherm: kies donker (standaard) of licht."
             ],
             "steps": [],
@@ -984,7 +1015,8 @@
             "title": "Herstellen en verwijderen",
             "text": [
               "‘Herstel standaardwaarden’ zet het tijdvak 09:00–19:00, alle dagen, een herinnering elke 25 minuten, de vraag na 1 minuut, hoogstens 3 keer ‘Nog niet’ en de systeemweergave terug; je maten en logboek blijven.",
-              "‘Verwijder al mijn gegevens’ wist het logboek en de doelgeschiedenis nadat je VERWIJDER hebt getypt: exporteer eerst een kopie als je die nodig hebt."
+              "‘Verwijder al mijn gegevens’ wist het logboek en de doelgeschiedenis nadat je VERWIJDER hebt getypt: exporteer eerst een kopie als je die nodig hebt.",
+              "Op de iPad sluit ‘Doorloop configuratie opnieuw’ Instellingen en opent de begeleide configuratie."
             ],
             "steps": [],
             "after": []
