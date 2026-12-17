@@ -75,8 +75,8 @@ p { margin: 0 0 1em; }
   border-bottom: 1px solid var(--border);
 }
 .bar { display: flex; align-items: center; gap: 16px; height: 60px; }
-.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.1rem; color: var(--text); text-decoration: none; margin: 0; }
-.brand img { border-radius: 8px; }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 1.1rem; color: var(--text); text-decoration: none; margin: 0; }
+.brand img { border-radius: 10px; }
 .top nav { flex: 1; min-width: 0; }
 .nav { list-style: none; display: flex; gap: 4px; margin: 0; padding: 0; overflow-x: auto; scrollbar-width: none; }
 .nav::-webkit-scrollbar { display: none; }
