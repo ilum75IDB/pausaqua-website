@@ -309,7 +309,7 @@ def render_page(lang, t, langs, page="home"):
 <a class="skip" href="#main">{esc(ui['skip'])}</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="{'#top' if home else home_rel}"><img src="{prefix}assets/icons/icon-192.png" alt="" width="32" height="32">{CONFIG['appName']}</a>
+    <a class="brand" href="{'#top' if home else home_rel}"><img src="{prefix}assets/icons/brand-mark.png" alt="" width="40" height="40">{CONFIG['appName']}</a>
     <nav aria-label="{esc(ui['menu'])}"><ul class="nav">{nav}</ul></nav>
     <details class="lang">
       <summary aria-label="{esc(ui['language'])}: {esc(lang['label'])}">{flag(lang['flag'])}<span>{esc(lang['label'])}</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -324,7 +324,7 @@ def render_page(lang, t, langs, page="home"):
 
 <footer class="foot">
   <div class="wrap">
-    <p class="brand"><img src="{prefix}assets/icons/icon-192.png" alt="" width="28" height="28">{CONFIG['appName']}</p>
+    <p class="brand"><img src="{prefix}assets/icons/brand-mark.png" alt="" width="34" height="34">{CONFIG['appName']}</p>
     <p>{esc(t['footer']['tagline'])}</p>
     <ul class="foot-links">
       <li><a href="{home_rel}faq/">{esc(t['faq']['title'])}</a></li>
@@ -774,7 +774,7 @@ def render_root(langs):
 </head>
 <body class="chooser">
 <main class="wrap narrow">
-<p class="brand"><img src="assets/icons/icon-192.png" alt="" width="48" height="48">{CONFIG['appName']}</p>
+<p class="brand"><img src="assets/icons/brand-mark.png" alt="" width="48" height="48">{CONFIG['appName']}</p>
 <ul class="foot-langs">{links}</ul>
 </main>
 </body>
@@ -791,7 +791,7 @@ def render_404(langs):
 <title>{CONFIG['appName']} · 404</title><meta name="robots" content="noindex">
 <link rel="stylesheet" href="{SITE}/assets/style.css?v={CSS_VER}"></head>
 <body class="chooser"><main class="wrap narrow">
-<p class="brand"><img src="{SITE}/assets/icons/icon-192.png" alt="" width="48" height="48">{CONFIG['appName']}</p>
+<p class="brand"><img src="{SITE}/assets/icons/brand-mark.png" alt="" width="48" height="48">{CONFIG['appName']}</p>
 <p>404</p><ul class="foot-langs">{links}</ul></main></body></html>
 """
 
