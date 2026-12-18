@@ -1,0 +1,26 @@
+{
+  "stages": [
+    {"id": "launch", "features": [
+      {"id": "sync", "icon": "☁️", "tier": "pro"},
+      {"id": "health", "icon": "❤️", "tier": "pro"}
+    ]},
+    {"id": "m6", "features": [
+      {"id": "history", "icon": "📅", "tier": "free"},
+      {"id": "streak", "icon": "🔥", "tier": "free"},
+      {"id": "widget", "icon": "⚡", "tier": "free"},
+      {"id": "calc", "icon": "🧮", "tier": "pro"},
+      {"id": "focus", "icon": "🤫", "tier": "pro"}
+    ]},
+    {"id": "m12", "features": [
+      {"id": "stats", "icon": "📈", "tier": "pro"},
+      {"id": "siri", "icon": "🎙️", "tier": "pro"},
+      {"id": "export", "icon": "📦", "tier": "pro"}
+    ]},
+    {"id": "m24", "features": [
+      {"id": "drinks", "icon": "☕", "tier": "pro"},
+      {"id": "calories", "icon": "🧃", "tier": "pro"},
+      {"id": "erase", "icon": "🧹", "tier": "free"},
+      {"id": "import", "icon": "📥", "tier": "idea"}
+    ]}
+  ]
+}

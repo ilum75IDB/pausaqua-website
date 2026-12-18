@@ -24,6 +24,10 @@
     "guide": {
       "title": "Manuale di PausAqua: come si usa su iPhone, iPad, Mac e Watch",
       "description": "Guida all'uso di PausAqua: configurazione iniziale, promemoria, bicchieri, Storico, obiettivo, iCloud, Apple Watch, Mac e widget, passo per passo."
+    },
+    "roadmap": {
+      "title": "Roadmap di PausAqua: cosa arriva nei prossimi 24 mesi",
+      "description": "Dove sta andando PausAqua nei 24 mesi dopo il lancio: i problemi che vogliamo risolvere e le funzioni in arrivo, gratis e con PausAqua Pro."
     }
   },
   "ui": {
@@ -42,7 +46,8 @@
     "privacy": "Privacy",
     "faq": "Domande",
     "releases": "Novità",
-    "guide": "Manuale"
+    "guide": "Manuale",
+    "roadmap": "Roadmap"
   },
   "hero": {
     "eyebrow": "Promemoria per l'acqua · iPhone, iPad, Mac e Apple Watch",
@@ -1069,6 +1074,126 @@
         "shots": []
       }
     ]
+  },
+  "roadmap": {
+    "eyebrow": "La roadmap di PausAqua",
+    "title": "Bere di più, pensarci di meno.",
+    "subtitle": "Ecco dove porteremo PausAqua nei 24 mesi dopo il lancio. Siamo partiti dai problemi veri di chi vuole bere di più, e per ognuno abbiamo una risposta in arrivo.",
+    "ctaIdea": "Proponi un'idea",
+    "ideaSubject": "Idea per PausAqua",
+    "free": "Gratis",
+    "pro": "★ Pro",
+    "idea": "Idea in valutazione",
+    "legend": "{free} per tutti · {pro} con PausAqua Pro",
+    "solution": "La soluzione",
+    "stagesLabel": "Tappe",
+    "quotes": [
+      "«",
+      "»"
+    ],
+    "stages": {
+      "launch": {
+        "short": "Lancio",
+        "kicker": "Sull'App Store",
+        "label": "Al lancio",
+        "intro": "PausAqua arriva sull'App Store per iPhone, iPad, Mac e Apple Watch, gratis. Con PausAqua Pro i tuoi dispositivi lavorano insieme."
+      },
+      "m6": {
+        "short": "6 mesi",
+        "kicker": "Più semplice, ogni giorno",
+        "label": "Entro 6 mesi",
+        "intro": "Meno gesti, un obiettivo su misura e uno Storico che racconta i tuoi progressi."
+      },
+      "m12": {
+        "short": "12 mesi",
+        "kicker": "Capire come stai andando",
+        "label": "Entro 12 mesi",
+        "intro": "I numeri giusti per vedere i progressi, e PausAqua sempre a portata di voce."
+      },
+      "m24": {
+        "short": "24 mesi",
+        "kicker": "Tutto quello che bevi",
+        "label": "Entro 24 mesi",
+        "intro": "Non solo acqua: il quadro completo di ciò che bevi, con i tuoi dati sempre sotto controllo."
+      }
+    },
+    "features": {
+      "sync": {
+        "title": "Un solo diario su tutti i tuoi dispositivi",
+        "need": "Bevo un bicchiere davanti al Mac e uno con l'iPhone: alla fine della giornata non so più il totale",
+        "solution": "Con iCloud ogni bicchiere compare su iPhone, iPad, Mac e Apple Watch. Rispondi alla domanda dove ti è più comodo, il conto è sempre uno."
+      },
+      "health": {
+        "title": "PausAqua parla con Apple Salute",
+        "need": "Uso già Apple Salute e vorrei trovarci anche l'acqua che bevo",
+        "solution": "Ogni bevuta registrata in PausAqua arriva in Apple Salute, con l'ora giusta, da qualsiasi dispositivo. Solo se lo autorizzi tu."
+      },
+      "history": {
+        "title": "Uno Storico che si legge a colpo d'occhio",
+        "need": "Dopo qualche mese lo Storico diventa una lista lunghissima",
+        "solution": "I mesi passati si raccolgono in un riepilogo da aprire con un tocco; il mese in corso è diviso per settimane, poi per giorni."
+      },
+      "streak": {
+        "title": "La tua serie di giorni",
+        "need": "I primi giorni sono facili, è dopo che si molla",
+        "solution": "«Sono 21 giorni che raggiungi l'obiettivo!» Una piccola spinta per mantenere l'abitudine. Senza ansia: se non ti piace la spegni dalle Impostazioni."
+      },
+      "widget": {
+        "title": "«+ Bicchiere» direttamente dal widget",
+        "need": "Aprire l'app solo per segnare un bicchiere è una seccatura",
+        "solution": "Tocca «+ Bicchiere» nel widget della schermata Home o della scrivania del Mac: la bevuta è registrata, senza aprire nulla."
+      },
+      "calc": {
+        "title": "«Calcola per me»",
+        "need": "Due litri vanno bene anche per me? Non so da dove partire",
+        "solution": "Indichi peso, attività e clima: PausAqua ti propone un obiettivo da cui partire, che puoi sempre cambiare. È un suggerimento, non un consiglio medico."
+      },
+      "focus": {
+        "title": "Il Mac rispetta riunioni e concentrazione",
+        "need": "Il promemoria è comparso proprio mentre condividevo lo schermo in riunione",
+        "solution": "Con la modalità Full immersion, durante le riunioni e le presentazioni il fumetto sul Mac aspetta. Ti ricorda di bere appena hai finito."
+      },
+      "stats": {
+        "title": "Statistiche settimana, mese, anno",
+        "need": "Vorrei vedere se sto davvero migliorando",
+        "solution": "Grafici chiari per settimana, mese e anno: giorni con l'obiettivo raggiunto, media giornaliera, gli orari in cui bevi di più."
+      },
+      "siri": {
+        "title": "«Ehi Siri, ho bevuto un bicchiere»",
+        "need": "Ho le mani occupate, ma il bicchiere l'ho bevuto",
+        "solution": "Registra con Siri, con un Comando rapido o dal Centro di Controllo, su iPhone, iPad e Mac."
+      },
+      "export": {
+        "title": "Esporta tutto con un tocco",
+        "need": "Voglio una copia completa dei miei dati, senza scegliere i mesi uno per uno",
+        "solution": "Un pulsante salva tutto il diario in un file CSV, da aprire con Numbers o Excel o da conservare."
+      },
+      "drinks": {
+        "title": "Non solo acqua: caffè, tè, succhi",
+        "need": "Durante il giorno bevo anche tè e caffè: contano?",
+        "solution": "Registra le bevande che bevi davvero. Ognuna conta nel totale in modo diverso dall'acqua, con valori che pubblicheremo insieme alle fonti scientifiche."
+      },
+      "calories": {
+        "title": "Le bevande che hanno calorie",
+        "need": "Vorrei tenere d'occhio bibite e succhi zuccherati",
+        "solution": "PausAqua conta a parte le bevande con calorie, così vedi quante ne bevi in una settimana."
+      },
+      "erase": {
+        "title": "Elimina ovunque",
+        "need": "Se cancello i miei dati, voglio che spariscano da tutti i dispositivi",
+        "solution": "«Elimina tutti i miei dati» li cancella dal dispositivo, da iCloud e dagli altri dispositivi collegati. Sempre gratis: i tuoi dati sono tuoi."
+      },
+      "import": {
+        "title": "Arrivi da un'altra app?",
+        "need": "Ho anni di dati in un'altra app per l'acqua",
+        "solution": "Stiamo valutando l'importazione dalle app più diffuse, così non riparti da zero."
+      }
+    },
+    "proposeTitle": "Cosa ti manca?",
+    "proposeText": "Questa roadmap nasce dai problemi di chi vuole bere di più. Scrivici quello che vorresti risolvere: le idee più richieste hanno la precedenza.",
+    "proposeButton": "Scrivi la tua idea a {email}",
+    "fineprint": "Le tappe sono indicative e contano dal lancio sull'App Store: possono cambiare in base ai vostri suggerimenti. PausAqua è un promemoria per il benessere, {link}.",
+    "fineprintLink": "non un dispositivo medico"
   },
   "footer": {
     "tagline": "Un promemoria per bere acqua e fare pause, su iPhone, iPad, Mac e Apple Watch.",
