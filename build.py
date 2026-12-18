@@ -2,8 +2,8 @@
 """Genera il sito di PausAqua in tutte le lingue.
 
 Uso:  python3 build.py [--style foto|illustrazione]
-Legge  site.config.json, src/i18n/<lingua>.json, src/sources.json, src/releases.json, src/guide.json
-Scrive public/: per ogni lingua la pagina principale e le pagine privacy/, faq/, sources/, releases/ e guide/,
+Legge  site.config.json, src/i18n/<lingua>.json, src/sources.json, src/releases.json, src/guide.json, src/roadmap.json
+Scrive public/: per ogni lingua la pagina principale e le pagine privacy/, faq/, sources/, releases/, guide/ e roadmap/,
 più sitemap.xml, robots.txt, version.json, pagina di scelta della lingua e 404.
 Solo libreria standard di Python: nessuna dipendenza.
 """
@@ -13,6 +13,7 @@ import html
 import json
 import re
 import shutil
+import urllib.parse
 import sys
 from pathlib import Path
 
@@ -28,6 +29,8 @@ SOURCE_BY_ID = {s["id"]: s for s in SOURCES}
 RELEASES = json.loads((SRC / "releases.json").read_text(encoding="utf-8"))
 # Manuale: capitoli, dispositivi di ogni sezione e screenshot (issue #3).
 GUIDE = json.loads((SRC / "guide.json").read_text(encoding="utf-8"))
+# Roadmap: tappe e funzioni (icona, Gratis/Pro); i testi stanno in i18n (issue #4).
+ROADMAP = json.loads((SRC / "roadmap.json").read_text(encoding="utf-8"))
 SITE = CONFIG["siteUrl"].rstrip("/")
 TODAY = datetime.date.today().isoformat()
 # Firma del CSS nell'indirizzo: a ogni modifica i browser scaricano subito la versione nuova
@@ -50,7 +53,7 @@ if STYLE not in STYLES:
     raise SystemExit(f"Stile sconosciuto: {STYLE} (usa {' o '.join(STYLES)})")
 SEO_LIMITS = {"title": 65, "description": 160}
 # Pagine di ogni lingua e loro percorso sotto /<lingua>/.
-PAGES = {"home": "", "privacy": "privacy/", "faq": "faq/", "sources": "sources/", "releases": "releases/", "guide": "guide/"}
+PAGES = {"home": "", "privacy": "privacy/", "faq": "faq/", "sources": "sources/", "releases": "releases/", "guide": "guide/", "roadmap": "roadmap/"}
 # Dove puntano le citazioni [[id]] dalla pagina in costruzione (impostato da render_page).
 CITE_HREF = "sources/"
 IMG_EXT = (".webp", ".jpg", ".jpeg", ".png")
@@ -235,6 +238,7 @@ def render_page(lang, t, langs, page="home"):
                  (f"{home_rel}#why", t["nav"]["why"], False),
                  (f"{home_rel}#pressure", t["nav"]["pressure"], False),
                  (f"{home_rel}#weight", t["nav"]["weight"], False),
+                 (f"{home_rel}roadmap/", t["nav"]["roadmap"], page == "roadmap"),
                  (f"{home_rel}faq/", t["nav"]["faq"], page == "faq")]
     # Privacy solo nel footer (dove c'è già il link), non nel menu in alto.
     nav = "\n".join(f'<li><a href="{h}"{" aria-current=\"page\"" if cur else ""}>{esc(label)}</a></li>'
@@ -260,6 +264,8 @@ def render_page(lang, t, langs, page="home"):
         body = releases_body(t["releases"], lang)
     elif page == "guide":
         body = guide_body(t["guide"], ui, prefix)
+    elif page == "roadmap":
+        body = roadmap_body(t["roadmap"], cta, email, home_rel)
     elif page == "faq":
         faq = "\n".join(
             f'<details class="qa"><summary>{esc(i["q"])}</summary><p>{cite(i["a"], ui)}</p></details>'
@@ -333,6 +339,7 @@ def render_page(lang, t, langs, page="home"):
       <li><a href="{home_rel}sources/">{esc(t['sources']['title'])}</a></li>
       <li><a href="{home_rel}releases/"{' aria-current="page"' if page == "releases" else ""}>{esc(t['nav']['releases'])}</a></li>
       <li><a href="{home_rel}guide/"{' aria-current="page"' if page == "guide" else ""}>{esc(t['nav']['guide'])}</a></li>
+      <li><a href="{home_rel}roadmap/"{' aria-current="page"' if page == "roadmap" else ""}>{esc(t['nav']['roadmap'])}</a></li>
       {support}
       <li><a href="#main">{esc(ui['backToTop'])}</a></li>
     </ul>
@@ -420,6 +427,70 @@ RELEASES_JS = """<script>
   if(m){ var tg=document.getElementById('v'+m[1]); if(tg) setTimeout(function(){ go(tg); },50); }
 })();
 </script>"""
+
+
+ROADMAP_JS = """<script>
+/* Roadmap: la barra delle tappe segue lo scorrimento. Senza script restano le ancore. */
+(function(){
+  var bar=document.querySelector('.rm-steps'), top=document.querySelector('.top');
+  var links=[].slice.call(bar.querySelectorAll('a'));
+  var stops=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
+  function sync(){
+    var h=top?top.offsetHeight:60; bar.style.top=h+'px';
+    var line=h+bar.offsetHeight+80, k=0;
+    stops.forEach(function(s,i){ if(s.getBoundingClientRect().top<=line) k=i; });
+    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2) k=stops.length-1;
+    links.forEach(function(a,i){ a.classList.toggle('on',i===k); if(i===k) a.setAttribute('aria-current','step'); else a.removeAttribute('aria-current'); });
+  }
+  window.addEventListener('scroll',sync,{passive:true}); window.addEventListener('resize',sync); sync();
+})();
+</script>"""
+
+
+def roadmap_body(rm, cta, email, home_rel):
+    """Pagina «Roadmap»: tappe dopo il lancio, bisogno e soluzione per ogni funzione (issue #4)."""
+    q1, q2 = rm["quotes"]
+    tag = {"free": ("free", rm["free"]), "pro": ("pro", rm["pro"]), "idea": ("idea", rm["idea"])}
+    subject = urllib.parse.quote(rm["ideaSubject"])
+    mail = f"mailto:{esc(email)}?subject={subject}" if email else ""
+    idea_btn = f'<a class="btn ghost" href="{mail}">{esc(rm["ctaIdea"])}</a>' if mail else ""
+    legend = esc(rm["legend"]).replace("{free}", f'<span class="tag free">{esc(rm["free"])}</span>') \
+        .replace("{pro}", f'<span class="tag pro">{esc(rm["pro"])}</span>')
+    steps = "".join(f'<li><a href="#{s["id"]}"{" class=\"on\"" if i == 0 else ""}>{esc(rm["stages"][s["id"]]["short"])}</a></li>'
+                    for i, s in enumerate(ROADMAP["stages"]))
+    stops = []
+    for i, s in enumerate(ROADMAP["stages"]):
+        st = rm["stages"][s["id"]]
+        cards = []
+        for f in s["features"]:
+            ft = rm["features"][f["id"]]
+            cls, label = tag[f["tier"]]
+            cards.append(f"""<article class="fcard"><div class="fcard-top"><span class="ico" aria-hidden="true">{f['icon']}</span><h3>{esc(ft['title'])}</h3><span class="tag {cls}">{esc(label)}</span></div>
+<p class="need">{esc(q1 + ft['need'] + q2)}</p><p class="arrow">{esc(rm['solution'])}</p><p class="sol">{esc(ft['solution'])}</p></article>""")
+        stops.append(f"""<section class="stop{' now' if i == 0 else ''}" id="{s['id']}" aria-labelledby="{s['id']}-t">
+  <div class="stop-when"><p class="k">{esc(st['kicker'])}</p><h2 class="l" id="{s['id']}-t">{esc(st['label'])}</h2></div>
+  <div class="stop-body"><p class="intro">{esc(st['intro'])}</p><div class="fcards">{''.join(cards)}</div></div>
+</section>""")
+    propose = ""
+    if mail:
+        propose = f"""<a class="btn" href="{mail}">{esc(rm['proposeButton']).replace('{email}', esc(email))}</a>"""
+    fine = esc(rm["fineprint"]).replace("{link}", f'<a href="{home_rel}#disclaimer">{esc(rm["fineprintLink"])}</a>')
+    return f"""<section class="rm-hero"><div class="wrap">
+  <p class="eyebrow">{esc(rm['eyebrow'])}</p>
+  <h1>{esc(rm['title'])}</h1>
+  <p class="sub">{esc(rm['subtitle'])}</p>
+  <div class="ctas">{cta}{idea_btn}</div>
+  <p class="legend">{legend}</p>
+</div><svg class="hero-waves" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C 200 0 400 60 600 30 S 1000 0 1200 30 V60 H0z"/></svg></section>
+<nav class="rm-steps" aria-label="{esc(rm['stagesLabel'])}"><ol>{steps}</ol></nav>
+<section class="sec rm"><div class="wrap"><div class="journey">
+{chr(10).join(stops)}
+</div></div></section>
+<section class="sec rm-end"><div class="wrap narrow">
+  <div class="propose"><h2>{esc(rm['proposeTitle'])}</h2><p>{esc(rm['proposeText'])}</p>{propose}</div>
+  <p class="fineprint">{fine}</p>
+</div></section>
+{ROADMAP_JS}"""
 
 
 def releases_body(rt, lang):
@@ -856,6 +927,10 @@ def main():
     SOURCES[:] = [by_id[sid] for sid in order]
     SOURCE_NUM.clear()
     SOURCE_NUM.update({sid: i + 1 for i, sid in enumerate(order)})
+    rm_missing = [f["id"] for s in ROADMAP["stages"] for f in s["features"] if f["id"] not in ref["roadmap"]["features"]]
+    rm_missing += [s["id"] for s in ROADMAP["stages"] if s["id"] not in ref["roadmap"]["stages"]]
+    if rm_missing:
+        raise SystemExit(f"Roadmap senza testi in it.json: {rm_missing}")
     missing = [r["version"] for r in RELEASES if r["version"] not in ref["releases"]["items"]]
     if missing:
         raise SystemExit(f"Versioni senza testi in it.json: {missing}")

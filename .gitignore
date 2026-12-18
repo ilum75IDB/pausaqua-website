@@ -12,3 +12,7 @@ docs/resume-session/
 
 # Screenshot segnaposto del manuale: solo per l'anteprima locale
 src/assets/img/guide/*.svg
+
+# Mockup di lavoro e prompt per altre sessioni: solo locali
+docs/mockups/
+docs/prompts/

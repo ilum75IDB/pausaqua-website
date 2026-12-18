@@ -24,6 +24,10 @@
     "guide": {
       "title": "Handleiding van PausAqua: gebruik op iPhone, iPad, Mac en Watch",
       "description": "Zo gebruik je PausAqua: eerste instelling, herinneringen, glazen, Geschiedenis, dagdoel, iCloud, Apple Watch, Mac en widgets, stap voor stap."
+    },
+    "roadmap": {
+      "title": "Roadmap van PausAqua: wat er komt in de komende 24 maanden",
+      "description": "Waar PausAqua naartoe gaat in de 24 maanden na de lancering: de problemen die we willen oplossen en de functies die eraan komen, gratis en met PausAqua Pro."
     }
   },
   "ui": {
@@ -42,7 +46,8 @@
     "privacy": "Privacy",
     "faq": "Vragen",
     "releases": "Nieuw",
-    "guide": "Handleiding"
+    "guide": "Handleiding",
+    "roadmap": "Roadmap"
   },
   "hero": {
     "eyebrow": "Drinkherinnering · iPhone, iPad, Mac en Apple Watch",
@@ -1069,6 +1074,126 @@
         "shots": []
       }
     ]
+  },
+  "roadmap": {
+    "eyebrow": "De roadmap van PausAqua",
+    "title": "Meer drinken, er minder aan denken.",
+    "subtitle": "Zo brengen we PausAqua verder in de 24 maanden na de lancering. We zijn uitgegaan van de echte problemen van wie meer wil drinken, en voor elk ervan komt er een antwoord.",
+    "ctaIdea": "Stel een idee voor",
+    "ideaSubject": "Idee voor PausAqua",
+    "free": "Gratis",
+    "pro": "★ Pro",
+    "idea": "Idee in overweging",
+    "legend": "{free} voor iedereen · {pro} met PausAqua Pro",
+    "solution": "De oplossing",
+    "stagesLabel": "Etappes",
+    "quotes": [
+      "‘",
+      "’"
+    ],
+    "stages": {
+      "launch": {
+        "short": "Lancering",
+        "kicker": "In de App Store",
+        "label": "Bij de lancering",
+        "intro": "PausAqua komt naar de App Store voor iPhone, iPad, Mac en Apple Watch, gratis. Met PausAqua Pro werken je apparaten samen."
+      },
+      "m6": {
+        "short": "6 maanden",
+        "kicker": "Eenvoudiger, elke dag",
+        "label": "Binnen 6 maanden",
+        "intro": "Minder handelingen, een doel op maat en een Geschiedenis die je voortgang laat zien."
+      },
+      "m12": {
+        "short": "12 maanden",
+        "kicker": "Zien hoe het gaat",
+        "label": "Binnen 12 maanden",
+        "intro": "De juiste cijfers om je voortgang te zien, en PausAqua altijd binnen bereik van je stem."
+      },
+      "m24": {
+        "short": "24 maanden",
+        "kicker": "Alles wat je drinkt",
+        "label": "Binnen 24 maanden",
+        "intro": "Niet alleen water: het volledige beeld van wat je drinkt, met je gegevens altijd onder controle."
+      }
+    },
+    "features": {
+      "sync": {
+        "title": "Eén dagboek op al je apparaten",
+        "need": "Ik drink een glas achter de Mac en een met de iPhone: aan het eind van de dag weet ik het totaal niet meer",
+        "solution": "Met iCloud verschijnt elk glas op iPhone, iPad, Mac en Apple Watch. Beantwoord de vraag waar het jou uitkomt, het totaal is altijd één."
+      },
+      "health": {
+        "title": "PausAqua praat met de Gezondheid-app",
+        "need": "Ik gebruik de Gezondheid-app al en wil daar ook het water zien dat ik drink",
+        "solution": "Elk drankje dat je in PausAqua registreert komt in de Gezondheid-app, met de juiste tijd, vanaf elk apparaat. Alleen als jij toestemming geeft."
+      },
+      "history": {
+        "title": "Een Geschiedenis die je in één oogopslag leest",
+        "need": "Na een paar maanden wordt de Geschiedenis een eindeloze lijst",
+        "solution": "Afgelopen maanden worden samengevat in een overzicht dat je met één tik opent; de huidige maand is verdeeld in weken en daarna in dagen."
+      },
+      "streak": {
+        "title": "Je reeks dagen",
+        "need": "De eerste dagen zijn makkelijk, daarna haak je af",
+        "solution": "‘Je haalt je doel al 21 dagen op rij!’ Een klein duwtje om de gewoonte vol te houden. Zonder druk: vind je het niks, zet het dan uit in Instellingen."
+      },
+      "widget": {
+        "title": "‘+ Glas’ direct vanuit de widget",
+        "need": "De app openen alleen om een glas te noteren is lastig",
+        "solution": "Tik op ‘+ Glas’ in de widget op het beginscherm of op het bureaublad van de Mac: het drankje is geregistreerd zonder iets te openen."
+      },
+      "calc": {
+        "title": "‘Bereken het voor mij’",
+        "need": "Is twee liter ook goed voor mij? Ik weet niet waar ik moet beginnen",
+        "solution": "Je geeft gewicht, activiteit en klimaat op: PausAqua stelt een startdoel voor, dat je altijd kunt aanpassen. Het is een suggestie, geen medisch advies."
+      },
+      "focus": {
+        "title": "De Mac respecteert vergaderingen en concentratie",
+        "need": "De herinnering verscheen net toen ik mijn scherm deelde in een vergadering",
+        "solution": "Met Focus wacht de ballon op de Mac tijdens vergaderingen en presentaties. Hij herinnert je aan drinken zodra je klaar bent."
+      },
+      "stats": {
+        "title": "Statistieken per week, maand en jaar",
+        "need": "Ik wil zien of ik echt vooruitga",
+        "solution": "Duidelijke grafieken per week, maand en jaar: dagen met je doel gehaald, daggemiddelde, de tijden waarop je het meest drinkt."
+      },
+      "siri": {
+        "title": "‘Hé Siri, ik heb een glas gedronken’",
+        "need": "Ik heb mijn handen vol, maar dat glas heb ik wel gedronken",
+        "solution": "Registreer het met Siri, met een opdracht of vanuit het bedieningspaneel, op iPhone, iPad en Mac."
+      },
+      "export": {
+        "title": "Alles exporteren met één tik",
+        "need": "Ik wil een volledige kopie van mijn gegevens zonder de maanden één voor één te kiezen",
+        "solution": "Eén knop bewaart je hele dagboek in een CSV-bestand, om te openen in Numbers of Excel of om te bewaren."
+      },
+      "drinks": {
+        "title": "Niet alleen water: koffie, thee, sap",
+        "need": "Overdag drink ik ook thee en koffie: tellen die mee?",
+        "solution": "Registreer de dranken die je echt drinkt. Elke drank telt anders mee in het totaal dan water, met waarden die we samen met de wetenschappelijke bronnen publiceren."
+      },
+      "calories": {
+        "title": "Dranken met calorieën",
+        "need": "Ik wil frisdrank en gezoete sappen in de gaten houden",
+        "solution": "PausAqua telt dranken met calorieën apart, zodat je ziet hoeveel je er in een week drinkt."
+      },
+      "erase": {
+        "title": "Overal verwijderen",
+        "need": "Als ik mijn gegevens wis, wil ik dat ze van alle apparaten verdwijnen",
+        "solution": "‘Verwijder al mijn gegevens’ wist ze van het apparaat, uit iCloud en van je andere gekoppelde apparaten. Altijd gratis: je gegevens zijn van jou."
+      },
+      "import": {
+        "title": "Kom je van een andere app?",
+        "need": "Ik heb jaren aan gegevens in een andere water-app",
+        "solution": "We onderzoeken importeren uit de meest gebruikte apps, zodat je niet bij nul begint."
+      }
+    },
+    "proposeTitle": "Wat mis je nog?",
+    "proposeText": "Deze roadmap vertrekt vanuit de problemen van wie meer wil drinken. Schrijf ons wat je zou willen oplossen: de meest gevraagde ideeën krijgen voorrang.",
+    "proposeButton": "Stuur je idee naar {email}",
+    "fineprint": "De etappes zijn indicatief en tellen vanaf de lancering in de App Store: ze kunnen veranderen op basis van jullie suggesties. PausAqua is een herinnering voor je welzijn, {link}.",
+    "fineprintLink": "geen medisch hulpmiddel"
   },
   "footer": {
     "tagline": "Een herinnering om water te drinken en pauzes te nemen, op iPhone, iPad, Mac en Apple Watch.",

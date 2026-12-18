@@ -24,6 +24,10 @@
     "guide": {
       "title": "Manualul PausAqua: cum se folosește pe iPhone, iPad, Mac și Watch",
       "description": "Cum folosești PausAqua: configurare inițială, mementouri, pahare, Istoric, obiectiv, iCloud, Apple Watch, Mac și widgeturi, pas cu pas."
+    },
+    "roadmap": {
+      "title": "Roadmap PausAqua: ce urmează în următoarele 24 de luni",
+      "description": "Încotro merge PausAqua în cele 24 de luni de la lansare: problemele pe care vrem să le rezolvăm și funcțiile care vin, gratuit și cu PausAqua Pro."
     }
   },
   "ui": {
@@ -42,7 +46,8 @@
     "privacy": "Confidențialitate",
     "faq": "Întrebări",
     "releases": "Noutăți",
-    "guide": "Manual"
+    "guide": "Manual",
+    "roadmap": "Roadmap"
   },
   "hero": {
     "eyebrow": "Memento pentru apă · iPhone, iPad, Mac și Apple Watch",
@@ -1069,6 +1074,126 @@
         "shots": []
       }
     ]
+  },
+  "roadmap": {
+    "eyebrow": "Roadmap-ul PausAqua",
+    "title": "Să bei mai mult, să te gândești mai puțin.",
+    "subtitle": "Iată încotro vom duce PausAqua în cele 24 de luni de la lansare. Am pornit de la problemele reale ale celor care vor să bea mai mult, iar pentru fiecare vine un răspuns.",
+    "ctaIdea": "Propune o idee",
+    "ideaSubject": "Idee pentru PausAqua",
+    "free": "Gratuit",
+    "pro": "★ Pro",
+    "idea": "Idee în evaluare",
+    "legend": "{free} pentru toți · {pro} cu PausAqua Pro",
+    "solution": "Soluția",
+    "stagesLabel": "Etape",
+    "quotes": [
+      "„",
+      "”"
+    ],
+    "stages": {
+      "launch": {
+        "short": "Lansare",
+        "kicker": "În App Store",
+        "label": "La lansare",
+        "intro": "PausAqua ajunge în App Store pentru iPhone, iPad, Mac și Apple Watch, gratuit. Cu PausAqua Pro dispozitivele tale lucrează împreună."
+      },
+      "m6": {
+        "short": "6 luni",
+        "kicker": "Mai simplu, în fiecare zi",
+        "label": "În 6 luni",
+        "intro": "Mai puține gesturi, un obiectiv pe măsura ta și un Istoric care îți arată progresul."
+      },
+      "m12": {
+        "short": "12 luni",
+        "kicker": "Să vezi cum îți merge",
+        "label": "În 12 luni",
+        "intro": "Cifrele potrivite ca să vezi progresul, iar PausAqua mereu la îndemâna vocii tale."
+      },
+      "m24": {
+        "short": "24 de luni",
+        "kicker": "Tot ce bei",
+        "label": "În 24 de luni",
+        "intro": "Nu doar apă: imaginea completă a ceea ce bei, cu datele tale mereu sub control."
+      }
+    },
+    "features": {
+      "sync": {
+        "title": "Un singur jurnal pe toate dispozitivele",
+        "need": "Beau un pahar la Mac și unul cu iPhone-ul: la sfârșitul zilei nu mai știu totalul",
+        "solution": "Cu iCloud fiecare pahar apare pe iPhone, iPad, Mac și Apple Watch. Răspunzi la întrebare unde îți e mai comod, totalul e mereu unul."
+      },
+      "health": {
+        "title": "PausAqua vorbește cu aplicația Sănătate",
+        "need": "Folosesc deja aplicația Sănătate și aș vrea să văd acolo și apa pe care o beau",
+        "solution": "Fiecare băutură înregistrată în PausAqua ajunge în aplicația Sănătate, cu ora corectă, de pe orice dispozitiv. Doar dacă îi permiți."
+      },
+      "history": {
+        "title": "Un Istoric care se citește dintr-o privire",
+        "need": "După câteva luni Istoricul devine o listă foarte lungă",
+        "solution": "Lunile trecute se adună într-un rezumat pe care îl deschizi cu o atingere; luna curentă e împărțită pe săptămâni, apoi pe zile."
+      },
+      "streak": {
+        "title": "Seria ta de zile",
+        "need": "Primele zile sunt ușoare, după aceea renunți",
+        "solution": "„De 21 de zile îți atingi obiectivul!” Un mic imbold ca să păstrezi obiceiul. Fără stres: dacă nu-ți place, o dezactivezi din Configurări."
+      },
+      "widget": {
+        "title": "„+ Pahar” direct din widget",
+        "need": "Să deschid aplicația doar ca să notez un pahar e incomod",
+        "solution": "Atinge „+ Pahar” în widgetul de pe ecranul principal sau de pe desktopul Mac-ului: băutura e înregistrată fără să deschizi nimic."
+      },
+      "calc": {
+        "title": "„Calculează pentru mine”",
+        "need": "Doi litri sunt potriviți și pentru mine? Nu știu de unde să încep",
+        "solution": "Indici greutatea, activitatea și clima: PausAqua îți propune un obiectiv de pornire, pe care îl poți schimba oricând. E o sugestie, nu un sfat medical."
+      },
+      "focus": {
+        "title": "Mac-ul respectă ședințele și concentrarea",
+        "need": "Mementoul a apărut exact când îmi partajam ecranul într-o ședință",
+        "solution": "Cu modul Concentrare, în timpul ședințelor și prezentărilor bula de pe Mac așteaptă. Îți amintește să bei imediat ce ai terminat."
+      },
+      "stats": {
+        "title": "Statistici pe săptămână, lună și an",
+        "need": "Aș vrea să văd dacă mă îmbunătățesc cu adevărat",
+        "solution": "Grafice clare pe săptămână, lună și an: zile cu obiectivul atins, media zilnică, orele la care bei cel mai mult."
+      },
+      "siri": {
+        "title": "„Hei Siri, am băut un pahar”",
+        "need": "Am mâinile ocupate, dar paharul l-am băut",
+        "solution": "Înregistrează cu Siri, cu o scurtătură sau din centrul de control, pe iPhone, iPad și Mac."
+      },
+      "export": {
+        "title": "Exportă totul cu o atingere",
+        "need": "Vreau o copie completă a datelor mele fără să aleg lunile una câte una",
+        "solution": "Un buton salvează tot jurnalul într-un fișier CSV, de deschis cu Numbers sau Excel ori de păstrat."
+      },
+      "drinks": {
+        "title": "Nu doar apă: cafea, ceai, sucuri",
+        "need": "În timpul zilei beau și ceai și cafea: contează?",
+        "solution": "Înregistrează băuturile pe care le bei cu adevărat. Fiecare contează în total altfel decât apa, cu valori pe care le vom publica împreună cu sursele științifice."
+      },
+      "calories": {
+        "title": "Băuturile care au calorii",
+        "need": "Aș vrea să țin sub observație răcoritoarele și sucurile îndulcite",
+        "solution": "PausAqua numără separat băuturile cu calorii, ca să vezi câte bei într-o săptămână."
+      },
+      "erase": {
+        "title": "Șterge peste tot",
+        "need": "Dacă îmi șterg datele, vreau să dispară de pe toate dispozitivele",
+        "solution": "„Șterge toate datele mele” le elimină de pe dispozitiv, din iCloud și de pe celelalte dispozitive conectate. Mereu gratuit: datele tale sunt ale tale."
+      },
+      "import": {
+        "title": "Vii de la altă aplicație?",
+        "need": "Am ani de date într-o altă aplicație pentru apă",
+        "solution": "Evaluăm importul din aplicațiile cele mai folosite, ca să nu o iei de la zero."
+      }
+    },
+    "proposeTitle": "Ce îți lipsește?",
+    "proposeText": "Acest roadmap pornește de la problemele celor care vor să bea mai mult. Scrie-ne ce ai vrea să rezolvi: ideile cele mai cerute au prioritate.",
+    "proposeButton": "Trimite ideea ta la {email}",
+    "fineprint": "Etapele sunt orientative și se numără de la lansarea în App Store: se pot schimba în funcție de sugestiile voastre. PausAqua este un memento pentru starea de bine, {link}.",
+    "fineprintLink": "nu un dispozitiv medical"
   },
   "footer": {
     "tagline": "Un memento să bei apă și să faci pauze, pe iPhone, iPad, Mac și Apple Watch.",

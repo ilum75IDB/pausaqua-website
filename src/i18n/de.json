@@ -24,6 +24,10 @@
     "guide": {
       "title": "PausAqua-Handbuch: so nutzt du es auf iPhone, iPad, Mac und Watch",
       "description": "So nutzt du PausAqua: Ersteinrichtung, Erinnerungen, Gläser, Verlauf, Tagesziel, iCloud, Apple Watch, Mac und Widgets, Schritt für Schritt."
+    },
+    "roadmap": {
+      "title": "PausAqua-Roadmap: was in den nächsten 24 Monaten kommt",
+      "description": "Wohin sich PausAqua in den 24 Monaten nach dem Start entwickelt: die Probleme, die wir lösen wollen, und die neuen Funktionen, gratis und mit PausAqua Pro."
     }
   },
   "ui": {
@@ -42,7 +46,8 @@
     "privacy": "Datenschutz",
     "faq": "Fragen",
     "releases": "Neuigkeiten",
-    "guide": "Handbuch"
+    "guide": "Handbuch",
+    "roadmap": "Roadmap"
   },
   "hero": {
     "eyebrow": "Trink-Erinnerung · iPhone, iPad, Mac und Apple Watch",
@@ -1069,6 +1074,126 @@
         "shots": []
       }
     ]
+  },
+  "roadmap": {
+    "eyebrow": "Die PausAqua-Roadmap",
+    "title": "Mehr trinken, weniger daran denken.",
+    "subtitle": "So entwickeln wir PausAqua in den 24 Monaten nach dem Start weiter. Ausgangspunkt sind die echten Probleme von Menschen, die mehr trinken wollen – und für jedes ist eine Antwort unterwegs.",
+    "ctaIdea": "Idee vorschlagen",
+    "ideaSubject": "Idee für PausAqua",
+    "free": "Gratis",
+    "pro": "★ Pro",
+    "idea": "Idee in Prüfung",
+    "legend": "{free} für alle · {pro} mit PausAqua Pro",
+    "solution": "Die Lösung",
+    "stagesLabel": "Etappen",
+    "quotes": [
+      "„",
+      "“"
+    ],
+    "stages": {
+      "launch": {
+        "short": "Start",
+        "kicker": "Im App Store",
+        "label": "Zum Start",
+        "intro": "PausAqua kommt in den App Store für iPhone, iPad, Mac und Apple Watch, gratis. Mit PausAqua Pro arbeiten deine Geräte zusammen."
+      },
+      "m6": {
+        "short": "6 Monate",
+        "kicker": "Einfacher, jeden Tag",
+        "label": "In 6 Monaten",
+        "intro": "Weniger Handgriffe, ein Ziel, das zu dir passt, und ein Verlauf, der deine Fortschritte zeigt."
+      },
+      "m12": {
+        "short": "12 Monate",
+        "kicker": "Sehen, wie es läuft",
+        "label": "In 12 Monaten",
+        "intro": "Die richtigen Zahlen, um Fortschritte zu sehen – und PausAqua immer per Sprache erreichbar."
+      },
+      "m24": {
+        "short": "24 Monate",
+        "kicker": "Alles, was du trinkst",
+        "label": "In 24 Monaten",
+        "intro": "Nicht nur Wasser: das ganze Bild deiner Getränke, mit deinen Daten immer unter deiner Kontrolle."
+      }
+    },
+    "features": {
+      "sync": {
+        "title": "Ein Tagebuch auf all deinen Geräten",
+        "need": "Ich trinke ein Glas am Mac und eins mit dem iPhone: am Ende des Tages kenne ich die Summe nicht mehr",
+        "solution": "Mit iCloud erscheint jedes Glas auf iPhone, iPad, Mac und Apple Watch. Beantworte die Frage, wo es dir passt – die Summe ist immer eine."
+      },
+      "health": {
+        "title": "PausAqua spricht mit Apple Health",
+        "need": "Ich nutze schon Apple Health und möchte dort auch mein Wasser sehen",
+        "solution": "Jedes in PausAqua erfasste Getränk landet in Apple Health, mit der richtigen Uhrzeit, von jedem Gerät. Nur wenn du es erlaubst."
+      },
+      "history": {
+        "title": "Ein Verlauf, der sich auf einen Blick lesen lässt",
+        "need": "Nach ein paar Monaten wird der Verlauf zu einer endlosen Liste",
+        "solution": "Vergangene Monate werden zu einer Übersicht zusammengefasst, die du mit einem Tippen öffnest; der laufende Monat ist in Wochen und dann in Tage gegliedert."
+      },
+      "streak": {
+        "title": "Deine Serie von Tagen",
+        "need": "Die ersten Tage sind leicht, danach gibt man auf",
+        "solution": "„Seit 21 Tagen erreichst du dein Ziel!“ Ein kleiner Schubs, um dranzubleiben. Ohne Druck: Wenn du es nicht magst, schaltest du es in den Einstellungen aus."
+      },
+      "widget": {
+        "title": "„+ Glas“ direkt im Widget",
+        "need": "Die App nur zu öffnen, um ein Glas einzutragen, ist lästig",
+        "solution": "Tippe im Widget auf dem Home-Bildschirm oder dem Mac-Schreibtisch auf „+ Glas“: Das Getränk ist erfasst, ohne etwas zu öffnen."
+      },
+      "calc": {
+        "title": "„Für mich berechnen“",
+        "need": "Sind zwei Liter auch für mich richtig? Ich weiß nicht, wo ich anfangen soll",
+        "solution": "Du gibst Gewicht, Aktivität und Klima an: PausAqua schlägt dir ein Startziel vor, das du jederzeit ändern kannst. Es ist ein Vorschlag, kein medizinischer Rat."
+      },
+      "focus": {
+        "title": "Der Mac respektiert Meetings und Konzentration",
+        "need": "Die Erinnerung kam genau, als ich im Meeting meinen Bildschirm geteilt habe",
+        "solution": "Mit Fokus wartet die Sprechblase auf dem Mac während Meetings und Präsentationen. Sie erinnert dich ans Trinken, sobald du fertig bist."
+      },
+      "stats": {
+        "title": "Statistiken für Woche, Monat und Jahr",
+        "need": "Ich möchte sehen, ob ich mich wirklich verbessere",
+        "solution": "Klare Diagramme nach Woche, Monat und Jahr: Tage mit erreichtem Ziel, Tagesdurchschnitt, die Uhrzeiten, zu denen du am meisten trinkst."
+      },
+      "siri": {
+        "title": "„Hey Siri, ich habe ein Glas getrunken“",
+        "need": "Ich habe die Hände voll, aber das Glas habe ich getrunken",
+        "solution": "Erfasse es mit Siri, mit einem Kurzbefehl oder im Kontrollzentrum, auf iPhone, iPad und Mac."
+      },
+      "export": {
+        "title": "Alles mit einem Tippen exportieren",
+        "need": "Ich möchte eine vollständige Kopie meiner Daten, ohne die Monate einzeln auszuwählen",
+        "solution": "Eine Taste speichert das ganze Tagebuch als CSV-Datei, zum Öffnen in Numbers oder Excel oder zum Aufbewahren."
+      },
+      "drinks": {
+        "title": "Nicht nur Wasser: Kaffee, Tee, Saft",
+        "need": "Tagsüber trinke ich auch Tee und Kaffee: zählen die?",
+        "solution": "Erfasse die Getränke, die du wirklich trinkst. Jedes zählt anders als Wasser zur Summe, mit Werten, die wir zusammen mit den wissenschaftlichen Quellen veröffentlichen."
+      },
+      "calories": {
+        "title": "Getränke mit Kalorien",
+        "need": "Ich möchte Limonaden und gezuckerte Säfte im Blick behalten",
+        "solution": "PausAqua zählt Getränke mit Kalorien getrennt, damit du siehst, wie viele du in einer Woche trinkst."
+      },
+      "erase": {
+        "title": "Überall löschen",
+        "need": "Wenn ich meine Daten lösche, sollen sie von allen Geräten verschwinden",
+        "solution": "„Alle meine Daten löschen“ entfernt sie vom Gerät, aus iCloud und von den anderen verbundenen Geräten. Immer gratis: Deine Daten gehören dir."
+      },
+      "import": {
+        "title": "Du kommst von einer anderen App?",
+        "need": "Ich habe jahrelange Daten in einer anderen Trink-App",
+        "solution": "Wir prüfen den Import aus den verbreitetsten Apps, damit du nicht bei null anfängst."
+      }
+    },
+    "proposeTitle": "Was fehlt dir?",
+    "proposeText": "Diese Roadmap geht von den Problemen der Menschen aus, die mehr trinken wollen. Schreib uns, was du lösen möchtest: Die meistgewünschten Ideen haben Vorrang.",
+    "proposeButton": "Schick deine Idee an {email}",
+    "fineprint": "Die Etappen sind Richtwerte und zählen ab dem Start im App Store: Sie können sich nach euren Vorschlägen ändern. PausAqua ist eine Erinnerung für das Wohlbefinden, {link}.",
+    "fineprintLink": "kein Medizinprodukt"
   },
   "footer": {
     "tagline": "Eine Erinnerung, Wasser zu trinken und Pausen zu machen, auf iPhone, iPad, Mac und Apple Watch.",
