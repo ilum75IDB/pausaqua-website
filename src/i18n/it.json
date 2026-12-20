@@ -219,12 +219,14 @@
     "paragraphs": [
       "Il diario delle bevute e le impostazioni restano sul tuo dispositivo. PausAqua non chiede un account, non raccoglie dati personali, non mostra pubblicità e non usa sistemi di tracciamento.",
       "Se attivi la sincronizzazione, i dati viaggiano nel tuo iCloud privato, a cui lo sviluppatore non ha accesso. L'Apple Watch li riceve direttamente dal tuo iPhone.",
+      "Apple Salute: se attivi «Salva le bevute in Salute» (funzione di PausAqua Pro), l'iPhone scrive nella voce Acqua di Salute la quantità e l'orario di ogni bevuta. PausAqua chiede solo il permesso di scrittura e non legge altri dati di Salute. Questi dati restano nell'app Salute e nel tuo account Apple, gestiti da Apple: lo sviluppatore non vi ha accesso e non li usa per pubblicità o altri scopi. Puoi togliere il permesso quando vuoi in Impostazioni → Privacy e sicurezza → Salute.",
+      "Acquisti: PausAqua Pro si compra con il tuo Apple Account tramite l'App Store, che gestisce il pagamento. Lo sviluppatore non riceve i tuoi dati di pagamento né il tuo nome; l'app controlla l'acquisto solo sul dispositivo, con le informazioni che le dà Apple. Gli acquisti seguono il <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">Contratto di licenza standard di Apple per le app (EULA)</a>.",
       "Le esportazioni CSV le crei tu e restano dove decidi di salvarle.",
       "Se scrivi al supporto, il tuo indirizzo email e il tuo messaggio servono solo per risponderti e li leggono soltanto le persone che se ne occupano.",
       "Questo sito non usa cookie, non carica risorse da altri siti e non contiene strumenti di analisi. Il servizio che lo ospita può registrare dati tecnici delle visite, come l'indirizzo IP, per motivi di sicurezza."
     ],
     "contact": "Per domande sulla privacy scrivi a",
-    "updated": "Ultimo aggiornamento: 7 dicembre 2026"
+    "updated": "Ultimo aggiornamento: 20 dicembre 2026"
   },
   "disclaimer": {
     "title": "PausAqua non è un dispositivo medico",
@@ -251,7 +253,7 @@
       },
       {
         "q": "I miei dati vengono condivisi con qualcuno?",
-        "a": "Restano sui tuoi dispositivi e, se lo scegli, nel tuo iCloud privato. Nessun account, nessuna pubblicità, nessun tracciamento."
+        "a": "Restano sui tuoi dispositivi e, se lo scegli, nel tuo iCloud privato e in Apple Salute. Nessun account, nessuna pubblicità, nessun tracciamento."
       },
       {
         "q": "Posso scegliere quando ricevere gli avvisi?",
@@ -260,6 +262,18 @@
       {
         "q": "Cosa succede se non rispondo?",
         "a": "L'app ripete la domanda dopo un minuto; dopo alcuni «Non ancora», o se non rispondi, passa all'avviso successivo. Il promemoria saltato o senza risposta non finisce nel diario: lo conta lo Storico del dispositivo che l'ha mostrato. Se poi rispondi «Sì», la bevuta viene registrata all'ora della domanda."
+      },
+      {
+        "q": "PausAqua è gratis?",
+        "a": "Sì. Promemoria, domanda «Hai bevuto?», notifiche su iPhone, iPad, Mac e Apple Watch, diario del mese in corso, importazione CSV e widget «Goccia» sono gratis, senza pubblicità e senza scadenza. PausAqua Pro aggiunge tutto lo storico, misure illimitate, esportazione CSV, Apple Salute, sincronizzazione iCloud, l'app per Apple Watch con le complicazioni e tutti i widget."
+      },
+      {
+        "q": "PausAqua scrive in Apple Salute?",
+        "a": "Sì, con PausAqua Pro e solo se lo attivi: l'iPhone scrive ogni bevuta nella voce Acqua di Salute, con il suo orario, anche quelle registrate su iPad, Mac e Apple Watch. PausAqua non legge altri dati di Salute."
+      },
+      {
+        "q": "Quali condizioni valgono per gli acquisti?",
+        "a": "Gli acquisti di PausAqua Pro seguono il <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">Contratto di licenza standard di Apple per le app (EULA)</a> e le condizioni dell'App Store. Per rimborsi e pagamenti il riferimento è Apple."
       },
       {
         "q": "Come posso chiedere aiuto?",
