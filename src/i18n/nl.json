@@ -942,6 +942,35 @@
         ]
       },
       {
+        "title": "iPad",
+        "intro": "Vandaag en Geschiedenis op één scherm, liggend en staand.",
+        "sections": [
+          {
+            "title": "Vandaag en Geschiedenis samen",
+            "text": [
+              "Op de iPad staan Vandaag en Geschiedenis op hetzelfde scherm, zonder scrollen.",
+              "Liggend staat Vandaag in de linkerkolom met de Geschiedenis ernaast: maandoverzicht, kalender, de laatste 7 dagen en het logboek van de dag die je kiest. Staand staat Vandaag bovenaan en de Geschiedenis eronder.",
+              "Passen de drankjes van een dag niet in het vak, tik dan op ‘Alles tonen’: ze openen allemaal in een apart blad."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Instellingen en vensters",
+            "text": [
+              "⚙︎ rechtsboven opent de Instellingen.",
+              "Met apps naast elkaar of in vensters volgt de indeling de vorm van het venster. In een smal venster gebruikt PausAqua de tabbladen, zoals op de iPhone."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Liggend: Vandaag links, Geschiedenis rechts",
+          "Staand: Vandaag boven, Geschiedenis eronder"
+        ]
+      },
+      {
         "title": "PausAqua op de Mac",
         "intro": "Een druppel in de menubalk, altijd één klik weg.",
         "sections": [
@@ -1073,9 +1102,75 @@
         ]
       },
       {
-        "title": "Hulp nodig?",
-        "intro": "Veelgestelde vragen, nieuws en support.",
+        "title": "Talen",
+        "intro": "10 talen: kies er een in de app of volg de taal van je apparaat.",
         "sections": [
+          {
+            "title": "De 10 talen",
+            "text": [
+              "PausAqua is er in het Italiaans, Engels (VS en VK), Spaans, Duits, Frans, Portugees (Portugal en Brazilië), Roemeens en Nederlands.",
+              "Kies in Instellingen → Weergave → Taal een taal of ‘Automatisch’: PausAqua gebruikt dan de taal van je apparaat als die in de lijst staat, anders Engels."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Wanneer die verandert",
+            "text": [
+              "De taal verandert meteen, zonder herstart. Sommige systeemteksten wisselen pas als je de app opnieuw opent.",
+              "De gekozen taal geldt ook voor de widgets en de Apple Watch, die hem van de iPhone krijgt. De widgetgalerie toont het systeem daarentegen in de taal van je apparaat."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Instellingen → Weergave: taal, thema en eenheden",
+          "Engels gekozen: het tabblad Weergave verandert meteen, zonder herstart",
+          "Het scherm Vandaag in het Engels"
+        ]
+      },
+      {
+        "title": "Als iets niet werkt",
+        "intro": "Meldingen, widgets, synchronisatie en support.",
+        "sections": [
+          {
+            "title": "Er komen geen meldingen",
+            "text": [],
+            "steps": [
+              "Controleer de toestemming: op iPhone en iPad Instellingen → Meldingen → PausAqua, op de Mac Systeeminstellingen → Meldingen → PausAqua.",
+              "Kijk of PausAqua niet gepauzeerd is en of ‘Herinneringen aan’ aanstaat in Instellingen → Algemeen.",
+              "Controleer het tijdvak en de actieve dagen in Instellingen → Meldingen.",
+              "Een focus kan meldingen tegenhouden: sta PausAqua toe of zet de focus uit.",
+              "Probeer ‘Stuur testmelding’ in Instellingen → Algemeen."
+            ],
+            "after": []
+          },
+          {
+            "title": "Een widget of complicatie werkt zich niet bij",
+            "text": [
+              "Het systeem bepaalt wanneer widgets opnieuw worden getekend. Met een vergrendelde iPhone kan een drankje dat op een ander apparaat is geregistreerd pas in widgets en complicaties verschijnen als je de app opent.",
+              "Blijft een widget na een app-update hangen, verwijder hem dan en voeg hem opnieuw toe. Hetzelfde geldt voor de complicatie op de wijzerplaat van de Apple Watch."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Een apparaat krijgt de drankjes niet",
+            "text": [
+              "Controleer of ‘Synchroniseer met iCloud’ op alle apparaten aanstaat en of ze hetzelfde Apple Account gebruiken. In Instellingen → Algemeen toont ‘Synchronisatiediagnose’ de laatst ontvangen updates."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Ik vind de app niet op de Mac",
+            "text": [
+              "PausAqua zit in de menubalk rechtsboven (de druppel met de milliliters van vandaag), niet in het Dock. Is de menubalk vol, dan kan de inkeping van het scherm het symbool verbergen."
+            ],
+            "steps": [],
+            "after": []
+          },
           {
             "title": "Waar je antwoorden vindt",
             "text": [
