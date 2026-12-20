@@ -1,6 +1,6 @@
 [
   {
-    "id": "primi-passi",
+    "id": "getting-started",
     "icon": "🚀",
     "sections": [
       "PDMW",
@@ -119,7 +119,7 @@
     ]
   },
   {
-    "id": "promemoria",
+    "id": "reminders",
     "icon": "⏰",
     "sections": [
       "PDMW",
@@ -167,7 +167,7 @@
     ]
   },
   {
-    "id": "bicchieri",
+    "id": "glasses",
     "icon": "🥛",
     "sections": [
       "PDM",
@@ -221,7 +221,7 @@
     ]
   },
   {
-    "id": "oggi-storico",
+    "id": "today-history",
     "icon": "📅",
     "sections": [
       "PDM",
@@ -276,7 +276,7 @@
     ]
   },
   {
-    "id": "obiettivo",
+    "id": "goal",
     "icon": "🎯",
     "sections": [
       "PDM",
@@ -354,7 +354,7 @@
     ]
   },
   {
-    "id": "esporta",
+    "id": "export-import",
     "icon": "📤",
     "sections": [
       "PDM",
@@ -489,7 +489,7 @@
     ]
   },
   {
-    "id": "watch",
+    "id": "apple-watch",
     "icon": "⌚️",
     "sections": [
       "W",
@@ -531,6 +531,24 @@
     ]
   },
   {
+    "id": "ipad",
+    "icon": "📱",
+    "sections": [
+      "D",
+      "D"
+    ],
+    "shots": [
+      {
+        "device": "D",
+        "name": "ipad-oggi-storico"
+      },
+      {
+        "device": "D",
+        "name": "ipad-oggi-storico-verticale"
+      }
+    ]
+  },
+  {
     "id": "mac",
     "icon": "💻",
     "sections": [
@@ -557,7 +575,7 @@
     ]
   },
   {
-    "id": "widget",
+    "id": "widgets",
     "icon": "🧩",
     "sections": [
       "PDM",
@@ -651,7 +669,7 @@
     ]
   },
   {
-    "id": "impostazioni",
+    "id": "settings",
     "icon": "⚙️",
     "sections": [
       "PDMW",
@@ -742,9 +760,35 @@
     ]
   },
   {
-    "id": "aiuto",
+    "id": "languages",
+    "icon": "🌍",
+    "sections": [
+      "PDMW",
+      "PDMW"
+    ],
+    "shots": [
+      {
+        "device": "P",
+        "name": "iphone-aspetto"
+      },
+      {
+        "device": "P",
+        "name": "iphone-lingua-inglese"
+      },
+      {
+        "device": "P",
+        "name": "iphone-lingua-inglese-oggi"
+      }
+    ]
+  },
+  {
+    "id": "troubleshooting",
     "icon": "🛟",
     "sections": [
+      "PDMW",
+      "PDMW",
+      "PDM",
+      "M",
       "PDMW"
     ],
     "shots": []

@@ -942,6 +942,35 @@
         ]
       },
       {
+        "title": "iPad",
+        "intro": "Heute und Verlauf auf einem Bildschirm, quer und hochkant.",
+        "sections": [
+          {
+            "title": "Heute und Verlauf zusammen",
+            "text": [
+              "Auf dem iPad stehen Heute und Verlauf auf demselben Bildschirm, ohne Scrollen.",
+              "Im Querformat ist Heute in der linken Spalte und daneben der Verlauf: Monatsübersicht, Kalender, die letzten 7 Tage und das Protokoll des gewählten Tages. Im Hochformat ist Heute oben und der Verlauf darunter.",
+              "Passen die Getränke eines Tages nicht in den Bereich, tippe auf „Alle anzeigen“: Sie öffnen sich alle in einem eigenen Blatt."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Einstellungen und Fenster",
+            "text": [
+              "⚙︎ oben rechts öffnet die Einstellungen.",
+              "Mit Apps nebeneinander oder in Fenstern folgt die Anordnung der Form des Fensters. In einem schmalen Fenster nutzt PausAqua die Tabs wie auf dem iPhone."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Querformat: Heute links, Verlauf rechts",
+          "Hochformat: Heute oben, Verlauf darunter"
+        ]
+      },
+      {
         "title": "PausAqua auf dem Mac",
         "intro": "Ein Tropfen in der Menüleiste, immer nur einen Klick entfernt.",
         "sections": [
@@ -1073,9 +1102,75 @@
         ]
       },
       {
-        "title": "Brauchst du Hilfe?",
-        "intro": "Häufige Fragen, Neuigkeiten und Support.",
+        "title": "Sprachen",
+        "intro": "10 Sprachen: in der App wählen oder die des Geräts nutzen.",
         "sections": [
+          {
+            "title": "Die 10 Sprachen",
+            "text": [
+              "PausAqua gibt es auf Italienisch, Englisch (USA und Großbritannien), Spanisch, Deutsch, Französisch, Portugiesisch (Portugal und Brasilien), Rumänisch und Niederländisch.",
+              "Unter Einstellungen → Darstellung → Sprache wählst du eine Sprache oder „Automatisch“: Dann nutzt PausAqua die Sprache des Geräts, falls sie dabei ist, sonst Englisch."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Wann sie wechselt",
+            "text": [
+              "Die Sprache wechselt sofort, ohne Neustart. Einige Systemtexte wechseln erst beim nächsten App-Start.",
+              "Die gewählte Sprache gilt auch für die Widgets und die Apple Watch, die sie vom iPhone bekommt. Die Widget-Galerie zeigt dagegen das System, in der Sprache des Geräts."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Einstellungen → Darstellung: Sprache, Design und Maßeinheit",
+          "Englisch gewählt: Der Tab Darstellung wechselt sofort, ohne Neustart",
+          "Der Bildschirm Heute auf Englisch"
+        ]
+      },
+      {
+        "title": "Wenn etwas nicht klappt",
+        "intro": "Mitteilungen, Widgets, Synchronisierung und Support.",
+        "sections": [
+          {
+            "title": "Es kommen keine Mitteilungen",
+            "text": [],
+            "steps": [
+              "Prüfe die Erlaubnis: auf iPhone und iPad Einstellungen → Mitteilungen → PausAqua, auf dem Mac Systemeinstellungen → Mitteilungen → PausAqua.",
+              "Achte darauf, dass PausAqua nicht pausiert ist und „Erinnerungen aktiv“ unter Einstellungen → Allgemein eingeschaltet ist.",
+              "Prüfe Zeitfenster und aktive Tage unter Einstellungen → Mitteilungen.",
+              "Ein Fokus kann Mitteilungen zurückhalten: Erlaube PausAqua oder schalte den Fokus aus.",
+              "Probiere „Testmitteilung senden“ unter Einstellungen → Allgemein."
+            ],
+            "after": []
+          },
+          {
+            "title": "Ein Widget oder eine Komplikation aktualisiert sich nicht",
+            "text": [
+              "Wann Widgets neu gezeichnet werden, entscheidet das System. Bei gesperrtem iPhone kann ein auf einem anderen Gerät erfasstes Getränk erst in Widgets und Komplikationen erscheinen, wenn du die App öffnest.",
+              "Bleibt ein Widget nach einem App-Update stehen, entferne es und füge es neu hinzu. Dasselbe gilt für die Komplikation auf dem Zifferblatt der Apple Watch."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Ein Gerät bekommt keine Getränke",
+            "text": [
+              "Prüfe, ob „Mit iCloud synchronisieren“ auf allen Geräten eingeschaltet ist und alle denselben Apple Account nutzen. Unter Einstellungen → Allgemein zeigt „Synchronisierungsdiagnose“ die zuletzt empfangenen Änderungen."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Ich finde die App auf dem Mac nicht",
+            "text": [
+              "PausAqua sitzt in der Menüleiste oben rechts (der Tropfen mit den Millilitern von heute), nicht im Dock. Ist die Menüleiste voll, kann die Kerbe des Bildschirms das Symbol verdecken."
+            ],
+            "steps": [],
+            "after": []
+          },
           {
             "title": "Wo du Antworten findest",
             "text": [

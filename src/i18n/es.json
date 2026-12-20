@@ -942,6 +942,35 @@
         ]
       },
       {
+        "title": "iPad",
+        "intro": "Hoy e Historial en la misma pantalla, en horizontal y en vertical.",
+        "sections": [
+          {
+            "title": "Hoy e Historial juntos",
+            "text": [
+              "En el iPad, Hoy e Historial están en la misma pantalla, sin desplazarte.",
+              "En horizontal, Hoy ocupa la columna de la izquierda y a su lado está el Historial: resumen del mes, calendario, últimos 7 días y registro del día que elijas. En vertical, Hoy está arriba y el Historial debajo.",
+              "Si las bebidas de un día no caben en el recuadro, toca «Mostrar todas» para verlas todas en una hoja."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Ajustes y ventanas",
+            "text": [
+              "⚙︎ arriba a la derecha abre los Ajustes.",
+              "Con apps en paralelo o en ventanas, la disposición sigue la forma de la ventana. En una ventana estrecha, PausAqua usa las pestañas, como en el iPhone."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "En horizontal: Hoy a la izquierda, Historial a la derecha",
+          "En vertical: Hoy arriba, Historial debajo"
+        ]
+      },
+      {
         "title": "PausAqua en el Mac",
         "intro": "Una gota en la barra de menús, siempre a un clic.",
         "sections": [
@@ -1073,9 +1102,75 @@
         ]
       },
       {
-        "title": "¿Necesitas ayuda?",
-        "intro": "Preguntas frecuentes, novedades y soporte.",
+        "title": "Idiomas",
+        "intro": "10 idiomas: elige uno en la app o deja el del dispositivo.",
         "sections": [
+          {
+            "title": "Los 10 idiomas",
+            "text": [
+              "PausAqua está en italiano, inglés (Estados Unidos y Reino Unido), español, alemán, francés, portugués (Portugal y Brasil), rumano y neerlandés.",
+              "En Ajustes → Aspecto → Idioma elige un idioma o «Automático»: PausAqua usa el idioma del dispositivo si está entre estos; si no, el inglés."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Cuándo cambia",
+            "text": [
+              "El idioma cambia al momento, sin reiniciar. Algunos textos del sistema cambian la próxima vez que abras la app.",
+              "El idioma elegido vale también para los widgets y para el Apple Watch, que lo recibe del iPhone. La galería de widgets, en cambio, la muestra el sistema en el idioma del dispositivo."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Ajustes → Aspecto: idioma, tema y unidad de medida",
+          "Inglés elegido: la pestaña Aspecto cambia al momento, sin reiniciar",
+          "La pantalla Hoy en inglés"
+        ]
+      },
+      {
+        "title": "Si algo no funciona",
+        "intro": "Notificaciones, widgets, sincronización y soporte.",
+        "sections": [
+          {
+            "title": "No llegan las notificaciones",
+            "text": [],
+            "steps": [
+              "Revisa el permiso: en iPhone y iPad, Ajustes → Notificaciones → PausAqua; en el Mac, Ajustes del Sistema → Notificaciones → PausAqua.",
+              "Comprueba que PausAqua no esté en pausa y que «Recordatorios activos» esté activado en Ajustes → General.",
+              "Revisa la franja horaria y los días activos en Ajustes → Notificaciones.",
+              "Un modo de Concentración puede retener las notificaciones: permite PausAqua o desactiva el modo.",
+              "Prueba con «Enviar notificación de prueba» en Ajustes → General."
+            ],
+            "after": []
+          },
+          {
+            "title": "Un widget o una complicación no se actualizan",
+            "text": [
+              "Es el sistema quien decide cuándo redibujar los widgets. Con el iPhone bloqueado, una bebida registrada en otro dispositivo puede aparecer en widgets y complicaciones solo cuando abres la app.",
+              "Si tras una actualización de la app un widget se queda parado, quítalo y vuelve a añadirlo. Lo mismo vale para la complicación en la esfera del Apple Watch."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Un dispositivo no recibe las bebidas",
+            "text": [
+              "Comprueba que «Sincronizar con iCloud» esté activado en todos los dispositivos y que usen la misma Cuenta de Apple. En Ajustes → General, «Diagnóstico de sincronización» muestra las últimas actualizaciones recibidas."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "No encuentro la app en el Mac",
+            "text": [
+              "PausAqua vive en la barra de menús, arriba a la derecha (la gota con los mililitros de hoy), no en el Dock. Si la barra está llena, el icono puede quedar oculto tras la muesca de la pantalla."
+            ],
+            "steps": [],
+            "after": []
+          },
           {
             "title": "Dónde encontrar respuestas",
             "text": [

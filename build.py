@@ -214,6 +214,14 @@ def render_page(lang, t, langs, page="home"):
         graph.append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": plain(i["q"]),
              "acceptedAnswer": {"@type": "Answer", "text": plain(i["a"])}} for i in t["faq"]["items"]]})
+    if page == "guide":
+        graph.append({"@type": "TechArticle", "headline": t["guide"]["title"], "description": description,
+                      "url": url, "inLanguage": lang["htmlLang"],
+                      "about": {"@type": "SoftwareApplication", "name": CONFIG["appName"],
+                                "operatingSystem": "iOS 17, iPadOS 17, macOS 15, watchOS 10"},
+                      "author": {"@type": "Person", "name": CONFIG["creator"]}, "publisher": OWNER_LD,
+                      "hasPart": [{"@type": "WebPageElement", "name": ch["title"], "url": f"{url}#{m['id']}"}
+                                  for m, ch in zip(GUIDE, t["guide"]["chapters"])]})
     ld = {"@context": "https://schema.org", "@graph": graph}
 
     def lang_label(l):
@@ -554,6 +562,9 @@ GUIDE_JS = """<script>
     ev.preventDefault(); var d=document.querySelector(t.getAttribute('href')); if(!d) return;
     if(!d.open) d.open=true; else go(d); history.replaceState(null,'',t.getAttribute('href'));
   }); });
+  /* Ancore italiane della prima versione: portano alle ancore stabili in inglese (usate dall'app, issue #2). */
+  var OLD={'primi-passi':'getting-started','promemoria':'reminders','bicchieri':'glasses','oggi-storico':'today-history','obiettivo':'goal','esporta':'export-import','watch':'apple-watch','widget':'widgets','impostazioni':'settings','aiuto':'troubleshooting'};
+  var k=location.hash.slice(1); if(OLD[k]) history.replaceState(null,'','#'+OLD[k]);
   var h=location.hash&&document.getElementById(location.hash.slice(1));
   if(h&&h.classList.contains('chb')){ all.forEach(function(o){ o.open=(o===h); }); setTimeout(function(){ go(h); },60); }
 })();
@@ -931,6 +942,17 @@ def main():
     rm_missing += [s["id"] for s in ROADMAP["stages"] if s["id"] not in ref["roadmap"]["stages"]]
     if rm_missing:
         raise SystemExit(f"Roadmap senza testi in it.json: {rm_missing}")
+    # Manuale: le ancore sono stabili (l'app ci punta, issue #2) e i testi devono corrispondere a guide.json.
+    ids = [m["id"] for m in GUIDE]
+    if len(set(ids)) != len(ids) or not all(re.fullmatch(r"[a-z][a-z-]*", i) for i in ids):
+        raise SystemExit(f"Ancore del Manuale doppie o non valide: {ids}")
+    chs = ref["guide"]["chapters"]
+    bad = [] if len(chs) == len(GUIDE) else [f"{len(chs)} capitoli in it.json, {len(GUIDE)} in guide.json"]
+    for m, ch in zip(GUIDE, chs):
+        if len(m["sections"]) != len(ch["sections"]) or len(m["shots"]) != len(ch["shots"]):
+            bad.append(m["id"])
+    if bad:
+        raise SystemExit(f"Manuale: guide.json e it.json non corrispondono: {bad}")
     missing = [r["version"] for r in RELEASES if r["version"] not in ref["releases"]["items"]]
     if missing:
         raise SystemExit(f"Versioni senza testi in it.json: {missing}")

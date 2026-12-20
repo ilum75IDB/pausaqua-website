@@ -942,6 +942,35 @@
         ]
       },
       {
+        "title": "iPad",
+        "intro": "Azi și Istoric pe același ecran, orizontal și vertical.",
+        "sections": [
+          {
+            "title": "Azi și Istoric împreună",
+            "text": [
+              "Pe iPad, Azi și Istoric stau pe același ecran, fără derulare.",
+              "Orizontal, Azi este în coloana din stânga, iar alături e Istoricul: rezumatul lunii, calendarul, ultimele 7 zile și jurnalul zilei alese. Vertical, Azi este sus și Istoricul dedesubt.",
+              "Dacă băuturile unei zile nu încap în chenar, atinge „Afișează tot”: se deschid toate într-o foaie."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Configurări și ferestre",
+            "text": [
+              "⚙︎ din dreapta sus deschide Configurările.",
+              "Cu aplicații alăturate sau în ferestre, aranjarea urmează forma ferestrei. Într-o fereastră îngustă, PausAqua folosește filele, ca pe iPhone."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Orizontal: Azi în stânga, Istoric în dreapta",
+          "Vertical: Azi sus, Istoric dedesubt"
+        ]
+      },
+      {
         "title": "PausAqua pe Mac",
         "intro": "O picătură în bara de meniu, mereu la un clic distanță.",
         "sections": [
@@ -1073,9 +1102,75 @@
         ]
       },
       {
-        "title": "Ai nevoie de ajutor?",
-        "intro": "Întrebări frecvente, noutăți și asistență.",
+        "title": "Limbi",
+        "intro": "10 limbi: alegi una în aplicație sau o păstrezi pe cea a dispozitivului.",
         "sections": [
+          {
+            "title": "Cele 10 limbi",
+            "text": [
+              "PausAqua este disponibilă în italiană, engleză (SUA și Regatul Unit), spaniolă, germană, franceză, portugheză (Portugalia și Brazilia), română și neerlandeză.",
+              "În Configurări → Aspect → Limbă alegi o limbă sau „Automată”: PausAqua folosește limba dispozitivului, dacă este printre acestea, altfel engleza."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Când se schimbă",
+            "text": [
+              "Limba se schimbă imediat, fără repornire. Unele texte ale sistemului se schimbă la următoarea pornire a aplicației.",
+              "Limba aleasă se aplică și widgeturilor și Apple Watch, care o primește de la iPhone. Galeria de widgeturi, în schimb, o afișează sistemul, în limba dispozitivului."
+            ],
+            "steps": [],
+            "after": []
+          }
+        ],
+        "shots": [
+          "Configurări → Aspect: limbă, temă și unitate de măsură",
+          "Engleza aleasă: fila Aspect se schimbă imediat, fără repornire",
+          "Ecranul Azi în engleză"
+        ]
+      },
+      {
+        "title": "Dacă ceva nu merge",
+        "intro": "Notificări, widgeturi, sincronizare și asistență.",
+        "sections": [
+          {
+            "title": "Nu sosesc notificările",
+            "text": [],
+            "steps": [
+              "Verifică permisiunea: pe iPhone și iPad, Configurări → Notificări → PausAqua; pe Mac, Configurări sistem → Notificări → PausAqua.",
+              "Asigură-te că PausAqua nu este pe pauză și că „Mementouri active” este pornit în Configurări → Generale.",
+              "Verifică intervalul orar și zilele active în Configurări → Notificări.",
+              "Un mod Concentrare poate reține notificările: permite PausAqua sau oprește modul.",
+              "Încearcă „Trimite o notificare de test” în Configurări → Generale."
+            ],
+            "after": []
+          },
+          {
+            "title": "Un widget sau o complicație nu se actualizează",
+            "text": [
+              "Sistemul decide când redesenează widgeturile. Cu iPhone-ul blocat, o băutură înregistrată pe alt dispozitiv poate apărea în widgeturi și complicații abia când deschizi aplicația.",
+              "Dacă după o actualizare a aplicației un widget rămâne blocat, elimină-l și adaugă-l din nou. La fel pentru complicația de pe cadranul Apple Watch."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Un dispozitiv nu primește băuturile",
+            "text": [
+              "Verifică dacă „Sincronizează cu iCloud” este pornit pe toate dispozitivele și dacă folosesc același cont Apple. În Configurări → Generale, „Diagnosticarea sincronizării” arată ultimele actualizări primite."
+            ],
+            "steps": [],
+            "after": []
+          },
+          {
+            "title": "Nu găsesc aplicația pe Mac",
+            "text": [
+              "PausAqua stă în bara de meniu, în dreapta sus (picătura cu mililitrii de azi), nu în Dock. Dacă bara este plină, pictograma poate rămâne ascunsă în spatele decupajului ecranului."
+            ],
+            "steps": [],
+            "after": []
+          },
           {
             "title": "Unde găsești răspunsuri",
             "text": [
