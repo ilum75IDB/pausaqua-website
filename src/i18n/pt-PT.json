@@ -219,12 +219,14 @@
     "paragraphs": [
       "O registo do que bebes e as definições ficam no teu dispositivo. O PausAqua não pede uma conta, não recolhe dados pessoais, não mostra publicidade e não usa sistemas de rastreio.",
       "Se ativares a sincronização, os dados viajam no teu iCloud privado, ao qual o programador não tem acesso. O Apple Watch recebe-os diretamente do teu iPhone.",
+      "Saúde da Apple: se ativares «Guardar as bebidas na Saúde» (função do PausAqua Pro), o iPhone escreve em Água, na app Saúde, a quantidade e a hora de cada bebida. O PausAqua só pede autorização de escrita e não lê outros dados da Saúde. Estes dados ficam na app Saúde e na tua conta Apple, geridos pela Apple: o programador não tem acesso e não os usa para publicidade nem para outros fins. Podes retirar a autorização quando quiseres em Definições → Privacidade e segurança → Saúde.",
+      "Compras: o PausAqua Pro compra-se com a tua conta Apple através da App Store, que trata do pagamento. O programador não recebe os teus dados de pagamento nem o teu nome; a app verifica a compra apenas no dispositivo, com as informações que a Apple lhe dá. As compras seguem o <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">Contrato de licença padrão da Apple para apps (EULA)</a>.",
       "As exportações CSV são criadas por ti e ficam onde decidires guardá-las.",
       "Se escreveres ao suporte, o teu endereço de e-mail e a tua mensagem servem apenas para te responder e só são lidos pelas pessoas que tratam do suporte.",
       "Este site não usa cookies, não carrega recursos de outros sites e não contém ferramentas de análise. O serviço que o aloja pode registar dados técnicos das visitas, como o endereço IP, por motivos de segurança."
     ],
     "contact": "Para questões sobre privacidade, escreve para",
-    "updated": "Última atualização: 7 de dezembro de 2026"
+    "updated": "Última atualização: 20 de dezembro de 2026"
   },
   "disclaimer": {
     "title": "O PausAqua não é um dispositivo médico",
@@ -251,7 +253,7 @@
       },
       {
         "q": "Os meus dados são partilhados com alguém?",
-        "a": "Ficam nos teus dispositivos e, se assim escolheres, no teu iCloud privado. Sem conta, sem publicidade, sem rastreio."
+        "a": "Ficam nos teus dispositivos e, se quiseres, no teu iCloud privado e na Saúde da Apple. Sem conta, sem publicidade, sem rastreio."
       },
       {
         "q": "Posso escolher quando recebo os avisos?",
@@ -260,6 +262,18 @@
       {
         "q": "O que acontece se não responder?",
         "a": "A app repete a pergunta passado um minuto; depois de alguns «Ainda não», ou se não responderes, passa ao aviso seguinte. Um lembrete ignorado ou sem resposta não entra no diário: é contado no Histórico do dispositivo que o mostrou. Se mais tarde responderes «Sim», a bebida fica registada à hora da pergunta."
+      },
+      {
+        "q": "O PausAqua é gratuito?",
+        "a": "Sim. Os lembretes, a pergunta «Já bebeu?», as notificações no iPhone, iPad, Mac e Apple Watch, o diário do mês atual, a importação CSV e o widget «Gota» são gratuitos, sem publicidade e sem prazo. O PausAqua Pro acrescenta todo o histórico, tamanhos ilimitados, exportação CSV, Saúde da Apple, sincronização com o iCloud, a app para Apple Watch com as complicações e todos os widgets."
+      },
+      {
+        "q": "O PausAqua escreve na Saúde da Apple?",
+        "a": "Sim, com o PausAqua Pro e só se o ativares: o iPhone escreve cada bebida em Água, na app Saúde, com a sua hora, incluindo as registadas no iPad, Mac e Apple Watch. O PausAqua não lê outros dados da Saúde."
+      },
+      {
+        "q": "Que condições se aplicam às compras?",
+        "a": "As compras do PausAqua Pro seguem o <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" rel=\"noopener\">Contrato de licença padrão da Apple para apps (EULA)</a> e as condições da App Store. Para reembolsos e pagamentos, a referência é a Apple."
       },
       {
         "q": "Como posso pedir ajuda?",
